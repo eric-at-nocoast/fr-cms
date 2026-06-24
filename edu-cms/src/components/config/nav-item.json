@@ -4,6 +4,7 @@
   "options": {},
   "attributes": {
     "label": { "type": "string", "required": true },
-    "url": { "type": "string" }
+    "url": { "type": "string" },
+    "topic": { "type": "relation", "relation": "oneToOne", "target": "api::topic.topic" }
   }
 }

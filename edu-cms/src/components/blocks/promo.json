@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_blocks_promos",
+  "info": { "displayName": "Promo", "icon": "star" },
+  "options": {},
+  "attributes": {
+    "heading": { "type": "string" },
+    "text": { "type": "text" },
+    "ctaLabel": { "type": "string" },
+    "ctaUrl": { "type": "string" },
+    "rating": { "type": "string" },
+    "socialProof": { "type": "string" },
+    "images": { "type": "media", "multiple": true, "allowedTypes": ["images"] }
+  }
+}

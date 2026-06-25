@@ -74,6 +74,12 @@ export function transformItem(
       case 'scalar': {
         const value = scalarValue(fieldData[rule.from]);
         if (value !== undefined) {
+          if (Array.isArray(record[rule.to])) {
+            // Safety net: a richtext/richtextAppend rule already placed blocks into this target.
+            // Overwriting with a scalar string would silently destroy block content — skip and warn.
+            cover(rule.from, 'error', 'scalar would overwrite blocks; skipped');
+            break;
+          }
           record[rule.to] = normalizeScalar(rule.to, stripHtmlIfHtml(value));
         }
         cover(rule.from, 'mapped-field');

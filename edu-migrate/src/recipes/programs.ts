@@ -8,9 +8,10 @@ export const programRecipes: Recipe[] = [
     rules: [
       { kind: 'scalar', from: 'name', to: 'name' },
       { kind: 'scalar', from: 'slug', to: 'slug' },
-      // longdescription (RichText) -> description blocks; plain description is the short fallback
-      { kind: 'richtext', from: 'longdescription', to: 'description' },
-      { kind: 'scalar', from: 'description', to: 'description' },
+      // description (PlainText short desc) -> base paragraph(s) in description blocks
+      { kind: 'richtext', from: 'description', to: 'description' },
+      // longdescription (RichText long desc) -> appended after base paragraph(s)
+      { kind: 'richtextAppend', froms: ['longdescription'], to: 'description' },
       { kind: 'scalar', from: 'maxaward', to: 'maxAmount' },
       { kind: 'scalar', from: 'deadline-2', to: 'deadline' },
       { kind: 'scalar', from: 'longdeadline', to: 'deadline' },
@@ -52,8 +53,10 @@ export const programRecipes: Recipe[] = [
     rules: [
       { kind: 'scalar', from: 'name', to: 'name' },
       { kind: 'scalar', from: 'slug', to: 'slug' },
-      { kind: 'richtext', from: 'body', to: 'description' },
-      { kind: 'scalar', from: 'summary', to: 'description' },
+      // summary (PlainText intro) -> base paragraph in description blocks
+      { kind: 'richtext', from: 'summary', to: 'description' },
+      // body (RichText) -> appended after intro paragraph
+      { kind: 'richtextAppend', froms: ['body'], to: 'description' },
       { kind: 'scalar', from: 'deadline', to: 'deadline' },
       { kind: 'scalar', from: 'award-amount', to: 'maxAmount' },
       { kind: 'scalar', from: 'farmraise-app-link', to: 'moreInfoUrl' },

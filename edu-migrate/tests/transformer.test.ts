@@ -154,6 +154,47 @@ describe('transformItem — new rule kinds (synthetic fsa item)', () => {
   });
 });
 
+// ----- scalar-clobbers-richtext collision guard -----
+
+describe('transformItem — scalar guard (richtext collision)', () => {
+  it('does NOT overwrite blocks with a scalar when both target the same field', () => {
+    const collisionRecipe: Recipe = {
+      source: 'collision-synthetic',
+      target: 'program',
+      rules: [
+        // richtext runs first, putting BlockNode[] into `description`
+        { kind: 'richtext', from: 'longdescription', to: 'description' },
+        // scalar runs second targeting the SAME field — must be skipped (safety net)
+        { kind: 'scalar', from: 'shortdesc', to: 'description' },
+      ],
+    };
+
+    const item: WebflowItem = {
+      id: 'collision-1',
+      fieldData: {
+        longdescription: '<p>Rich content from Webflow.</p>',
+        shortdesc: 'Plain text that must NOT clobber the blocks',
+      },
+    };
+
+    const { record, coverage } = transformItem(item, collisionRecipe, new Map());
+
+    // The blocks array produced by richtext must survive
+    expect(Array.isArray(record.description)).toBe(true);
+    const blocks = record.description as any[];
+    expect(blocks.length).toBeGreaterThan(0);
+    expect(blocks[0].children[0].text).toContain('Rich content');
+
+    // The scalar string must NOT have replaced the blocks
+    expect(typeof record.description).not.toBe('string');
+
+    // A coverage entry must record the collision as an error
+    const errorEntry = coverage.find((c) => c.field === 'shortdesc' && c.disposition === 'error');
+    expect(errorEntry).toBeDefined();
+    expect(errorEntry?.note).toMatch(/scalar would overwrite blocks/i);
+  });
+});
+
 // ----- blocks.video mapping -----
 
 const videoBlockRecipe: Recipe = {

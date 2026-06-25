@@ -19,8 +19,9 @@ export const resourceRecipes: Recipe[] = [
       { kind: 'skip', from: 'button-2-text' },
       // category: references personalized-resource-categories (NOT a Topic ref).
       // Transformer normalizes the referenced category NAME to the closest Resource.category
-      // enum [crop, livestock, fish, honey-bee, finance], defaulting to 'finance', and
-      // preserves the original name in description.
+      // enum [crop, livestock, fish, honey-bee, finance], defaulting to 'finance'.
+      // Note: button-1-text becomes the description label; the original category name is NOT
+      // preserved in description — it is normalized to the enum value or falls back to 'finance'.
       { kind: 'scalar', from: 'category', to: 'category' },
     ],
   },

@@ -14,14 +14,14 @@ export async function getHubConfig(): Promise<HubConfig | null> {
   const res = await client()
     .single('hub-config')
     .find({ ...DEFAULTS, populate: { logo: true, theme: true, nav: { populate: '*' } } });
-  return (res.data as HubConfig) ?? null;
+  return (res.data as unknown as HubConfig) ?? null;
 }
 
 export async function getTopicTree(): Promise<Topic[]> {
   const res = await client()
     .collection('topics')
     .find({ ...DEFAULTS, populate: { children: true, parent: true }, sort: 'order:asc' });
-  return ((res.data as Topic[]) ?? []).filter((t) => !t.parent);
+  return ((res.data as unknown as Topic[]) ?? []).filter((t) => !t.parent);
 }
 
 export async function getEduPage(topicSlug: string, slug: string): Promise<EduPage | null> {
@@ -37,7 +37,7 @@ export async function getEduPage(topicSlug: string, slug: string): Promise<EduPa
         heroImage: true,
       },
     });
-  return ((res.data as EduPage[]) ?? [])[0] ?? null;
+  return ((res.data as unknown as EduPage[]) ?? [])[0] ?? null;
 }
 
 export async function listLandingPages(): Promise<EduPage[]> {
@@ -49,26 +49,26 @@ export async function listLandingPages(): Promise<EduPage[]> {
       populate: { topic: true, heroImage: true },
       sort: 'order:asc',
     });
-  return (res.data as EduPage[]) ?? [];
+  return (res.data as unknown as EduPage[]) ?? [];
 }
 
 export async function listPrograms(): Promise<Program[]> {
   const res = await client()
     .collection('programs')
     .find({ ...DEFAULTS, sort: 'name:asc' });
-  return (res.data as Program[]) ?? [];
+  return (res.data as unknown as Program[]) ?? [];
 }
 
 export async function listProgramUpdates(): Promise<ProgramUpdate[]> {
   const res = await client()
     .collection('program-updates')
     .find({ ...DEFAULTS, sort: 'publishDate:desc' });
-  return (res.data as ProgramUpdate[]) ?? [];
+  return (res.data as unknown as ProgramUpdate[]) ?? [];
 }
 
 export async function listResources(): Promise<Resource[]> {
   const res = await client()
     .collection('resources')
     .find({ ...DEFAULTS, sort: 'category:asc' });
-  return (res.data as Resource[]) ?? [];
+  return (res.data as unknown as Resource[]) ?? [];
 }

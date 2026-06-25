@@ -691,19 +691,7 @@
         "__component": "blocks.card-grid",
         "items": [
           {
-            "content": [
-              {
-                "type": "paragraph",
-                "children": [
-                  {
-                    "type": "text",
-                    "text": "What is ELAP?"
-                  }
-                ]
-              }
-            ]
-          },
-          {
+            "title": "What is ELAP?",
             "content": [
               {
                 "type": "paragraph",
@@ -729,19 +717,7 @@
             ]
           },
           {
-            "content": [
-              {
-                "type": "paragraph",
-                "children": [
-                  {
-                    "type": "text",
-                    "text": "What type of assistance is available?"
-                  }
-                ]
-              }
-            ]
-          },
-          {
+            "title": "What type of assistance is available?",
             "content": [
               {
                 "type": "heading",
@@ -840,19 +816,7 @@
             ]
           },
           {
-            "content": [
-              {
-                "type": "paragraph",
-                "children": [
-                  {
-                    "type": "text",
-                    "text": "Who is eligible for ELAP?"
-                  }
-                ]
-              }
-            ]
-          },
-          {
+            "title": "Who is eligible for ELAP?",
             "content": [
               {
                 "type": "paragraph",
@@ -902,19 +866,7 @@
             ]
           },
           {
-            "content": [
-              {
-                "type": "paragraph",
-                "children": [
-                  {
-                    "type": "text",
-                    "text": "How do I apply for ELAP?"
-                  }
-                ]
-              }
-            ]
-          },
-          {
+            "title": "How do I apply for ELAP?",
             "content": [
               {
                 "type": "paragraph",
@@ -1407,19 +1359,7 @@
         "__component": "blocks.card-grid",
         "items": [
           {
-            "content": [
-              {
-                "type": "paragraph",
-                "children": [
-                  {
-                    "type": "text",
-                    "text": "NRCS Assistance"
-                  }
-                ]
-              }
-            ]
-          },
-          {
+            "title": "NRCS Assistance",
             "content": [
               {
                 "type": "paragraph",
@@ -1433,19 +1373,7 @@
             ]
           },
           {
-            "content": [
-              {
-                "type": "paragraph",
-                "children": [
-                  {
-                    "type": "text",
-                    "text": "Urban Agriculture Innovation and Production Grants"
-                  }
-                ]
-              }
-            ]
-          },
-          {
+            "title": "Urban Agriculture Innovation and Production Grants",
             "content": [
               {
                 "type": "paragraph",
@@ -1459,19 +1387,7 @@
             ]
           },
           {
-            "content": [
-              {
-                "type": "paragraph",
-                "children": [
-                  {
-                    "type": "text",
-                    "text": "The People's Garden Initiative"
-                  }
-                ]
-              }
-            ]
-          },
-          {
+            "title": "The People's Garden Initiative",
             "content": [
               {
                 "type": "paragraph",
@@ -1666,82 +1582,19 @@
         "__component": "blocks.card-grid",
         "items": [
           {
-            "content": [
-              {
-                "type": "paragraph",
-                "children": [
-                  {
-                    "type": "text",
-                    "text": "USDA Innovative Production at a Glance"
-                  }
-                ]
-              }
-            ]
+            "title": "USDA Innovative Production at a Glance",
+            "linkUrl": "https://www.farmers.gov/sites/default/files/documents/farmers-innovative-prod-at-a-glance.pdf",
+            "linkLabel": "Learn more"
           },
           {
-            "content": [
-              {
-                "type": "paragraph",
-                "children": [
-                  {
-                    "type": "text",
-                    "text": "https://www.farmers.gov/sites/default/files/documents/farmers-innovative-prod-at-a-glance.pdf"
-                  }
-                ]
-              }
-            ]
+            "title": "USDA Urban Agriculture Programs at a Glance",
+            "linkUrl": "https://www.fsa.usda.gov/sites/default/files/documents/USDA-Urban-Agriculture-Programs-at-a-Glance.pdf",
+            "linkLabel": "Learn more"
           },
           {
-            "content": [
-              {
-                "type": "paragraph",
-                "children": [
-                  {
-                    "type": "text",
-                    "text": "USDA Urban Agriculture Programs at a Glance"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "content": [
-              {
-                "type": "paragraph",
-                "children": [
-                  {
-                    "type": "text",
-                    "text": "https://www.fsa.usda.gov/sites/default/files/documents/USDA-Urban-Agriculture-Programs-at-a-Glance.pdf"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "content": [
-              {
-                "type": "paragraph",
-                "children": [
-                  {
-                    "type": "text",
-                    "text": "Support for Urban Agriculture"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "content": [
-              {
-                "type": "paragraph",
-                "children": [
-                  {
-                    "type": "text",
-                    "text": "https://www.usda.gov/sites/default/files/documents/fsa-support-urban-ag-factsheet.pdf"
-                  }
-                ]
-              }
-            ]
+            "title": "Support for Urban Agriculture",
+            "linkUrl": "https://www.usda.gov/sites/default/files/documents/fsa-support-urban-ag-factsheet.pdf",
+            "linkLabel": "Learn more"
           }
         ]
       },
@@ -1898,19 +1751,7 @@
         "__component": "blocks.card-grid",
         "items": [
           {
-            "content": [
-              {
-                "type": "paragraph",
-                "children": [
-                  {
-                    "type": "text",
-                    "text": "Research Your City’s Zoning Codes"
-                  }
-                ]
-              }
-            ]
-          },
-          {
+            "title": "Research Your City’s Zoning Codes",
             "content": [
               {
                 "type": "paragraph",
@@ -1924,19 +1765,7 @@
             ]
           },
           {
-            "content": [
-              {
-                "type": "paragraph",
-                "children": [
-                  {
-                    "type": "text",
-                    "text": "Understanding Permits and Licenses"
-                  }
-                ]
-              }
-            ]
-          },
-          {
+            "title": "Understanding Permits and Licenses",
             "content": [
               {
                 "type": "paragraph",
@@ -1950,19 +1779,7 @@
             ]
           },
           {
-            "content": [
-              {
-                "type": "paragraph",
-                "children": [
-                  {
-                    "type": "text",
-                    "text": "Stay Compliant with Health and Safety Regulations"
-                  }
-                ]
-              }
-            ]
-          },
-          {
+            "title": "Stay Compliant with Health and Safety Regulations",
             "content": [
               {
                 "type": "paragraph",
@@ -2315,19 +2132,7 @@
         "__component": "blocks.card-grid",
         "items": [
           {
-            "content": [
-              {
-                "type": "paragraph",
-                "children": [
-                  {
-                    "type": "text",
-                    "text": "Sunlight and Water Access"
-                  }
-                ]
-              }
-            ]
-          },
-          {
+            "title": "Sunlight and Water Access",
             "content": [
               {
                 "type": "paragraph",
@@ -2341,19 +2146,7 @@
             ]
           },
           {
-            "content": [
-              {
-                "type": "paragraph",
-                "children": [
-                  {
-                    "type": "text",
-                    "text": "Soil Quality and Safety"
-                  }
-                ]
-              }
-            ]
-          },
-          {
+            "title": "Soil Quality and Safety",
             "content": [
               {
                 "type": "paragraph",
@@ -2367,19 +2160,7 @@
             ]
           },
           {
-            "content": [
-              {
-                "type": "paragraph",
-                "children": [
-                  {
-                    "type": "text",
-                    "text": "Space Layout and Design"
-                  }
-                ]
-              }
-            ]
-          },
-          {
+            "title": "Space Layout and Design",
             "content": [
               {
                 "type": "paragraph",

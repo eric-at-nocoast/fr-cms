@@ -169,6 +169,12 @@ export function transformItem(
     }
   }
 
+  // Apply fixedTopicSlug unconditionally — recipes that use this property omit the {kind:'topic'}
+  // rule (they use {kind:'skip'} instead), so the case 'topic' handler never runs for them.
+  if (recipe.fixedTopicSlug) {
+    record.topicSlug = recipe.fixedTopicSlug;
+  }
+
   if (BODY_TARGETS.has(recipe.target)) {
     record.body = body;
     if (recipe.kind) record.kind = recipe.kind;

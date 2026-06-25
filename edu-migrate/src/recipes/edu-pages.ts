@@ -97,6 +97,7 @@ export const eduPageRecipes: Recipe[] = [
     source: 'farm-finance',
     target: 'edu-page',
     kind: 'article',
+    fixedTopicSlug: 'farm-finance',
     rules: [
       { kind: 'scalar', from: 'name', to: 'title' },
       { kind: 'scalar', from: 'slug', to: 'slug' },
@@ -111,6 +112,7 @@ export const eduPageRecipes: Recipe[] = [
     source: 'getting-started',
     target: 'edu-page',
     kind: 'landing',
+    fixedTopicSlug: 'new-farmer',
     rules: [
       { kind: 'scalar', from: 'name', to: 'title' },
       { kind: 'scalar', from: 'slug', to: 'slug' },
@@ -225,6 +227,7 @@ export const eduPageRecipes: Recipe[] = [
     source: 'elap',
     target: 'edu-page',
     kind: 'article',
+    fixedTopicSlug: 'elap',
     rules: [
       { kind: 'scalar', from: 'name', to: 'title' },
       { kind: 'scalar', from: 'slug', to: 'slug' },
@@ -430,6 +433,7 @@ export const eduPageRecipes: Recipe[] = [
     source: 'usda-101',
     target: 'edu-page',
     kind: 'article',
+    fixedTopicSlug: 'fsa-farm-loans',
     rules: [
       { kind: 'scalar', from: 'name', to: 'title' },
       { kind: 'scalar', from: 'slug', to: 'slug' },

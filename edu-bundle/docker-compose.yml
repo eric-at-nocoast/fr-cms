@@ -17,6 +17,7 @@ services:
       retries: 10
 
   edu-cms:
+    image: edu-cms:bundle
     build:
       context: ..
       dockerfile: edu-cms/Dockerfile
@@ -53,6 +54,7 @@ services:
       - uploads:/app/edu-cms/public/uploads
 
   edu-web:
+    image: edu-web:bundle
     build:
       context: ..
       dockerfile: edu-web/Dockerfile

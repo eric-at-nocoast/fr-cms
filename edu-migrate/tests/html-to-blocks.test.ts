@@ -54,3 +54,23 @@ it('empty list emits no list block', () => {
   expect(htmlToBlocks('<ul></ul>')).toEqual([]);
   expect(htmlToBlocks('<ol>   </ol>')).toEqual([]);
 });
+it('anchor with fragment href -> plain text, no link node', () => {
+  expect(htmlToBlocks('<p><a href="#">click</a></p>')).toEqual([
+    { type: 'paragraph', children: [{ type: 'text', text: 'click' }] },
+  ]);
+});
+it('anchor with empty href -> plain text, no link node', () => {
+  expect(htmlToBlocks('<p><a href="">x</a></p>')).toEqual([
+    { type: 'paragraph', children: [{ type: 'text', text: 'x' }] },
+  ]);
+});
+it('anchor with valid absolute url -> link node', () => {
+  expect(htmlToBlocks('<p><a href="https://example.test">link</a></p>')).toEqual([
+    {
+      type: 'paragraph',
+      children: [
+        { type: 'link', url: 'https://example.test', children: [{ type: 'text', text: 'link' }] },
+      ],
+    },
+  ]);
+});

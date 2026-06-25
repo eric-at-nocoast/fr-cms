@@ -91,8 +91,16 @@ function inlineOf(
     const el = node as Element;
     const tag = el.tagName.toLowerCase();
     if (tag === 'a') {
-      const text = $(el).text();
-      out.push({ type: 'link', url: el.attribs.href ?? '', children: [{ type: 'text', text }] });
+      const href = el.attribs.href ?? '';
+      // Only emit link node for valid absolute URLs (http(s), mailto, tel).
+      // Otherwise, preserve the anchor's text as plain inline content.
+      if (/^(https?:|mailto:|tel:)/i.test(href)) {
+        const text = $(el).text();
+        out.push({ type: 'link', url: href, children: [{ type: 'text', text }] });
+      } else {
+        // Fragment, empty, or relative href: recurse to emit as plain text with current marks.
+        out.push(...inlineOf($, el.children, marks));
+      }
     } else if (tag === 'strong' || tag === 'b') {
       out.push(...inlineOf($, el.children, { ...marks, bold: true }));
     } else if (tag === 'em' || tag === 'i') {

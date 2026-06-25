@@ -36,16 +36,23 @@ export type Block =
       style?: string;
     }
   | { __component: 'blocks.media'; media?: MediaField | null; caption?: string }
-  | { __component: 'blocks.embed'; embedType: string; config?: unknown }
+  | {
+      __component: 'blocks.embed';
+      embedType: string;
+      config?: unknown;
+      src?: string;
+      title?: string;
+    }
   | {
       __component: 'blocks.card-grid';
       heading?: string;
       items: {
-        title: string;
+        title?: string;
         description?: string;
         image?: MediaField | null;
         linkLabel?: string;
         linkUrl?: string;
+        content?: unknown[];
       }[];
     }
   | {
@@ -77,6 +84,31 @@ export type Block =
       rating?: string;
       socialProof?: string;
       images?: MediaField[];
+    }
+  | {
+      __component: 'blocks.section';
+      kicker?: string;
+      heading?: string;
+      body?: unknown[];
+      image?: MediaField | null;
+      imageAlt?: string;
+      imagePosition?: 'none' | 'left' | 'right' | 'top';
+      calloutHeading?: string;
+      calloutText?: string;
+    }
+  | {
+      __component: 'blocks.image-text';
+      content?: unknown[];
+      image?: MediaField | null;
+      imageAlt?: string;
+      position?: 'left' | 'right';
+    }
+  | {
+      __component: 'blocks.html-embed';
+      title?: string;
+      src?: string;
+      html?: string;
+      embedKind?: 'iframe' | 'google-form' | 'slideshow' | 'checklist' | 'svg' | 'custom';
     };
 
 export interface Topic {

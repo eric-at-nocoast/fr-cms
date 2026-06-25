@@ -8,6 +8,7 @@ import { ComparisonBlock } from './ComparisonBlock';
 import { CardGridBlock } from './CardGridBlock';
 import { StepsBlock } from './StepsBlock';
 import { CalloutCtaBlock } from './CalloutCtaBlock';
+import { PromoBlock } from './PromoBlock';
 
 export function BlockRenderer({
   blocks,
@@ -38,7 +39,8 @@ export function BlockRenderer({
             return <StepsBlock key={i} {...block} />;
           case 'blocks.callout-cta':
             return <CalloutCtaBlock key={i} {...block} />;
-          // blocks.promo added in Task 6.
+          case 'blocks.promo':
+            return showVendorPromo ? <PromoBlock key={i} {...block} /> : null;
           default:
             return null;
         }

@@ -560,8 +560,8 @@
 
 - name: mapped-field
 - slug: mapped-field
-- longdescription: mapped-field
 - description: mapped-field
+- longdescription: mapped-field
 - maxaward: mapped-field
 - deadline-2: mapped-field
 - longdeadline: mapped-field
@@ -590,8 +590,8 @@
 - category: mapped-field
 - name: mapped-field
 - slug: mapped-field
-- longdescription: mapped-field
 - description: mapped-field
+- longdescription: mapped-field
 - maxaward: mapped-field
 - deadline-2: mapped-field
 - longdeadline: mapped-field
@@ -620,8 +620,8 @@
 - category: mapped-field
 - name: mapped-field
 - slug: mapped-field
-- longdescription: mapped-field
 - description: mapped-field
+- longdescription: mapped-field
 - maxaward: mapped-field
 - deadline-2: mapped-field
 - longdeadline: mapped-field
@@ -650,8 +650,8 @@
 - category: mapped-field
 - name: mapped-field
 - slug: mapped-field
-- longdescription: mapped-field
 - description: mapped-field
+- longdescription: mapped-field
 - maxaward: mapped-field
 - deadline-2: mapped-field
 - longdeadline: mapped-field
@@ -680,8 +680,8 @@
 - category: mapped-field
 - name: mapped-field
 - slug: mapped-field
-- longdescription: mapped-field
 - description: mapped-field
+- longdescription: mapped-field
 - maxaward: mapped-field
 - deadline-2: mapped-field
 - longdeadline: mapped-field
@@ -710,8 +710,8 @@
 - category: mapped-field
 - name: mapped-field
 - slug: mapped-field
-- longdescription: mapped-field
 - description: mapped-field
+- longdescription: mapped-field
 - maxaward: mapped-field
 - deadline-2: mapped-field
 - longdeadline: mapped-field
@@ -740,8 +740,8 @@
 - category: mapped-field
 - name: mapped-field
 - slug: mapped-field
-- longdescription: mapped-field
 - description: mapped-field
+- longdescription: mapped-field
 - maxaward: mapped-field
 - deadline-2: mapped-field
 - longdeadline: mapped-field
@@ -770,8 +770,8 @@
 - category: mapped-field
 - name: mapped-field
 - slug: mapped-field
-- longdescription: mapped-field
 - description: mapped-field
+- longdescription: mapped-field
 - maxaward: mapped-field
 - deadline-2: mapped-field
 - longdeadline: mapped-field
@@ -800,8 +800,8 @@
 - category: mapped-field
 - name: mapped-field
 - slug: mapped-field
-- longdescription: mapped-field
 - description: mapped-field
+- longdescription: mapped-field
 - maxaward: mapped-field
 - deadline-2: mapped-field
 - longdeadline: mapped-field
@@ -830,8 +830,8 @@
 - category: mapped-field
 - name: mapped-field
 - slug: mapped-field
-- longdescription: mapped-field
 - description: mapped-field
+- longdescription: mapped-field
 - maxaward: mapped-field
 - deadline-2: mapped-field
 - longdeadline: mapped-field
@@ -860,8 +860,8 @@
 - category: mapped-field
 - name: mapped-field
 - slug: mapped-field
-- longdescription: mapped-field
 - description: mapped-field
+- longdescription: mapped-field
 - maxaward: mapped-field
 - deadline-2: mapped-field
 - longdeadline: mapped-field
@@ -890,8 +890,8 @@
 - category: mapped-field
 - name: mapped-field
 - slug: mapped-field
-- longdescription: mapped-field
 - description: mapped-field
+- longdescription: mapped-field
 - maxaward: mapped-field
 - deadline-2: mapped-field
 - longdeadline: mapped-field
@@ -920,8 +920,8 @@
 - category: mapped-field
 - name: mapped-field
 - slug: mapped-field
-- longdescription: mapped-field
 - description: mapped-field
+- longdescription: mapped-field
 - maxaward: mapped-field
 - deadline-2: mapped-field
 - longdeadline: mapped-field
@@ -950,8 +950,8 @@
 - category: mapped-field
 - name: mapped-field
 - slug: mapped-field
-- longdescription: mapped-field
 - description: mapped-field
+- longdescription: mapped-field
 - maxaward: mapped-field
 - deadline-2: mapped-field
 - longdeadline: mapped-field
@@ -980,8 +980,8 @@
 - category: mapped-field
 - name: mapped-field
 - slug: mapped-field
-- longdescription: mapped-field
 - description: mapped-field
+- longdescription: mapped-field
 - maxaward: mapped-field
 - deadline-2: mapped-field
 - longdeadline: mapped-field
@@ -1010,8 +1010,8 @@
 - category: mapped-field
 - name: mapped-field
 - slug: mapped-field
-- longdescription: mapped-field
 - description: mapped-field
+- longdescription: mapped-field
 - maxaward: mapped-field
 - deadline-2: mapped-field
 - longdeadline: mapped-field
@@ -1040,8 +1040,8 @@
 - category: mapped-field
 - name: mapped-field
 - slug: mapped-field
-- longdescription: mapped-field
 - description: mapped-field
+- longdescription: mapped-field
 - maxaward: mapped-field
 - deadline-2: mapped-field
 - longdeadline: mapped-field
@@ -1070,8 +1070,8 @@
 - category: mapped-field
 - name: mapped-field
 - slug: mapped-field
-- longdescription: mapped-field
 - description: mapped-field
+- longdescription: mapped-field
 - maxaward: mapped-field
 - deadline-2: mapped-field
 - longdeadline: mapped-field
@@ -1100,8 +1100,8 @@
 - category: mapped-field
 - name: mapped-field
 - slug: mapped-field
-- longdescription: mapped-field
 - description: mapped-field
+- longdescription: mapped-field
 - maxaward: mapped-field
 - deadline-2: mapped-field
 - longdeadline: mapped-field
@@ -1130,8 +1130,8 @@
 - category: mapped-field
 - name: mapped-field
 - slug: mapped-field
-- longdescription: mapped-field
 - description: mapped-field
+- longdescription: mapped-field
 - maxaward: mapped-field
 - deadline-2: mapped-field
 - longdeadline: mapped-field
@@ -1160,8 +1160,8 @@
 - category: mapped-field
 - name: mapped-field
 - slug: mapped-field
-- longdescription: mapped-field
 - description: mapped-field
+- longdescription: mapped-field
 - maxaward: mapped-field
 - deadline-2: mapped-field
 - longdeadline: mapped-field
@@ -1190,8 +1190,8 @@
 - category: mapped-field
 - name: mapped-field
 - slug: mapped-field
-- longdescription: mapped-field
 - description: mapped-field
+- longdescription: mapped-field
 - maxaward: mapped-field
 - deadline-2: mapped-field
 - longdeadline: mapped-field
@@ -1220,8 +1220,8 @@
 - category: mapped-field
 - name: mapped-field
 - slug: mapped-field
-- longdescription: mapped-field
 - description: mapped-field
+- longdescription: mapped-field
 - maxaward: mapped-field
 - deadline-2: mapped-field
 - longdeadline: mapped-field
@@ -1250,8 +1250,8 @@
 - category: mapped-field
 - name: mapped-field
 - slug: mapped-field
-- longdescription: mapped-field
 - description: mapped-field
+- longdescription: mapped-field
 - maxaward: mapped-field
 - deadline-2: mapped-field
 - longdeadline: mapped-field
@@ -1280,8 +1280,8 @@
 - category: mapped-field
 - name: mapped-field
 - slug: mapped-field
-- longdescription: mapped-field
 - description: mapped-field
+- longdescription: mapped-field
 - maxaward: mapped-field
 - deadline-2: mapped-field
 - longdeadline: mapped-field
@@ -1310,8 +1310,8 @@
 - category: mapped-field
 - name: mapped-field
 - slug: mapped-field
-- longdescription: mapped-field
 - description: mapped-field
+- longdescription: mapped-field
 - maxaward: mapped-field
 - deadline-2: mapped-field
 - longdeadline: mapped-field
@@ -1340,8 +1340,8 @@
 - category: mapped-field
 - name: mapped-field
 - slug: mapped-field
-- longdescription: mapped-field
 - description: mapped-field
+- longdescription: mapped-field
 - maxaward: mapped-field
 - deadline-2: mapped-field
 - longdeadline: mapped-field
@@ -1370,8 +1370,8 @@
 - category: mapped-field
 - name: mapped-field
 - slug: mapped-field
-- longdescription: mapped-field
 - description: mapped-field
+- longdescription: mapped-field
 - maxaward: mapped-field
 - deadline-2: mapped-field
 - longdeadline: mapped-field
@@ -1400,8 +1400,8 @@
 - category: mapped-field
 - name: mapped-field
 - slug: mapped-field
-- longdescription: mapped-field
 - description: mapped-field
+- longdescription: mapped-field
 - maxaward: mapped-field
 - deadline-2: mapped-field
 - longdeadline: mapped-field
@@ -1430,8 +1430,8 @@
 - category: mapped-field
 - name: mapped-field
 - slug: mapped-field
-- longdescription: mapped-field
 - description: mapped-field
+- longdescription: mapped-field
 - maxaward: mapped-field
 - deadline-2: mapped-field
 - longdeadline: mapped-field
@@ -1460,8 +1460,8 @@
 - category: mapped-field
 - name: mapped-field
 - slug: mapped-field
-- longdescription: mapped-field
 - description: mapped-field
+- longdescription: mapped-field
 - maxaward: mapped-field
 - deadline-2: mapped-field
 - longdeadline: mapped-field
@@ -1493,32 +1493,32 @@
 
 - name: mapped-field
 - slug: mapped-field
-- body: mapped-field
 - summary: mapped-field
+- body: mapped-field
 - deadline: mapped-field
 - award-amount: mapped-field
 - farmraise-app-link: mapped-field
 - image: skipped
 - name: mapped-field
 - slug: mapped-field
-- body: mapped-field
 - summary: mapped-field
+- body: mapped-field
 - deadline: mapped-field
 - award-amount: mapped-field
 - farmraise-app-link: mapped-field
 - image: skipped
 - name: mapped-field
 - slug: mapped-field
-- body: mapped-field
 - summary: mapped-field
+- body: mapped-field
 - deadline: mapped-field
 - award-amount: mapped-field
 - farmraise-app-link: mapped-field
 - image: skipped
 - name: mapped-field
 - slug: mapped-field
-- body: mapped-field
 - summary: mapped-field
+- body: mapped-field
 - deadline: mapped-field
 - award-amount: mapped-field
 - farmraise-app-link: mapped-field

@@ -45,6 +45,7 @@ export interface AssetRef {
   fileId: string;
   file: string;
   alt: string;
+  url?: string; // source Webflow URL; the downloader (Task 7) fetches it and fills `file`
 } // file = relative path under assets/
 export interface BaseRecord {
   sourceId: string;

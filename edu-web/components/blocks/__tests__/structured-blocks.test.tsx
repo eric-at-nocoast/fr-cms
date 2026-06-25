@@ -68,4 +68,31 @@ describe('structured blocks', () => {
     expect(screen.getByText('Step One')).toBeInTheDocument();
     expect(screen.getByText('Step Two')).toBeInTheDocument();
   });
+
+  it('renders section, image-text, and html-embed (no block falls through)', () => {
+    const blocks: Block[] = [
+      {
+        __component: 'blocks.section',
+        kicker: 'Overview',
+        heading: 'Disaster Assistance',
+        body: [{ type: 'paragraph', children: [{ type: 'text', text: 'What ELAP covers.' }] }],
+        imagePosition: 'none',
+      },
+      {
+        __component: 'blocks.image-text',
+        content: [{ type: 'paragraph', children: [{ type: 'text', text: 'Pick your crops.' }] }],
+        position: 'right',
+      },
+      {
+        __component: 'blocks.html-embed',
+        title: 'Checklist',
+        src: 'https://docs.google.com/checklist',
+        embedKind: 'checklist',
+      },
+    ];
+    render(<BlockRenderer blocks={blocks} showVendorPromo={false} />);
+    expect(screen.getByRole('heading', { name: 'Disaster Assistance' })).toBeInTheDocument();
+    expect(screen.getByText('Pick your crops.')).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: /Checklist/i })).toBeInTheDocument();
+  });
 });

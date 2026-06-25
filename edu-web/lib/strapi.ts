@@ -33,7 +33,14 @@ export async function getEduPage(topicSlug: string, slug: string): Promise<EduPa
       populate: {
         body: { populate: '*' },
         seo: { populate: '*' },
-        topic: { populate: { parent: true } },
+        // v1 supports up to ~4 ancestor levels of topic nesting for breadcrumbs
+        topic: {
+          populate: {
+            parent: {
+              populate: { parent: { populate: { parent: { populate: { parent: true } } } } },
+            },
+          },
+        },
         heroImage: true,
       },
     });

@@ -442,7 +442,7 @@ export const eduPageRecipes: Recipe[] = [
     rules: [
       { kind: 'scalar', from: 'name', to: 'title' },
       { kind: 'scalar', from: 'slug', to: 'slug' },
-      { kind: 'block', component: 'blocks.video', fields: { url: 'video' } },
+      { kind: 'block', component: 'blocks.video', fields: { videoUrl: 'video' } },
       { kind: 'block', component: 'blocks.rich-text', fields: {}, html: ['plain-text'] },
     ],
   },
@@ -459,10 +459,11 @@ export const eduPageRecipes: Recipe[] = [
       { kind: 'scalar', from: 'subtitle', to: 'summary' },
       { kind: 'skip', from: 'category' }, // topic fixed via fixedTopicSlug
       { kind: 'skip', from: 'module-identifier' },
+      { kind: 'skip', from: 'video-cover' },
       {
         kind: 'block',
         component: 'blocks.video',
-        fields: { coverImage: 'video-cover', url: 'video-url-hash' },
+        fields: { videoUrl: 'video-url-hash' },
       },
       { kind: 'block', component: 'blocks.rich-text', fields: {}, html: ['post-body-3'] },
       { kind: 'block', component: 'blocks.rich-text', fields: {}, html: ['post-body-4'] },

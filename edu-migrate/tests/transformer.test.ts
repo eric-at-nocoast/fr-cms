@@ -153,3 +153,50 @@ describe('transformItem — new rule kinds (synthetic fsa item)', () => {
     expect((record.plainField as string).includes('<strong>')).toBe(false);
   });
 });
+
+// ----- blocks.video mapping -----
+
+const videoBlockRecipe: Recipe = {
+  source: 'video-synthetic',
+  target: 'edu-page',
+  rules: [
+    { kind: 'scalar', from: 'name', to: 'title' },
+    { kind: 'scalar', from: 'slug', to: 'slug' },
+    { kind: 'block', component: 'blocks.video', fields: { videoUrl: 'video' } },
+  ],
+};
+
+describe('blocks.video mapping', () => {
+  it('emits a video block with videoUrl when source field is a VideoLink object', () => {
+    const item: WebflowItem = {
+      id: 'video-1',
+      fieldData: {
+        name: 'Test Video',
+        slug: 'test-video',
+        video: { url: 'https://x.test/v', metadata: {} },
+      },
+    };
+
+    const { record } = transformItem(item, videoBlockRecipe, new Map());
+    const body = record.body as any[];
+    const videoBlock = body.find((b) => b.__component === 'blocks.video');
+    expect(videoBlock).toBeDefined();
+    expect(videoBlock.videoUrl).toBe('https://x.test/v');
+  });
+
+  it('omits the video block entirely when source field is null', () => {
+    const item: WebflowItem = {
+      id: 'video-2',
+      fieldData: {
+        name: 'No Video',
+        slug: 'no-video',
+        video: null,
+      },
+    };
+
+    const { record } = transformItem(item, videoBlockRecipe, new Map());
+    const body = record.body as any[];
+    const videoBlock = body.find((b) => b.__component === 'blocks.video');
+    expect(videoBlock).toBeUndefined();
+  });
+});

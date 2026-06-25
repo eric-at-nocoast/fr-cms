@@ -1,0 +1,116 @@
+{
+  "id": "68d45471b5a202e0164a4c6f",
+  "displayName": "Decision Tools",
+  "singularName": "Decision Tool",
+  "slug": "tools",
+  "createdOn": "2025-01-07T13:55:17.281Z",
+  "lastUpdated": "2026-04-01T20:18:46.255Z",
+  "fields": [
+    {
+      "id": "80b965dd3074c0efdc4c3b5ebdb3688b",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Reference",
+      "slug": "category",
+      "displayName": "Category",
+      "helpText": null,
+      "validations": { "collectionId": "68d45471b5a202e0164a4c31" }
+    },
+    {
+      "id": "133f4cbe8eda07ebbd872fc9fe8d7e10",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "short-description",
+      "displayName": "Short Description",
+      "helpText": null,
+      "validations": { "singleLine": false }
+    },
+    {
+      "id": "c4f5309ff68c1e6258e14193c3224cae",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "content-body",
+      "displayName": "Content Body",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "233b4634b7078e83d4fdfec82f230ae5",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Image",
+      "slug": "main-image",
+      "displayName": "Main Image",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "341f08ea42a5f61dfb844c8d45aa65d8",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "google-form-script",
+      "displayName": "Google Form Script",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "76476ca89ffde314a667d1e3e32a37b3",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "google-form-script-2-optional",
+      "displayName": "Google Form Script 2 (Optional)",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "501d487b5afdef59ce2801aa3a88cfa9",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "related-resources",
+      "displayName": "Related Resources",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "773ebbdb481cbf25c1a1c0ad1175040b",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "module-identifier",
+      "displayName": "Module Identifier",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "54b7c783a2ff4a980c606654e4b58870",
+      "isEditable": true,
+      "isRequired": true,
+      "type": "PlainText",
+      "slug": "name",
+      "displayName": "Name",
+      "helpText": null,
+      "validations": { "maxLength": 256 }
+    },
+    {
+      "id": "55e462ac35355310bfb34bb73e6dd45b",
+      "isEditable": true,
+      "isRequired": true,
+      "type": "PlainText",
+      "slug": "slug",
+      "displayName": "Slug",
+      "helpText": null,
+      "validations": {
+        "maxLength": 256,
+        "messages": {
+          "pattern": "Must be alphanumerical and not contain any spaces or special characters",
+          "maxLength": "Must be less than 256 characters"
+        }
+      }
+    }
+  ]
+}

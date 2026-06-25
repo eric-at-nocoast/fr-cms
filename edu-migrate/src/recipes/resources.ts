@@ -15,9 +15,11 @@ export const resourceRecipes: Recipe[] = [
       // button-2 -> googleSheetsUrl
       { kind: 'scalar', from: 'button-2-link', to: 'googleSheetsUrl' },
       { kind: 'skip', from: 'button-2-text' },
-      // category ref -> personalized-resource-categories name -> Resource.category enum
-      // transformer maps category name to enum value; default 'finance'
-      { kind: 'topic', from: 'category' },
+      // category: references personalized-resource-categories (NOT a Topic ref).
+      // Transformer normalizes the referenced category NAME to the closest Resource.category
+      // enum [crop, livestock, fish, honey-bee, finance], defaulting to 'finance', and
+      // preserves the original name in description.
+      { kind: 'scalar', from: 'category', to: 'category' },
     ],
   },
 ];

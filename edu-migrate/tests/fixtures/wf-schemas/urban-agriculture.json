@@ -1,0 +1,526 @@
+{
+  "id": "68d45471b5a202e0164a4c52",
+  "displayName": "Urban Agricultures",
+  "singularName": "Urban Agriculture",
+  "slug": "urban-agriculture",
+  "createdOn": "2024-12-20T15:58:36.694Z",
+  "lastUpdated": "2026-04-01T20:18:46.181Z",
+  "fields": [
+    {
+      "id": "8c803dd8d137da0c5a27b4f2f511ba4a",
+      "isEditable": true,
+      "isRequired": true,
+      "type": "Reference",
+      "slug": "category",
+      "displayName": "Category",
+      "helpText": null,
+      "validations": { "collectionId": "68d45471b5a202e0164a4c31" }
+    },
+    {
+      "id": "f3db8f9c366074e1904fbe8eced5857f",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "short-description-text",
+      "displayName": "Short Description Text",
+      "helpText": "This is show on the page in the 'hero' and elsewhere as a 'snippet' below the title.",
+      "validations": { "singleLine": false }
+    },
+    {
+      "id": "98a64bb2da6f84ce8d26323ace88edaa",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "content-body",
+      "displayName": "Content Body",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "1227d0313077493773bc9992c7076aae",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Image",
+      "slug": "main-image",
+      "displayName": "Main Image",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "3baff1f856452d9f048c53df93cfb4b8",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "google-form-script-2-optional",
+      "displayName": "Google Form Script #2 (Optional)",
+      "helpText": "Use if more than one form is needed.",
+      "validations": { "singleLine": false }
+    },
+    {
+      "id": "a8abefa3bedfde6a83d9c7f6e0e6d329",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "related-resources",
+      "displayName": "Related Resources",
+      "helpText": "If you need to link to any offsite resources or other items, add the links here",
+      "validations": null
+    },
+    {
+      "id": "3e54e327b1b9d3ed5b8971cf28d6dff4",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "section-heading",
+      "displayName": "Section Heading",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "b1b4ecce8299f2398e3a7721b6ed55b6",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "subheading-1",
+      "displayName": "Subheading 1",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "0823e14b9570ce86ee298a540580a2d5",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "image-text-pair-content",
+      "displayName": "Image & Text Pair: Content",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "89a4d80debdb7020d700033756249489",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Image",
+      "slug": "image-text-pair-image",
+      "displayName": "Image & Text Pair: Image",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "3db32a79b4a1c6f405f33e6b691cc7ec",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "image-text-pair-content-2",
+      "displayName": "Image & Text Pair: Content #2",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "4bcea3810c4ddc1fe9ff0253717a88c8",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Image",
+      "slug": "image-text-pair-image-2",
+      "displayName": "Image & Text Pair: Image #2",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "7fdb67bea42bfc0b71c0b3320c5c7f4c",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "image-text-pair-content-3",
+      "displayName": "Image & Text Pair: Content #3",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "fcfdb434a6dc95172ddee3f3cb0f7f98",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Image",
+      "slug": "image-text-pair-image-3",
+      "displayName": "Image & Text Pair: Image #3",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "dc3d666049fa996eb1de2fe33d5ba629",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "section-heading-2",
+      "displayName": "Section Heading #2",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "48af2d6c3fb9507064a9ad2990af4fc7",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "subheading-2",
+      "displayName": "Subheading 2",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "b981c3b1fe39ba06fb671624e8afb89c",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "icon-svg-code",
+      "displayName": "Icon (SVG code)",
+      "helpText": "Open an SVG in a text or code editor, copy the code, paste here.",
+      "validations": { "singleLine": false }
+    },
+    {
+      "id": "eba50c19eb5a438e2b45aca9162c17af",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "icon-2-svg-code",
+      "displayName": "Icon #2 (SVG code)",
+      "helpText": "Open an SVG in a text or code editor, copy the code, paste here.",
+      "validations": { "singleLine": false }
+    },
+    {
+      "id": "16bd4456a3738bbd340d0ffa290e7beb",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "icon-3-svg-code",
+      "displayName": "Icon #3 (SVG code)",
+      "helpText": "Open an SVG in a text or code editor, copy the code, paste here.",
+      "validations": { "singleLine": false }
+    },
+    {
+      "id": "de4aad55b121d743a3cd74a472463052",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "card-1-heading",
+      "displayName": "Card 1 Heading",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "1233ebe6029ad4a676f2a4c3d58ff180",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "card-1-text",
+      "displayName": "Card 1 Text",
+      "helpText": null,
+      "validations": { "singleLine": false }
+    },
+    {
+      "id": "12e482ec63648394debb18e9330a06d5",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "card-2-heading",
+      "displayName": "Card 2 Heading",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "962367e7f095d4ac4aef21f6d80b73a6",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "card-2-text",
+      "displayName": "Card 2 Text",
+      "helpText": null,
+      "validations": { "singleLine": false }
+    },
+    {
+      "id": "ddfe86bbb2b4d16e3c74fecd60b0cad9",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "card-3-heading",
+      "displayName": "Card 3 Heading",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "250ba9f1154c09e4f54452feac00bc3b",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "card-3-text",
+      "displayName": "Card 3 Text",
+      "helpText": null,
+      "validations": { "singleLine": false }
+    },
+    {
+      "id": "99681ec71a7b05c1c792164a313d55e7",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "section-heading-3",
+      "displayName": "Section Heading #3",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "8c3f334799eab14ef56961b7b021430e",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "subheading-3",
+      "displayName": "Subheading 3",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "9a090af010b0f2ea5c4e8ca3b7e0bf17",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "google-form-script",
+      "displayName": "Google Form Script",
+      "helpText": "Paste only the contents in between the \" \" quote marks in the <scrip>.",
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "4e5ffc094b121f8614be33fd72ea45e1",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "text-and-image-1-text",
+      "displayName": "Text and Image #1: Text",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "1f19408af8e4a54e41bf793cdcd85993",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Image",
+      "slug": "text-and-image-1-image",
+      "displayName": "Text and Image #1: Image",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "324cfadb4efc2044dfc22774aee291e2",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "large-text-block",
+      "displayName": "Large Text Block",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "1c5d5f9251edca54a6d4be6d7badb496",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "text-and-image-2-text",
+      "displayName": "Text and Image #2: Text",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "7fc2c7d71a825d0abf9f17651c3284f7",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Image",
+      "slug": "text-and-image-2-image",
+      "displayName": "Text and Image #2: Image",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "ea3aa1004dd2d4adee301fe170f2ee20",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "text-and-image-3-text",
+      "displayName": "Text and Image #3: Text",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "9e700dd26f9220df1b790531193cf52d",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Image",
+      "slug": "text-and-image-3-image",
+      "displayName": "Text and Image #3: Image",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "c89c1e092c304ecfa154fbc40b8b150e",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "text-and-image-4-text",
+      "displayName": "Text and Image #4: Text",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "cbcde702edeb446233095ead0cfc22c5",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Image",
+      "slug": "text-and-image-4-image",
+      "displayName": "Text and Image #4: Image",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "17d83c5ccaa221b1a915d951315b1a72",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "large-text-block-with-button",
+      "displayName": "Large Text Block with Button",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "ed28e6f191acc56415f9fa3b0ce8aee7",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "button-text",
+      "displayName": "Button Text",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "d85842a5f32e1aa8d521302fff8701c8",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Link",
+      "slug": "button-url-2",
+      "displayName": "Button URL",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "391d191ee291258467ec1b5179ac2f3b",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "module-identifier",
+      "displayName": "Module Identifier",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "daa5f8c322e7422f9738b3ead3a544e5",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Image",
+      "slug": "single-column-section-image",
+      "displayName": "Single Column Section: Image",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "54e1adfb15c53f6e6380a8cbc6e3a464",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "single-column-section-text",
+      "displayName": "Single Column Section: Text",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "2369b7d71ef49d6cb361c0d02232eec6",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "small-card-1-title",
+      "displayName": "Small Card 1: Title",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "d2f9b8e7365a8dbacef0b6cabb5857ed",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "small-card-2-title",
+      "displayName": "Small Card 2: Title",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "fa4c81a24533a4cdbfb4e41359f841fb",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "small-card-3-title",
+      "displayName": "Small Card 3: Title",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "64f686faa3a679ea8b674b4e66919958",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Link",
+      "slug": "small-card-1-link",
+      "displayName": "Small Card 1: Link",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "f6367a5dc2ee9455504cb39d5090ffce",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Link",
+      "slug": "small-card-2-link",
+      "displayName": "Small Card 2: Link",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "ddf600cf30c5e251f7f0dcc0b8d46e2d",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Link",
+      "slug": "small-card-3-link",
+      "displayName": "Small Card 3: Link",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "e4f31c5d072ada013bc521986c3195f3",
+      "isEditable": true,
+      "isRequired": true,
+      "type": "PlainText",
+      "slug": "name",
+      "displayName": "Name",
+      "helpText": null,
+      "validations": { "maxLength": 256 }
+    },
+    {
+      "id": "2ebfd5c3eaea4b40e8cabfb78bddde70",
+      "isEditable": true,
+      "isRequired": true,
+      "type": "PlainText",
+      "slug": "slug",
+      "displayName": "Slug",
+      "helpText": null,
+      "validations": {
+        "maxLength": 256,
+        "messages": {
+          "pattern": "Must be alphanumerical and not contain any spaces or special characters",
+          "maxLength": "Must be less than 256 characters"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "id": "68d45471b5a202e0164a4b20",
+  "displayName": "Fsa Programs",
+  "singularName": "Fsa Program",
+  "slug": "fsa-programs",
+  "createdOn": "2024-06-13T13:45:48.739Z",
+  "lastUpdated": "2026-04-01T20:18:45.167Z",
+  "fields": [
+    {
+      "id": "1b934510acbb15c70cbec57516a1b97f",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "description",
+      "displayName": "ShortDescription",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "6f3b0541c8c742083810563a288fba88",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "longdescription",
+      "displayName": "LongDescription",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "551797fdb1c4a3196d5ba03eeb2fa4d0",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "deadline-2",
+      "displayName": "ShortDeadline",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "68f06eba00704866e395c0a5e8148b16",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "longdeadline",
+      "displayName": "LongDeadline",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "cb9d33427ffc9413de83625a84f97ac9",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "maxaward",
+      "displayName": "ShortAward",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "c7141909a0fdeed7ee18ba565f5d446f",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "longaward-2",
+      "displayName": "LongAward",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "0b8d13a2c2b021917f091c329d933b66",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "type",
+      "displayName": "Type1",
+      "helpText": "The Fsa Program Type",
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "ee9311a5f37df151c34f9015248aef22",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "type2-2",
+      "displayName": "Type2",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "0c6536c88c71987f8a0596973d2cef4f",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "type3",
+      "displayName": "Type3",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "caf979528527f3575ea52acc50563a25",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "type4",
+      "displayName": "Type4",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "c95392fc9c2b1a35b70aae684a7afa4f",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "demographic1",
+      "displayName": "Demographic1",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "22b9e4df42f7ffb6da2037155f9ce7f4",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "demographic2",
+      "displayName": "Demographic2",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "1148b47f758530e594a7c040fff90efc",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "demographic3",
+      "displayName": "Demographic3",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "f344e46bb80e80847679fb73c1f8fa9a",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "demographic4",
+      "displayName": "Demographic4",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "a6c7ed8b6af795c3451973e2cb59fb0e",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "demographic5",
+      "displayName": "Demographic5",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "228254ac0e2ffdd8658669575a2ce0d1",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "fundingfor1",
+      "displayName": "FundingFor1",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "c1dbd33be1e815c23db9ad41444f036d",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "fundingfor2",
+      "displayName": "FundingFor2",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "ae4c952101c32da952bbaa326577976a",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "fundingfor3",
+      "displayName": "FundingFor3",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "06bbe6255e335d1786507dc6e95a5954",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "fundingfor4",
+      "displayName": "FundingFor4",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "19b55f8f3c540b42c92ded7d5e102a39",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "fundingfor5",
+      "displayName": "FundingFor5",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "1fcd8a6a08a6c29fa2f44a3a48c4dcf7",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "hyperlink1",
+      "displayName": "Hyperlink1",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "55ddd7f7949afab263d4aaa65ec828ca",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "hyperlink2",
+      "displayName": "Hyperlink2",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "00f3e8a1c8d5a4b6e7ef4f7d565459c7",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "hyperlink3",
+      "displayName": "Hyperlink3",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "e17cb38e0d69b4708435d6c58c387e87",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "hyperlink4",
+      "displayName": "Hyperlink4",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "c637aebefb5f36e66ab8d2d8f40cbb35",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "hyperlink5",
+      "displayName": "Hyperlink5",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "79eb665ee0452c554d6ab45b9e8cf86a",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "hyperlink6",
+      "displayName": "Hyperlink6",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "8b5c44f12699a2e7cab9be1ccc206e7a",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "module-identifier",
+      "displayName": "Module Identifier",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "70777eeffc546a67a60e167fe85917cf",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Reference",
+      "slug": "category",
+      "displayName": "Category",
+      "helpText": null,
+      "validations": { "collectionId": "68d45471b5a202e0164a4c31" }
+    },
+    {
+      "id": "8c78e98e57efe8ed5ed015dff52b5275",
+      "isEditable": true,
+      "isRequired": true,
+      "type": "PlainText",
+      "slug": "name",
+      "displayName": "Name",
+      "helpText": null,
+      "validations": { "maxLength": 256 }
+    },
+    {
+      "id": "8043e97bd8aece3a73d178e4e6f49a7e",
+      "isEditable": true,
+      "isRequired": true,
+      "type": "PlainText",
+      "slug": "slug",
+      "displayName": "Slug",
+      "helpText": null,
+      "validations": {
+        "maxLength": 256,
+        "messages": {
+          "pattern": "Must be alphanumerical and not contain any spaces or special characters",
+          "maxLength": "Must be less than 256 characters"
+        }
+      }
+    }
+  ]
+}

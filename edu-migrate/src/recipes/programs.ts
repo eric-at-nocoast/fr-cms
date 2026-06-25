@@ -8,37 +8,39 @@ export const programRecipes: Recipe[] = [
     rules: [
       { kind: 'scalar', from: 'name', to: 'name' },
       { kind: 'scalar', from: 'slug', to: 'slug' },
-      // description: plain description -> first paragraph, longdescription (RichText) -> description blocks
+      // longdescription (RichText) -> description blocks; plain description is the short fallback
       { kind: 'richtext', from: 'longdescription', to: 'description' },
-      // fallback plain description if no richtext
       { kind: 'scalar', from: 'description', to: 'description' },
       { kind: 'scalar', from: 'maxaward', to: 'maxAmount' },
       { kind: 'scalar', from: 'deadline-2', to: 'deadline' },
       { kind: 'scalar', from: 'longdeadline', to: 'deadline' },
-      // programType fields — transformer maps these to enum + tags
+      // type -> programType enum (transformer maps: "loan"->loan, "disaster"->disaster-assistance,
+      //   "cost"/"share"->cost-share, "service"->service, else->other)
       { kind: 'scalar', from: 'type', to: 'programType' },
-      { kind: 'skip', from: 'type2-2' },
-      { kind: 'skip', from: 'type3' },
-      { kind: 'skip', from: 'type4' },
-      // demographics -> tags (json)
-      { kind: 'skip', from: 'demographic1' },
-      { kind: 'skip', from: 'demographic2' },
-      { kind: 'skip', from: 'demographic3' },
-      { kind: 'skip', from: 'demographic4' },
-      { kind: 'skip', from: 'demographic5' },
-      // funding use -> fundUse (json)
-      { kind: 'skip', from: 'fundingfor1' },
-      { kind: 'skip', from: 'fundingfor2' },
-      { kind: 'skip', from: 'fundingfor3' },
-      { kind: 'skip', from: 'fundingfor4' },
-      { kind: 'skip', from: 'fundingfor5' },
-      // hyperlinks: first URL -> moreInfoUrl, rest appended to description
-      { kind: 'richtext', from: 'hyperlink1', to: 'moreInfoUrl' },
-      { kind: 'skip', from: 'hyperlink2' },
-      { kind: 'skip', from: 'hyperlink3' },
-      { kind: 'skip', from: 'hyperlink4' },
-      { kind: 'skip', from: 'hyperlink5' },
-      { kind: 'skip', from: 'hyperlink6' },
+      // type2-2, type3, type4 -> tags (json array); transformer CONCATs with demographic array below
+      { kind: 'array', froms: ['type2-2', 'type3', 'type4'], to: 'tags' },
+      // demographic1..5 -> tags (json array); transformer CONCATs with type-remainder array above
+      {
+        kind: 'array',
+        froms: ['demographic1', 'demographic2', 'demographic3', 'demographic4', 'demographic5'],
+        to: 'tags',
+      },
+      // fundingfor1..5 -> fundUse (json array)
+      {
+        kind: 'array',
+        froms: ['fundingfor1', 'fundingfor2', 'fundingfor3', 'fundingfor4', 'fundingfor5'],
+        to: 'fundUse',
+      },
+      // hyperlink1: extract first <a href> URL -> moreInfoUrl (scalar string)
+      { kind: 'firstUrl', from: 'hyperlink1', to: 'moreInfoUrl' },
+      // hyperlink2..6: convert to blocks and APPEND to description (after richtext rule above)
+      {
+        kind: 'richtextAppend',
+        froms: ['hyperlink2', 'hyperlink3', 'hyperlink4', 'hyperlink5', 'hyperlink6'],
+        to: 'description',
+      },
+      { kind: 'skip', from: 'longaward-2' },
+      { kind: 'skip', from: 'module-identifier' },
       { kind: 'topic', from: 'category' },
     ],
   },

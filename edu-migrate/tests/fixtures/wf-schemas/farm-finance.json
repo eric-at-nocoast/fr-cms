@@ -1,0 +1,66 @@
+{
+  "id": "68d45471b5a202e0164a4cd0",
+  "displayName": "Farm Finances",
+  "singularName": "Farm Finance",
+  "slug": "farm-finance",
+  "createdOn": "2025-02-27T01:14:02.840Z",
+  "lastUpdated": "2026-04-01T20:18:46.507Z",
+  "fields": [
+    {
+      "id": "7181434dc61448d6446c376105ea39c9",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "module-identifier",
+      "displayName": "Module Identifier",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "b67b978a7357a586b4498cc0fbf1b8a4",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "short-description",
+      "displayName": "Short Description",
+      "helpText": null,
+      "validations": { "singleLine": false }
+    },
+    {
+      "id": "fb2e3f54f9be808931becec406a185c8",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Image",
+      "slug": "featured-image",
+      "displayName": "Featured Image",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "96d214f43205eff94197ab8ca2530075",
+      "isEditable": true,
+      "isRequired": true,
+      "type": "PlainText",
+      "slug": "name",
+      "displayName": "Name",
+      "helpText": null,
+      "validations": { "maxLength": 256 }
+    },
+    {
+      "id": "1632e5598489ef4a24c79ebdec14bcfc",
+      "isEditable": true,
+      "isRequired": true,
+      "type": "PlainText",
+      "slug": "slug",
+      "displayName": "Slug",
+      "helpText": null,
+      "validations": {
+        "maxLength": 256,
+        "messages": {
+          "pattern": "Must be alphanumerical and not contain any spaces or special characters",
+          "maxLength": "Must be less than 256 characters"
+        }
+      }
+    }
+  ]
+}

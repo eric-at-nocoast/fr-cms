@@ -10,8 +10,9 @@ export const programUpdateRecipes: Recipe[] = [
       { kind: 'scalar', from: 'slug', to: 'slug' },
       { kind: 'scalar', from: 'date-posted', to: 'publishDate' },
       { kind: 'richtext', from: 'description-new', to: 'body' },
-      // plain-text excerpt derived from description-new in transformer
-      { kind: 'scalar', from: 'excerpt', to: 'excerpt' },
+      // excerpt: derive plain-text excerpt by stripping HTML from description-new
+      // (Webflow has no `excerpt` field; it is computed by the transformer)
+      { kind: 'excerpt', from: 'description-new', to: 'excerpt' },
       { kind: 'scalar', from: 'link-to-update', to: 'officialUpdateLink' },
     ],
   },

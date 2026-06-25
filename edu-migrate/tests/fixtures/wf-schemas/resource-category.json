@@ -1,0 +1,56 @@
+{
+  "id": "68d45471b5a202e0164a4c31",
+  "displayName": "Resource Categories",
+  "singularName": "Resource Category",
+  "slug": "resource-category",
+  "createdOn": "2024-12-20T15:33:55.355Z",
+  "lastUpdated": "2026-04-01T20:18:46.092Z",
+  "fields": [
+    {
+      "id": "87f239fc8bc08ce7cbd50cdb1b972fac",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Image",
+      "slug": "thumbnail-image",
+      "displayName": "Thumbnail Image",
+      "helpText": "Shown on the Parent page hero and other places",
+      "validations": null
+    },
+    {
+      "id": "4b9a2ce9c0f66b38c2b78b62e100d8ad",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "description",
+      "displayName": "Description",
+      "helpText": null,
+      "validations": { "singleLine": false }
+    },
+    {
+      "id": "dda50788f3edb58a15cd033b06b266c4",
+      "isEditable": true,
+      "isRequired": true,
+      "type": "PlainText",
+      "slug": "name",
+      "displayName": "Name",
+      "helpText": null,
+      "validations": { "maxLength": 256 }
+    },
+    {
+      "id": "366c953afc3649ae1667f49c1a49c41c",
+      "isEditable": true,
+      "isRequired": true,
+      "type": "PlainText",
+      "slug": "slug",
+      "displayName": "Slug",
+      "helpText": null,
+      "validations": {
+        "maxLength": 256,
+        "messages": {
+          "pattern": "Must be alphanumerical and not contain any spaces or special characters",
+          "maxLength": "Must be less than 256 characters"
+        }
+      }
+    }
+  ]
+}

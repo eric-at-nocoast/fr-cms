@@ -102,7 +102,7 @@ export const eduPageRecipes: Recipe[] = [
       { kind: 'scalar', from: 'slug', to: 'slug' },
       { kind: 'scalar', from: 'short-description', to: 'summary' },
       { kind: 'asset', from: 'featured-image', to: 'heroImage' },
-      { kind: 'topic', from: 'category' },
+      { kind: 'skip', from: 'module-identifier' },
     ],
   },
 
@@ -116,7 +116,7 @@ export const eduPageRecipes: Recipe[] = [
       { kind: 'scalar', from: 'slug', to: 'slug' },
       { kind: 'scalar', from: 'description', to: 'summary' },
       { kind: 'asset', from: 'featured-image', to: 'heroImage' },
-      { kind: 'topic', from: 'category' },
+      { kind: 'skip', from: 'module-identifier' },
     ],
   },
 
@@ -131,12 +131,12 @@ export const eduPageRecipes: Recipe[] = [
       { kind: 'asset', from: 'featured-image', to: 'heroImage' },
       { kind: 'topic', from: 'category' },
       { kind: 'skip', from: 'module-identifier' },
-      // hero section
+      // hero section: only kicker + description (no hero-heading field in Webflow)
       {
         kind: 'block',
         component: 'blocks.section',
-        fields: { heading: 'hero-heading' },
-        html: ['hero-kicker', 'hero-description'],
+        fields: { kicker: 'hero-kicker' },
+        html: ['hero-description'],
       },
       // section 1
       {
@@ -148,7 +148,7 @@ export const eduPageRecipes: Recipe[] = [
       {
         kind: 'block',
         component: 'blocks.callout-cta',
-        fields: { heading: 'section-1-button-text', buttonUrl: 'section-1-button-link' },
+        fields: { heading: 'section-1-button-text', buttonUrl: 'section-1-button-url' },
       },
       // section 2
       { kind: 'block', component: 'blocks.section', fields: { heading: 'section-2-title' } },
@@ -196,29 +196,29 @@ export const eduPageRecipes: Recipe[] = [
         fields: {
           heading: 'final-section-title',
           buttonLabel: 'final-section-button-text',
-          buttonUrl: 'final-section-button-link',
+          buttonUrl: 'final-section-button-url',
         },
       },
-      // alternate CTA
+      // alternate CTA (Webflow field: alternate-cta-title, not alternate-cta-heading)
       {
         kind: 'block',
         component: 'blocks.callout-cta',
         fields: {
-          heading: 'alternate-cta-heading',
+          heading: 'alternate-cta-title',
           text: 'alternate-cta-text',
           buttonLabel: 'alternate-cta-button-text',
           buttonUrl: 'alternate-cta-button-url',
         },
       },
-      // tool CTA
+      // tool CTA (Webflow fields: tool-cta-title, tool-cta-text, tool-cta-link-text, tool-cta-link)
       {
         kind: 'block',
         component: 'blocks.callout-cta',
         fields: {
-          heading: 'tool-cta-heading',
+          heading: 'tool-cta-title',
           text: 'tool-cta-text',
-          buttonLabel: 'tool-cta-button-text',
-          buttonUrl: 'tool-cta-button-url',
+          buttonLabel: 'tool-cta-link-text',
+          buttonUrl: 'tool-cta-link',
         },
       },
     ],
@@ -233,7 +233,6 @@ export const eduPageRecipes: Recipe[] = [
       { kind: 'scalar', from: 'name', to: 'title' },
       { kind: 'scalar', from: 'slug', to: 'slug' },
       { kind: 'asset', from: 'hero-image', to: 'heroImage' },
-      { kind: 'topic', from: 'category' },
       { kind: 'skip', from: 'module-identifier' },
       // hero section
       {
@@ -255,24 +254,29 @@ export const eduPageRecipes: Recipe[] = [
         component: 'blocks.html-embed',
         fields: { title: 'google-form-section-title', label: 'iframe-title', src: 'iframe-src' },
       },
-      // section 2
+      // section 2 (Webflow: section-2-title, section-2-text)
       {
         kind: 'block',
         component: 'blocks.section',
-        fields: { heading: 'section-2-headline' },
-        html: ['section-2-description'],
+        fields: { heading: 'section-2-title' },
+        html: ['section-2-text'],
       },
-      // section 3 + callout
+      // section 2 CTA
+      {
+        kind: 'block',
+        component: 'blocks.callout-cta',
+        fields: { buttonLabel: 'section-2-button-text', buttonUrl: 'section-2-button-url' },
+      },
+      // section 3 (Webflow: section-3-title; no section-3-description, only button fields)
       {
         kind: 'block',
         component: 'blocks.section',
-        fields: { heading: 'section-3-headline' },
-        html: ['section-3-description'],
+        fields: { heading: 'section-3-title' },
       },
       {
         kind: 'block',
         component: 'blocks.callout-cta',
-        fields: { heading: 'section-3-callout-heading', text: 'section-3-callout-text' },
+        fields: { buttonLabel: 'section-3-button-text', buttonUrl: 'section-3-button-url' },
       },
       // slideshow embed
       { kind: 'block', component: 'blocks.html-embed', fields: { src: 'iframe-slideshow-src' } },
@@ -282,11 +286,11 @@ export const eduPageRecipes: Recipe[] = [
         component: 'blocks.html-embed',
         fields: { title: 'google-form-title', src: 'google-form-embed-src' },
       },
-      // second google form
+      // second google form (Webflow: second-google-form-src, not second-google-form-embed-src)
       {
         kind: 'block',
         component: 'blocks.html-embed',
-        fields: { title: 'second-google-form-title', src: 'second-google-form-embed-src' },
+        fields: { title: 'second-google-form-title', src: 'second-google-form-src' },
       },
     ],
   },
@@ -315,8 +319,8 @@ export const eduPageRecipes: Recipe[] = [
       {
         kind: 'block',
         component: 'blocks.image-text',
-        fields: { image: 'image-text-pair-image-1' },
-        html: ['image-text-pair-content-1'],
+        fields: { image: 'image-text-pair-image' },
+        html: ['image-text-pair-content'],
       },
       {
         kind: 'block',
@@ -336,7 +340,10 @@ export const eduPageRecipes: Recipe[] = [
         component: 'blocks.section',
         fields: { heading: 'section-heading-2', subheading: 'subheading-2' },
       },
-      // icon card-grid x3
+      // icon card-grid x3 (icon-svg-code fields are skipped — no Strapi target for raw SVG)
+      { kind: 'skip', from: 'icon-svg-code' },
+      { kind: 'skip', from: 'icon-2-svg-code' },
+      { kind: 'skip', from: 'icon-3-svg-code' },
       {
         kind: 'block',
         component: 'blocks.card-grid',
@@ -435,7 +442,6 @@ export const eduPageRecipes: Recipe[] = [
     rules: [
       { kind: 'scalar', from: 'name', to: 'title' },
       { kind: 'scalar', from: 'slug', to: 'slug' },
-      { kind: 'topic', from: 'category' },
       { kind: 'block', component: 'blocks.video', fields: { url: 'video' } },
       { kind: 'block', component: 'blocks.rich-text', fields: {}, html: ['plain-text'] },
     ],
@@ -451,6 +457,8 @@ export const eduPageRecipes: Recipe[] = [
       { kind: 'scalar', from: 'name', to: 'title' },
       { kind: 'scalar', from: 'slug', to: 'slug' },
       { kind: 'scalar', from: 'subtitle', to: 'summary' },
+      { kind: 'skip', from: 'category' }, // topic fixed via fixedTopicSlug
+      { kind: 'skip', from: 'module-identifier' },
       {
         kind: 'block',
         component: 'blocks.video',
@@ -472,6 +480,8 @@ export const eduPageRecipes: Recipe[] = [
       { kind: 'scalar', from: 'slug', to: 'slug' },
       { kind: 'scalar', from: 'short-description', to: 'summary' },
       { kind: 'asset', from: 'main-image', to: 'heroImage' },
+      { kind: 'skip', from: 'category' }, // topic fixed via fixedTopicSlug
+      { kind: 'skip', from: 'module-identifier' },
       { kind: 'block', component: 'blocks.rich-text', fields: {}, html: ['content-body'] },
       { kind: 'block', component: 'blocks.html-embed', fields: { src: 'google-form-script' } },
       {

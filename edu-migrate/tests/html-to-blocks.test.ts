@@ -50,3 +50,7 @@ it('image becomes image block', () => {
     children: [{ type: 'text', text: '' }],
   });
 });
+it('empty list emits no list block', () => {
+  expect(htmlToBlocks('<ul></ul>')).toEqual([]);
+  expect(htmlToBlocks('<ol>   </ol>')).toEqual([]);
+});

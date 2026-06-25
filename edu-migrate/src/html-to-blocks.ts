@@ -41,10 +41,13 @@ function collectBlocks($: cheerio.CheerioAPI, nodes: AnyNode[], out: BlockNode[]
       });
     } else if (tag === 'ul' || tag === 'ol') {
       flush();
-      out.push(listOf($, el, tag === 'ol' ? 'ordered' : 'unordered'));
+      const list = listOf($, el, tag === 'ol' ? 'ordered' : 'unordered');
+      if (list.children.length > 0) {
+        out.push(list);
+      }
     } else if (tag === 'img') {
       flush();
-      out.push(imageOf($, el));
+      out.push(imageOf(el));
     } else if (tag === 'br') {
       looseInline.push({ type: 'text', text: '\n' });
     } else if (['div', 'section', 'span', 'figure'].includes(tag)) {
@@ -63,7 +66,7 @@ function listOf($: cheerio.CheerioAPI, el: Element, format: 'ordered' | 'unorder
   return { type: 'list', format, children: items };
 }
 
-function imageOf($: cheerio.CheerioAPI, el: Element): BlockNode {
+function imageOf(el: Element): BlockNode {
   const url = el.attribs.src ?? '';
   const alt = el.attribs.alt ?? '';
   return {

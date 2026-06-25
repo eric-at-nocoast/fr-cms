@@ -57,6 +57,13 @@ describe('sanitizeSvg', () => {
     expect(out).toContain('<path');
   });
 
+  it('strips a multiline self-closing script tag', () => {
+    const out = sanitizeSvg('<svg><script\ntype="text/javascript"/><circle r="5"/></svg>');
+    expect(out).not.toContain('<script');
+    expect(out).not.toContain('type="text/javascript"');
+    expect(out).toContain('<circle');
+  });
+
   it('returns empty string for non-svg input', () => {
     expect(sanitizeSvg('<div>nope</div>')).toBe('');
   });

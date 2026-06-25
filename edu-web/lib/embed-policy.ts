@@ -34,7 +34,7 @@ export function sanitizeSvg(raw: string): string {
   let svg = raw;
   // Drop script/foreignObject elements entirely.
   svg = svg.replace(/<\s*(script|foreignObject)[\s\S]*?<\s*\/\s*\1\s*>/gi, '');
-  svg = svg.replace(/<\s*(script|foreignObject)[^>]*\/\s*>/gi, '');
+  svg = svg.replace(/<\s*(script|foreignObject)[\s\S]*?\/\s*>/gi, '');
   // Drop on* event handler attributes.
   svg = svg.replace(/\son[a-z]+\s*=\s*("[^"]*"|'[^']*'|[^\s>]+)/gi, '');
   // Drop href / xlink:href (external refs).

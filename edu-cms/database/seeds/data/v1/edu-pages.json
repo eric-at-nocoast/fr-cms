@@ -591,6 +591,7 @@
       "alt": "",
       "url": "https://cdn.prod.website-files.com/68d45471b5a202e0164a4a58/68d45471b5a202e0164a53d4_pay.jpg"
     },
+    "topicSlug": "farm-finance",
     "body": [],
     "kind": "article",
     "sourceId": "68d45471b5a202e0164a5306",
@@ -607,6 +608,7 @@
       "alt": "",
       "url": "https://cdn.prod.website-files.com/68d45471b5a202e0164a4a58/68d45471b5a202e0164a53d1_intro.png"
     },
+    "topicSlug": "new-farmer",
     "body": [],
     "kind": "landing",
     "sourceId": "68d45471b5a202e0164a5317",
@@ -1009,6 +1011,7 @@
       "alt": "",
       "url": "https://cdn.prod.website-files.com/68d45471b5a202e0164a4a58/68d45471b5a202e0164a53cc_elap-3.jpg"
     },
+    "topicSlug": "elap",
     "body": [
       {
         "__component": "blocks.section",
@@ -1086,6 +1089,7 @@
       "alt": "",
       "url": "https://cdn.prod.website-files.com/68d45471b5a202e0164a4a58/68d45471b5a202e0164a53ca_bees%20(1).jpg"
     },
+    "topicSlug": "elap",
     "body": [
       {
         "__component": "blocks.section",
@@ -1165,6 +1169,7 @@
       "alt": "",
       "url": "https://cdn.prod.website-files.com/68d45471b5a202e0164a4a58/68d45471b5a202e0164a53cb_cattle%20(1).jpg"
     },
+    "topicSlug": "elap",
     "body": [
       {
         "__component": "blocks.section",
@@ -2426,6 +2431,7 @@
   {
     "title": "Farm Service Agency Loan Types",
     "slug": "loan-farm-service-agency-loan-types",
+    "topicSlug": "fsa-farm-loans",
     "body": [
       {
         "__component": "blocks.video",
@@ -2440,6 +2446,7 @@
   {
     "title": "Farm Service Agency Direct Loan Process",
     "slug": "fsa-direct-loan-process",
+    "topicSlug": "fsa-farm-loans",
     "body": [
       {
         "__component": "blocks.video",
@@ -2454,6 +2461,7 @@
   {
     "title": "Et Et",
     "slug": "et-et",
+    "topicSlug": "fsa-farm-loans",
     "body": [
       {
         "__component": "blocks.video",
@@ -2482,6 +2490,7 @@
   {
     "title": "Non Aut",
     "slug": "non-aut",
+    "topicSlug": "fsa-farm-loans",
     "body": [
       {
         "__component": "blocks.video",
@@ -2510,6 +2519,7 @@
   {
     "title": "At Rerum Labore",
     "slug": "at-rerum-labore",
+    "topicSlug": "fsa-farm-loans",
     "body": [
       {
         "__component": "blocks.video",
@@ -2538,6 +2548,7 @@
   {
     "title": "ELAP & LIP Education ",
     "slug": "elap-lip-education",
+    "topicSlug": "fsa-farm-loans",
     "body": [
       {
         "__component": "blocks.rich-text",
@@ -2563,6 +2574,7 @@
     "title": "Livestock Indemnity Program (LIP) Application Assistance Tool",
     "slug": "livestock-indemnity-program-lip-application-assistance-tool",
     "summary": "Using this tool will ensure you have an easy, efficient Livestock Indemnity Program application experience!",
+    "topicSlug": "fsa-farm-loans",
     "body": [
       {
         "__component": "blocks.rich-text",
@@ -2606,6 +2618,7 @@
     "title": "How To Create a Balance Sheet Part 3: Liabilities",
     "slug": "how-to-create-a-balance-sheet-part-3-liabilities",
     "summary": " This video provides a step-by-step guide on completing the farm liabilities section of the USDA Farm Service Agency Form FSA 2001 for direct loan assistance, covering how to list and calculate farm and personal liabilities, including accounts payable, notes payable, intermediate and long-term debts, and credit card debts, emphasizing the importance of accurate record-keeping and financial management for a successful loan application.",
+    "topicSlug": "fsa-farm-loans",
     "body": [
       {
         "__component": "blocks.video",
@@ -2717,6 +2730,7 @@
     "title": "How To Create a Balance Sheet Part 2: Assets",
     "slug": "how-to-create-a-balance-sheet-part-2-assets",
     "summary": "This video is a detailed walkthrough on how to complete the balance sheet section (Part H) of the USDA Farm Service Agency Form FSA 2001 for direct loan assistance, including how to accurately list and value farm assets, such as cash, accounts receivable, crop inventory, growing crops, market livestock, prepaid expenses, machinery, and real estate, emphasizing the importance of accurate recordkeeping and valuation for a successful loan application.",
+    "topicSlug": "fsa-farm-loans",
     "body": [
       {
         "__component": "blocks.video",
@@ -2843,6 +2857,7 @@
     "title": "How To Create a Balance Sheet Part 1: Introduction",
     "slug": "how-to-create-a-balance-sheet-part-1-introduction",
     "summary": "This video is a guide for farmers on preparing a balance sheet for FSA loan applications, explaining this document's importance, key terms, and where to find necessary information. It also provides advice on valuing assets like livestock or crops, the frequency of updates, and handling situations where liabilities exceed assets, emphasizing accuracy and transparency in the application process.",
+    "topicSlug": "fsa-farm-loans",
     "body": [
       {
         "__component": "blocks.video",
@@ -2954,6 +2969,7 @@
     "title": "Preparing for the FSA Online Loan Application",
     "slug": "preparing-for-the-fsa-online-loan-application",
     "summary": "Discover the ease of securing agricultural credit with the USDA Farm Service Agency's online Direct Loan application, streamlining your journey with paperless submissions, electronic signatures, and comprehensive support for crafting your farm's financial plan.",
+    "topicSlug": "fsa-farm-loans",
     "body": [
       {
         "__component": "blocks.video",
@@ -3050,6 +3066,7 @@
     "title": "How to Sign Up for a Farmers.gov Account",
     "slug": "how-to-sign-up-for-a-farmer-gov-account",
     "summary": "This video introduces the USDA Farm Service Agency's online application for Direct Loans, designed to streamline processes, improve customer service, and expand credit access, featuring a paperless, interactive guided application with electronic signature and document attachment capabilities, initially available for individual producers with plans to expand access in the future.",
+    "topicSlug": "fsa-farm-loans",
     "body": [
       {
         "__component": "blocks.video",
@@ -3176,6 +3193,7 @@
     "title": "How to Apply for a Guaranteed Loan",
     "slug": "how-to-apply-for-a-guaranteed-loan",
     "summary": "This video explains the FSA Guaranteed Loan process, through which commercial lenders provide loans with a guarantee against loss by the FSA up to 95%, outlining steps from initial lender consultation to FSA review and approval, including the handling of fees, servicing expectations, and recourse in case of non-approval.",
+    "topicSlug": "fsa-farm-loans",
     "body": [
       {
         "__component": "blocks.video",
@@ -3272,6 +3290,7 @@
     "title": "How to Apply for a Direct Loan",
     "slug": "how-to-apply-for-a-direct-loan",
     "summary": "This video provides a comprehensive guide on how to apply for FSA Direct Loans, detailing the steps from determining eligibility to receiving loan approval, and emphasizes the support available through the Farm Service Agency to help farmers start, expand, or sustain their agricultural operations.",
+    "topicSlug": "fsa-farm-loans",
     "body": [
       {
         "__component": "blocks.video",
@@ -3368,6 +3387,7 @@
     "title": "What are Farm Service Agency Loans and How Do I Apply?",
     "slug": "what-are-farm-service-agency-loans-and-how-do-i-apply",
     "summary": "This video provides an overview of the Farm Service Agency's loan programs, covering various loan types like Farm Ownership, Operating, and Microloans tailored for different farming needs.",
+    "topicSlug": "fsa-farm-loans",
     "body": [
       {
         "__component": "blocks.video",
@@ -3460,6 +3480,7 @@
       "alt": "",
       "url": "https://cdn.prod.website-files.com/68d45471b5a202e0164a4a58/68d45471b5a202e0164a53c9_beesfarm%20(1).jpg"
     },
+    "topicSlug": "toolbox",
     "body": [
       {
         "__component": "blocks.rich-text",
@@ -3600,6 +3621,7 @@
       "alt": "",
       "url": "https://cdn.prod.website-files.com/62571614c211458502d61d72/676599366075b39eb089400a_snowing.jpg"
     },
+    "topicSlug": "toolbox",
     "body": [
       {
         "__component": "blocks.rich-text",

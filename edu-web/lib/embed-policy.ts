@@ -28,7 +28,14 @@ function looksLikeSvg(s: string | undefined): boolean {
   return !!s && /<svg[\s>]/i.test(s);
 }
 
-/** Allowlist-sanitize an SVG string. Returns '' if the input is not an <svg>. */
+/**
+ * Best-effort denylist-sanitize an SVG string for inline rendering: strips
+ * <script>/<foreignObject>, on* handlers, href/xlink:href, and javascript:.
+ * Returns '' if the input is not an <svg>. NOTE: this is a regex denylist, not a
+ * parse-based element/attribute allowlist — intended as defense-in-depth alongside
+ * a CSP, not a sole XSS control. The migration routes no SVG here in v1
+ * (icon-svg-code fields are skipped), so this path is exercised only by tests.
+ */
 export function sanitizeSvg(raw: string): string {
   if (!looksLikeSvg(raw)) return '';
   let svg = raw;

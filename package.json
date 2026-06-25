@@ -29,7 +29,8 @@
     "examples/*/src/plugins/*",
     ".github/actions/*",
     "scripts/*",
-    "edu-cms"
+    "edu-cms",
+    "edu-web"
   ],
   "scripts": {
     "build": "nx run-many --targets build:code,build:types --nx-ignore-cycles",

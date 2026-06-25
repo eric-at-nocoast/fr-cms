@@ -1,0 +1,38 @@
+{
+  "name": "edu-web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "NEXT_TELEMETRY_DISABLED=1 next dev",
+    "build": "NEXT_TELEMETRY_DISABLED=1 next build",
+    "start": "NEXT_TELEMETRY_DISABLED=1 next start",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "e2e": "playwright test"
+  },
+  "dependencies": {
+    "@strapi/blocks-react-renderer": "1.0.2",
+    "@strapi/client": "1.6.2",
+    "@trussworks/react-uswds": "11.1.0",
+    "@uswds/uswds": "3.13.0",
+    "next": "16.2.9",
+    "react": "19.2.7",
+    "react-dom": "19.2.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.49.1",
+    "@testing-library/jest-dom": "6.4.6",
+    "@testing-library/react": "16.1.0",
+    "@types/node": "22.10.2",
+    "@types/react": "19.0.2",
+    "@types/react-dom": "19.0.2",
+    "@vitejs/plugin-react": "4.3.4",
+    "jsdom": "25.0.1",
+    "sass": "1.83.0",
+    "typescript": "5.4.5",
+    "vitest": "2.1.8"
+  },
+  "engines": {
+    "node": ">=22.0.0 <=26.x.x"
+  }
+}

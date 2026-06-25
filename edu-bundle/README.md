@@ -80,9 +80,12 @@ The same images run in production — change only environment variables:
 2. **Uploads → S3:** set `UPLOAD_PROVIDER=aws-s3`, `AWS_REGION`, `S3_BUCKET`.
    Credentials come from the **EC2 instance IAM role** (no static keys). Optionally
    set `S3_BASE_URL` for a CDN.
-3. **Public URL / TLS:** set `PUBLIC_URL` to the real hostname. Enable Caddy
-   auto-HTTPS (remove `auto_https off` and bind `:443`) or terminate TLS at an
-   ALB in front of Caddy.
+3. **Public URL / TLS:** set `PUBLIC_URL` to the real hostname. The compose file
+   maps `PUBLIC_URL` to Strapi's `SERVER_URL` (and the media CSP / image host), so
+   it is the single knob for the public origin — if you run the `edu-cms` image
+   directly without this compose file, set `SERVER_URL` yourself instead. Enable
+   Caddy auto-HTTPS (remove `auto_https off` and bind `:443`) or terminate TLS at
+   an ALB in front of Caddy.
 
 ## Security / ATO notes
 

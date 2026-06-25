@@ -4,11 +4,12 @@
   "private": true,
   "scripts": {
     "dev": "NEXT_TELEMETRY_DISABLED=1 next dev",
-    "build": "NEXT_TELEMETRY_DISABLED=1 next build",
+    "build": "NEXT_TELEMETRY_DISABLED=1 next build --webpack",
     "start": "NEXT_TELEMETRY_DISABLED=1 next start",
     "test": "vitest run",
     "test:watch": "vitest",
-    "e2e": "playwright test"
+    "e2e": "playwright test",
+    "postinstall": "node -e \"const fs=require('fs');const src=require('path').resolve(__dirname,'node_modules/@uswds/uswds/dist');if(!fs.existsSync(src)){const alt=require('path').resolve(__dirname,'../node_modules/@uswds/uswds/dist');if(fs.existsSync(alt)){fs.cpSync(alt+'/img','public/uswds/img',{recursive:true});fs.cpSync(alt+'/fonts','public/uswds/fonts',{recursive:true})}}else{fs.cpSync(src+'/img','public/uswds/img',{recursive:true});fs.cpSync(src+'/fonts','public/uswds/fonts',{recursive:true})};\""
   },
   "dependencies": {
     "@strapi/blocks-react-renderer": "1.0.2",

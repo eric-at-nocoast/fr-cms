@@ -4,7 +4,10 @@ import path from 'node:path';
 const nextConfig = {
   output: 'standalone',
   sassOptions: {
-    includePaths: [path.join(process.cwd(), 'node_modules/@uswds/uswds/packages')],
+    loadPaths: [
+      path.join(process.cwd(), 'node_modules/@uswds/uswds/packages'),
+      path.join(process.cwd(), '../node_modules/@uswds/uswds/packages'),
+    ],
   },
   images: { unoptimized: false, remotePatterns: [{ protocol: 'https', hostname: '**' }] },
 };

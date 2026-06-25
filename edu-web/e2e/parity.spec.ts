@@ -12,7 +12,7 @@ test('all edu-pages render every block with no blanks, correct order, axe-clean'
   page,
 }) => {
   const res = await page.request.get(
-    `${STRAPI}/api/edu-pages?pagination[pageSize]=100&populate[topic]=*&populate[body]=*`
+    `${STRAPI}/api/edu-pages?pagination[pageSize]=100&populate[topic]=true&populate[body][populate]=*`
   );
   const json = await res.json();
   const pages: any[] = json.data;

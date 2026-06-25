@@ -34,6 +34,18 @@ const nextConfig = {
     unoptimized: process.env.NEXT_IMAGE_UNOPTIMIZED === 'true',
     remotePatterns,
   },
+  // Strapi's local upload provider serves media at relative `/uploads/...` paths.
+  // In the bundle these resolve same-origin (Caddy proxies them to the CMS). When
+  // edu-web and the CMS run on separate origins (e.g. local dev / parity harness),
+  // proxy `/uploads/*` to the CMS so relative media URLs and next/image resolve.
+  async rewrites() {
+    return [
+      {
+        source: '/uploads/:path*',
+        destination: `${strapiUrl.origin}/uploads/:path*`,
+      },
+    ];
+  },
 };
 
 export default nextConfig;

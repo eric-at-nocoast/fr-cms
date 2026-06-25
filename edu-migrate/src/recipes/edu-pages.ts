@@ -1,0 +1,485 @@
+import type { Recipe } from './types';
+
+export const eduPageRecipes: Recipe[] = [
+  // crop-insurance (42 fields)
+  {
+    source: 'crop-insurance',
+    target: 'edu-page',
+    kind: 'article',
+    rules: [
+      { kind: 'scalar', from: 'name', to: 'title' },
+      { kind: 'scalar', from: 'slug', to: 'slug' },
+      { kind: 'scalar', from: 'descriptive-text', to: 'summary' },
+      { kind: 'asset', from: 'featured-image', to: 'heroImage' },
+      { kind: 'topic', from: 'category' },
+      { kind: 'skip', from: 'module-identifier' },
+      {
+        kind: 'block',
+        component: 'blocks.section',
+        fields: { heading: 'module-1-headline' },
+        html: ['module-1-description'],
+      },
+      {
+        kind: 'block',
+        component: 'blocks.callout-cta',
+        fields: { heading: 'callout-heading', text: 'callout-text' },
+      },
+      {
+        kind: 'block',
+        component: 'blocks.card-grid',
+        fields: {},
+        html: ['card-1-content', 'card-2-content', 'card-3-content', 'card-4-content'],
+      },
+      {
+        kind: 'block',
+        component: 'blocks.section',
+        fields: { heading: 'module-2-headline' },
+        html: ['module-2-description'],
+      },
+      {
+        kind: 'block',
+        component: 'blocks.card-grid',
+        fields: {},
+        html: ['card-5-content', 'card-6-content', 'card-7-content', 'card-8-content'],
+      },
+      {
+        kind: 'block',
+        component: 'blocks.section',
+        fields: {
+          kicker: 'module-3-title-kicker',
+          heading: 'module-3-headline',
+          image: 'module-3-image',
+          calloutHeading: 'module-3-callout-heading',
+          calloutText: 'module-3-callout-text',
+        },
+        html: ['module-3-description'],
+      },
+      {
+        kind: 'block',
+        component: 'blocks.section',
+        fields: {
+          kicker: 'module-4-title-kicker',
+          heading: 'module-4-headline',
+          image: 'module-4-image',
+          calloutHeading: 'module-4-callout-heading',
+          calloutText: 'module-4-callout-text',
+        },
+        html: ['module-4-description'],
+      },
+      {
+        kind: 'block',
+        component: 'blocks.section',
+        fields: { kicker: 'module-5-title-kicker', heading: 'module-5-headline' },
+        html: ['module-5-description'],
+      },
+      {
+        kind: 'block',
+        component: 'blocks.card-grid',
+        fields: {},
+        html: ['module-5-card', 'module-5-card-2'],
+      },
+      {
+        kind: 'block',
+        component: 'blocks.callout-cta',
+        fields: {
+          heading: 'cta-headline',
+          text: 'cta-description',
+          buttonLabel: 'cta-button-text',
+          buttonUrl: 'cta-button-url',
+        },
+      },
+      { kind: 'block', component: 'blocks.rich-text', fields: {}, html: ['additional-resources'] },
+    ],
+  },
+
+  // farm-finance (5 fields)
+  {
+    source: 'farm-finance',
+    target: 'edu-page',
+    kind: 'article',
+    rules: [
+      { kind: 'scalar', from: 'name', to: 'title' },
+      { kind: 'scalar', from: 'slug', to: 'slug' },
+      { kind: 'scalar', from: 'short-description', to: 'summary' },
+      { kind: 'asset', from: 'featured-image', to: 'heroImage' },
+      { kind: 'topic', from: 'category' },
+    ],
+  },
+
+  // getting-started (5 fields) — kind: landing
+  {
+    source: 'getting-started',
+    target: 'edu-page',
+    kind: 'landing',
+    rules: [
+      { kind: 'scalar', from: 'name', to: 'title' },
+      { kind: 'scalar', from: 'slug', to: 'slug' },
+      { kind: 'scalar', from: 'description', to: 'summary' },
+      { kind: 'asset', from: 'featured-image', to: 'heroImage' },
+      { kind: 'topic', from: 'category' },
+    ],
+  },
+
+  // disaster-assistance (38 fields)
+  {
+    source: 'disaster-assistance',
+    target: 'edu-page',
+    kind: 'article',
+    rules: [
+      { kind: 'scalar', from: 'name', to: 'title' },
+      { kind: 'scalar', from: 'slug', to: 'slug' },
+      { kind: 'asset', from: 'featured-image', to: 'heroImage' },
+      { kind: 'topic', from: 'category' },
+      { kind: 'skip', from: 'module-identifier' },
+      // hero section
+      {
+        kind: 'block',
+        component: 'blocks.section',
+        fields: { heading: 'hero-heading' },
+        html: ['hero-kicker', 'hero-description'],
+      },
+      // section 1
+      {
+        kind: 'block',
+        component: 'blocks.section',
+        fields: { heading: 'section-1-heading' },
+        html: ['section-1-text'],
+      },
+      {
+        kind: 'block',
+        component: 'blocks.callout-cta',
+        fields: { heading: 'section-1-button-text', buttonUrl: 'section-1-button-link' },
+      },
+      // section 2
+      { kind: 'block', component: 'blocks.section', fields: { heading: 'section-2-title' } },
+      // section 3
+      {
+        kind: 'block',
+        component: 'blocks.section',
+        fields: { heading: 'section-3-title' },
+        html: ['section-3-text'],
+      },
+      // slideshow embed
+      {
+        kind: 'block',
+        component: 'blocks.html-embed',
+        fields: { title: 'slideshow-embed-title', src: 'slideshow-src' },
+      },
+      // section 4
+      { kind: 'block', component: 'blocks.section', fields: { heading: 'section-4-title' } },
+      // facts card-grid (4 fact cards)
+      {
+        kind: 'block',
+        component: 'blocks.card-grid',
+        fields: {},
+        html: [
+          'fact-1-title',
+          'fact-1-text',
+          'fact-2-title',
+          'fact-2-text',
+          'fact-3-title',
+          'fact-3-text',
+          'fact-4-title',
+          'fact-4-text',
+        ],
+      },
+      // checklist embed
+      {
+        kind: 'block',
+        component: 'blocks.html-embed',
+        fields: { title: 'section-5-title-checklist-embed', src: 'checklist-embed-src' },
+      },
+      // final CTA
+      {
+        kind: 'block',
+        component: 'blocks.callout-cta',
+        fields: {
+          heading: 'final-section-title',
+          buttonLabel: 'final-section-button-text',
+          buttonUrl: 'final-section-button-link',
+        },
+      },
+      // alternate CTA
+      {
+        kind: 'block',
+        component: 'blocks.callout-cta',
+        fields: {
+          heading: 'alternate-cta-heading',
+          text: 'alternate-cta-text',
+          buttonLabel: 'alternate-cta-button-text',
+          buttonUrl: 'alternate-cta-button-url',
+        },
+      },
+      // tool CTA
+      {
+        kind: 'block',
+        component: 'blocks.callout-cta',
+        fields: {
+          heading: 'tool-cta-heading',
+          text: 'tool-cta-text',
+          buttonLabel: 'tool-cta-button-text',
+          buttonUrl: 'tool-cta-button-url',
+        },
+      },
+    ],
+  },
+
+  // elap (23 fields)
+  {
+    source: 'elap',
+    target: 'edu-page',
+    kind: 'article',
+    rules: [
+      { kind: 'scalar', from: 'name', to: 'title' },
+      { kind: 'scalar', from: 'slug', to: 'slug' },
+      { kind: 'asset', from: 'hero-image', to: 'heroImage' },
+      { kind: 'topic', from: 'category' },
+      { kind: 'skip', from: 'module-identifier' },
+      // hero section
+      {
+        kind: 'block',
+        component: 'blocks.section',
+        fields: { kicker: 'hero-kicker' },
+        html: ['hero-description'],
+      },
+      // optional list section
+      {
+        kind: 'block',
+        component: 'blocks.section',
+        fields: { heading: 'optional-list-section-title' },
+        html: ['optional-list-text'],
+      },
+      // google form section 1
+      {
+        kind: 'block',
+        component: 'blocks.html-embed',
+        fields: { title: 'google-form-section-title', label: 'iframe-title', src: 'iframe-src' },
+      },
+      // section 2
+      {
+        kind: 'block',
+        component: 'blocks.section',
+        fields: { heading: 'section-2-headline' },
+        html: ['section-2-description'],
+      },
+      // section 3 + callout
+      {
+        kind: 'block',
+        component: 'blocks.section',
+        fields: { heading: 'section-3-headline' },
+        html: ['section-3-description'],
+      },
+      {
+        kind: 'block',
+        component: 'blocks.callout-cta',
+        fields: { heading: 'section-3-callout-heading', text: 'section-3-callout-text' },
+      },
+      // slideshow embed
+      { kind: 'block', component: 'blocks.html-embed', fields: { src: 'iframe-slideshow-src' } },
+      // google form 2
+      {
+        kind: 'block',
+        component: 'blocks.html-embed',
+        fields: { title: 'google-form-title', src: 'google-form-embed-src' },
+      },
+      // second google form
+      {
+        kind: 'block',
+        component: 'blocks.html-embed',
+        fields: { title: 'second-google-form-title', src: 'second-google-form-embed-src' },
+      },
+    ],
+  },
+
+  // urban-agriculture (51 fields)
+  {
+    source: 'urban-agriculture',
+    target: 'edu-page',
+    kind: 'article',
+    rules: [
+      { kind: 'scalar', from: 'name', to: 'title' },
+      { kind: 'scalar', from: 'slug', to: 'slug' },
+      { kind: 'scalar', from: 'short-description-text', to: 'summary' },
+      { kind: 'asset', from: 'main-image', to: 'heroImage' },
+      { kind: 'topic', from: 'category' },
+      { kind: 'skip', from: 'module-identifier' },
+      // content body rich text
+      { kind: 'block', component: 'blocks.rich-text', fields: {}, html: ['content-body'] },
+      // section 1
+      {
+        kind: 'block',
+        component: 'blocks.section',
+        fields: { heading: 'section-heading', subheading: 'subheading-1' },
+      },
+      // image-text pairs x3
+      {
+        kind: 'block',
+        component: 'blocks.image-text',
+        fields: { image: 'image-text-pair-image-1' },
+        html: ['image-text-pair-content-1'],
+      },
+      {
+        kind: 'block',
+        component: 'blocks.image-text',
+        fields: { image: 'image-text-pair-image-2' },
+        html: ['image-text-pair-content-2'],
+      },
+      {
+        kind: 'block',
+        component: 'blocks.image-text',
+        fields: { image: 'image-text-pair-image-3' },
+        html: ['image-text-pair-content-3'],
+      },
+      // section 2
+      {
+        kind: 'block',
+        component: 'blocks.section',
+        fields: { heading: 'section-heading-2', subheading: 'subheading-2' },
+      },
+      // icon card-grid x3
+      {
+        kind: 'block',
+        component: 'blocks.card-grid',
+        fields: {},
+        html: [
+          'card-1-heading',
+          'card-1-text',
+          'card-2-heading',
+          'card-2-text',
+          'card-3-heading',
+          'card-3-text',
+        ],
+      },
+      // section 3
+      {
+        kind: 'block',
+        component: 'blocks.section',
+        fields: { heading: 'section-heading-3', subheading: 'subheading-3' },
+      },
+      // image-text x4
+      {
+        kind: 'block',
+        component: 'blocks.image-text',
+        fields: { image: 'text-and-image-1-image' },
+        html: ['text-and-image-1-text'],
+      },
+      {
+        kind: 'block',
+        component: 'blocks.image-text',
+        fields: { image: 'text-and-image-2-image' },
+        html: ['text-and-image-2-text'],
+      },
+      {
+        kind: 'block',
+        component: 'blocks.image-text',
+        fields: { image: 'text-and-image-3-image' },
+        html: ['text-and-image-3-text'],
+      },
+      {
+        kind: 'block',
+        component: 'blocks.image-text',
+        fields: { image: 'text-and-image-4-image' },
+        html: ['text-and-image-4-text'],
+      },
+      // large text block
+      { kind: 'block', component: 'blocks.rich-text', fields: {}, html: ['large-text-block'] },
+      // large text block with button + CTA
+      {
+        kind: 'block',
+        component: 'blocks.section',
+        fields: { heading: 'large-text-block-with-button' },
+      },
+      {
+        kind: 'block',
+        component: 'blocks.callout-cta',
+        fields: { buttonLabel: 'button-text', buttonUrl: 'button-url-2' },
+      },
+      // single column section
+      {
+        kind: 'block',
+        component: 'blocks.section',
+        fields: { image: 'single-column-section-image' },
+        html: ['single-column-section-text'],
+      },
+      // small card links grid
+      {
+        kind: 'block',
+        component: 'blocks.card-grid',
+        fields: {},
+        html: [
+          'small-card-1-title',
+          'small-card-1-link',
+          'small-card-2-title',
+          'small-card-2-link',
+          'small-card-3-title',
+          'small-card-3-link',
+        ],
+      },
+      // google form embeds
+      { kind: 'block', component: 'blocks.html-embed', fields: { src: 'google-form-script' } },
+      {
+        kind: 'block',
+        component: 'blocks.html-embed',
+        fields: { src: 'google-form-script-2-optional' },
+      },
+      // related resources
+      { kind: 'block', component: 'blocks.rich-text', fields: {}, html: ['related-resources'] },
+    ],
+  },
+
+  // usda-101 (4 fields)
+  {
+    source: 'usda-101',
+    target: 'edu-page',
+    kind: 'article',
+    rules: [
+      { kind: 'scalar', from: 'name', to: 'title' },
+      { kind: 'scalar', from: 'slug', to: 'slug' },
+      { kind: 'topic', from: 'category' },
+      { kind: 'block', component: 'blocks.video', fields: { url: 'video' } },
+      { kind: 'block', component: 'blocks.rich-text', fields: {}, html: ['plain-text'] },
+    ],
+  },
+
+  // usda — FSA Loan Programs (9 fields), fixed topic: fsa-farm-loans
+  {
+    source: 'usda',
+    target: 'edu-page',
+    kind: 'article',
+    fixedTopicSlug: 'fsa-farm-loans',
+    rules: [
+      { kind: 'scalar', from: 'name', to: 'title' },
+      { kind: 'scalar', from: 'slug', to: 'slug' },
+      { kind: 'scalar', from: 'subtitle', to: 'summary' },
+      {
+        kind: 'block',
+        component: 'blocks.video',
+        fields: { coverImage: 'video-cover', url: 'video-url-hash' },
+      },
+      { kind: 'block', component: 'blocks.rich-text', fields: {}, html: ['post-body-3'] },
+      { kind: 'block', component: 'blocks.rich-text', fields: {}, html: ['post-body-4'] },
+    ],
+  },
+
+  // tools (10 fields), fixed topic: toolbox
+  {
+    source: 'tools',
+    target: 'edu-page',
+    kind: 'article',
+    fixedTopicSlug: 'toolbox',
+    rules: [
+      { kind: 'scalar', from: 'name', to: 'title' },
+      { kind: 'scalar', from: 'slug', to: 'slug' },
+      { kind: 'scalar', from: 'short-description', to: 'summary' },
+      { kind: 'asset', from: 'main-image', to: 'heroImage' },
+      { kind: 'block', component: 'blocks.rich-text', fields: {}, html: ['content-body'] },
+      { kind: 'block', component: 'blocks.html-embed', fields: { src: 'google-form-script' } },
+      {
+        kind: 'block',
+        component: 'blocks.html-embed',
+        fields: { src: 'google-form-script-2-optional' },
+      },
+      { kind: 'block', component: 'blocks.rich-text', fields: {}, html: ['related-resources'] },
+    ],
+  },
+];

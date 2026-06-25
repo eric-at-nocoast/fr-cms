@@ -1,8 +1,11 @@
 import { setupStrapi, teardownStrapi } from './helpers/strapi';
-import { seedCropInsurance } from '../database/seeds/crop-insurance-101';
+import { importDataset } from '../database/seeds/import-dataset';
+import path from 'path';
 import type { Core } from '@strapi/types';
 
-describe('crop-insurance seed idempotency', () => {
+const DIR = path.join(__dirname, 'fixtures', 'dataset-mini');
+
+describe('dataset import idempotency', () => {
   let strapi: Core.Strapi;
   beforeAll(async () => {
     strapi = await setupStrapi();
@@ -12,15 +15,21 @@ describe('crop-insurance seed idempotency', () => {
   });
 
   it('does not duplicate content when run twice', async () => {
-    await seedCropInsurance(strapi);
-    await seedCropInsurance(strapi);
+    await importDataset(strapi, DIR);
+    await importDataset(strapi, DIR);
 
-    const count = async (uid: any, slug: string) =>
-      (await strapi.documents(uid).findMany({ filters: { slug: { $eq: slug } } })).length;
+    const topicCount = (
+      await strapi
+        .documents('api::topic.topic')
+        .findMany({ filters: { sourceId: { $eq: 'cat1' } } })
+    ).length;
+    expect(topicCount).toBe(1);
 
-    expect(await count('api::topic.topic', 'crop-insurance')).toBe(1);
-    expect(await count('api::edu-page.edu-page', 'crop-insurance-101')).toBe(1);
-    expect(await count('api::program.program', 'wfrp')).toBe(1);
-    expect(await count('api::program-update.program-update', 'rma-expands-wfrp')).toBe(1);
+    const pageCount = (
+      await strapi
+        .documents('api::edu-page.edu-page')
+        .findMany({ filters: { sourceId: { $eq: 'page1' } } })
+    ).length;
+    expect(pageCount).toBe(1);
   });
 });

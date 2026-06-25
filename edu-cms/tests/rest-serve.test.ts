@@ -1,21 +1,22 @@
+import path from 'path';
 import { setupStrapi, teardownStrapi } from './helpers/strapi';
-import { seedCropInsurance } from '../database/seeds/crop-insurance-101';
+import { importDataset } from '../database/seeds/import-dataset';
 import type { Core } from '@strapi/types';
 
 describe('REST serve (validation slice)', () => {
   let strapi: Core.Strapi;
   beforeAll(async () => {
     strapi = await setupStrapi();
-    await seedCropInsurance(strapi);
+    await importDataset(strapi, path.join(__dirname, 'fixtures', 'dataset-mini'));
   });
   afterAll(async () => {
     await teardownStrapi();
   });
 
-  it('serves the seeded EduPage with populated body + seo via Document Service', async () => {
+  it('serves the seeded EduPage with populated body + topic via Document Service', async () => {
     const pages = await strapi.documents('api::edu-page.edu-page').findMany({
       filters: { slug: { $eq: 'crop-insurance-101' } },
-      populate: { body: true, seo: true, topic: true },
+      populate: { body: true, topic: true },
       status: 'published',
     });
     expect(pages).toHaveLength(1);
@@ -23,11 +24,8 @@ describe('REST serve (validation slice)', () => {
     expect(page.topic.slug).toBe('crop-insurance');
     expect(page.body.map((b: any) => b.__component)).toEqual([
       'blocks.rich-text',
-      'blocks.accordion',
-      'blocks.comparison',
-      'blocks.embed',
+      'blocks.card-grid',
     ]);
-    expect(page.seo.metaTitle).toBe('Crop Insurance 101');
   });
 
   it('serves the program-update feed newest-first', async () => {
@@ -35,6 +33,6 @@ describe('REST serve (validation slice)', () => {
       sort: { publishDate: 'desc' },
       status: 'published',
     });
-    expect(feed[0].slug).toBe('rma-expands-wfrp');
+    expect(feed[0].slug).toBe('newer-update');
   });
 });

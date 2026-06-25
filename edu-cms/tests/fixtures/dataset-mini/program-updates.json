@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "sourceId": "u-old",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0",
+    "title": "Older update",
+    "slug": "older-update",
+    "publishDate": "2026-01-01"
+  },
+  {
+    "sourceId": "u-new",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0",
+    "title": "Newer update",
+    "slug": "newer-update",
+    "publishDate": "2026-05-01"
+  }
+]

@@ -46,7 +46,7 @@ services:
       AWS_REGION: ${AWS_REGION:-}
       S3_BUCKET: ${S3_BUCKET:-}
       S3_BASE_URL: ${S3_BASE_URL:-}
-      MEDIA_CSP_HOST: ${PUBLIC_URL}
+      MEDIA_CSP_HOST: ${MEDIA_CSP_HOST:-${PUBLIC_URL}}
       SEED_ON_BOOT: ${SEED_ON_BOOT}
       STRAPI_TELEMETRY_DISABLED: 'true'
       STRAPI_DISABLE_EE: 'true'
@@ -63,7 +63,7 @@ services:
       - edu-cms
     environment:
       STRAPI_URL: http://edu-cms:1337
-      PUBLIC_MEDIA_HOST: ${PUBLIC_URL}
+      PUBLIC_MEDIA_HOST: ${PUBLIC_MEDIA_HOST:-${PUBLIC_URL}}
       NEXT_IMAGE_UNOPTIMIZED: 'true'
       NEXT_TELEMETRY_DISABLED: '1'
 

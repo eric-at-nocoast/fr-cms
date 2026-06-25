@@ -79,7 +79,11 @@ The same images run in production — change only environment variables:
    Remove the bundled `postgres` service (or use a compose override that omits it).
 2. **Uploads → S3:** set `UPLOAD_PROVIDER=aws-s3`, `AWS_REGION`, `S3_BUCKET`.
    Credentials come from the **EC2 instance IAM role** (no static keys). Optionally
-   set `S3_BASE_URL` for a CDN.
+   set `S3_BASE_URL` for a CDN. When `UPLOAD_PROVIDER=aws-s3`, the CMS CSP
+   automatically allows the S3 host (derived from `S3_BASE_URL`, or from
+   `S3_BUCKET`+`AWS_REGION` as `https://<bucket>.s3.<region>.amazonaws.com`);
+   operators should also set `PUBLIC_MEDIA_HOST` to the S3/CDN origin so
+   `next/image` allows it (or keep `NEXT_IMAGE_UNOPTIMIZED=true`).
 3. **Public URL / TLS:** set `PUBLIC_URL` to the real hostname. The compose file
    maps `PUBLIC_URL` to Strapi's `SERVER_URL` (and the media CSP / image host), so
    it is the single knob for the public origin — if you run the `edu-cms` image

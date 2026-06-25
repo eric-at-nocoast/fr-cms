@@ -12,6 +12,7 @@
   "dependencies": {
     "@strapi/i18n": "workspace:*",
     "@strapi/plugin-users-permissions": "workspace:*",
+    "@strapi/provider-upload-aws-s3": "workspace:*",
     "@strapi/strapi": "workspace:*",
     "better-sqlite3": "12.8.0",
     "pg": "8.20.0",

@@ -17743,6 +17743,7 @@ __metadata:
   dependencies:
     "@strapi/i18n": "workspace:*"
     "@strapi/plugin-users-permissions": "workspace:*"
+    "@strapi/provider-upload-aws-s3": "workspace:*"
     "@strapi/strapi": "workspace:*"
     "@strapi/types": "workspace:*"
     "@types/jest": "npm:29.5.12"

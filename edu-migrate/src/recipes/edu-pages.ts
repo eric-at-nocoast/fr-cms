@@ -167,20 +167,16 @@ export const eduPageRecipes: Recipe[] = [
       },
       // section 4
       { kind: 'block', component: 'blocks.section', fields: { heading: 'section-4-title' } },
-      // facts card-grid (4 fact cards)
+      // facts card-grid (4 fact cards — title/text paired)
       {
         kind: 'block',
         component: 'blocks.card-grid',
         fields: {},
-        html: [
-          'fact-1-title',
-          'fact-1-text',
-          'fact-2-title',
-          'fact-2-text',
-          'fact-3-title',
-          'fact-3-text',
-          'fact-4-title',
-          'fact-4-text',
+        cards: [
+          { title: 'fact-1-title', content: ['fact-1-text'] },
+          { title: 'fact-2-title', content: ['fact-2-text'] },
+          { title: 'fact-3-title', content: ['fact-3-text'] },
+          { title: 'fact-4-title', content: ['fact-4-text'] },
         ],
       },
       // checklist embed
@@ -344,17 +340,15 @@ export const eduPageRecipes: Recipe[] = [
       { kind: 'skip', from: 'icon-svg-code' },
       { kind: 'skip', from: 'icon-2-svg-code' },
       { kind: 'skip', from: 'icon-3-svg-code' },
+      // icon card-grid x3 (heading/text paired)
       {
         kind: 'block',
         component: 'blocks.card-grid',
         fields: {},
-        html: [
-          'card-1-heading',
-          'card-1-text',
-          'card-2-heading',
-          'card-2-text',
-          'card-3-heading',
-          'card-3-text',
+        cards: [
+          { title: 'card-1-heading', content: ['card-1-text'] },
+          { title: 'card-2-heading', content: ['card-2-text'] },
+          { title: 'card-3-heading', content: ['card-3-text'] },
         ],
       },
       // section 3
@@ -408,18 +402,15 @@ export const eduPageRecipes: Recipe[] = [
         fields: { image: 'single-column-section-image' },
         html: ['single-column-section-text'],
       },
-      // small card links grid
+      // small card links grid (title/link paired)
       {
         kind: 'block',
         component: 'blocks.card-grid',
         fields: {},
-        html: [
-          'small-card-1-title',
-          'small-card-1-link',
-          'small-card-2-title',
-          'small-card-2-link',
-          'small-card-3-title',
-          'small-card-3-link',
+        cards: [
+          { title: 'small-card-1-title', linkUrl: 'small-card-1-link', linkLabel: 'Learn more' },
+          { title: 'small-card-2-title', linkUrl: 'small-card-2-link', linkLabel: 'Learn more' },
+          { title: 'small-card-3-title', linkUrl: 'small-card-3-link', linkLabel: 'Learn more' },
         ],
       },
       // google form embeds

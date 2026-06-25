@@ -30,7 +30,8 @@
     ".github/actions/*",
     "scripts/*",
     "edu-cms",
-    "edu-web"
+    "edu-web",
+    "edu-migrate"
   ],
   "scripts": {
     "build": "nx run-many --targets build:code,build:types --nx-ignore-cycles",

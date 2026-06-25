@@ -131,4 +131,25 @@ describe('transformItem — new rule kinds (synthetic fsa item)', () => {
     const entry = coverage.find((c) => c.field === 'unknown-field');
     expect(entry?.disposition).toBe('unmapped');
   });
+
+  it('scalar rule strips HTML from values to prevent leakage', () => {
+    const htmlScalarRecipe: Recipe = {
+      source: 'test-html-scalar',
+      target: 'program',
+      rules: [{ kind: 'scalar', from: 'richfield', to: 'plainField' }],
+    };
+
+    const itemWithHtml: WebflowItem = {
+      id: 'test-1',
+      fieldData: {
+        richfield: '<p>Hello <strong>world</strong></p>',
+      },
+    };
+
+    const { record } = transformItem(itemWithHtml, htmlScalarRecipe, new Map());
+    expect(record.plainField).toBe('Hello world');
+    expect(typeof record.plainField).toBe('string');
+    expect((record.plainField as string).includes('<p>')).toBe(false);
+    expect((record.plainField as string).includes('<strong>')).toBe(false);
+  });
 });

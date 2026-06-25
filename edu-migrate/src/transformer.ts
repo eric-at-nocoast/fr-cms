@@ -74,7 +74,7 @@ export function transformItem(
       case 'scalar': {
         const value = scalarValue(fieldData[rule.from]);
         if (value !== undefined) {
-          record[rule.to] = normalizeScalar(rule.to, value);
+          record[rule.to] = normalizeScalar(rule.to, stripHtmlIfHtml(value));
         }
         cover(rule.from, 'mapped-field');
         break;

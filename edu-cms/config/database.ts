@@ -8,10 +8,15 @@ export default ({ env }): { connection: any } => {
     ? { rejectUnauthorized: env.bool('DATABASE_SSL_REJECT_UNAUTHORIZED', true) }
     : false;
 
+  // Resolve the sqlite file from the app root (process.cwd()), NOT from __dirname.
+  // `strapi develop` runs the COMPILED config (__dirname = <app>/dist/config), so a
+  // __dirname-relative path lands inside dist/ — which develop wipes on every recompile,
+  // deleting the database mid-run. process.cwd() is the app root in both dev and test.
+  const sqliteFile = env('DATABASE_FILENAME', '.tmp/data.db');
   const connections: Record<string, unknown> = {
     sqlite: {
       connection: {
-        filename: path.join(__dirname, '..', env('DATABASE_FILENAME', '.tmp/data.db')),
+        filename: path.isAbsolute(sqliteFile) ? sqliteFile : path.join(process.cwd(), sqliteFile),
       },
       useNullAsDefault: true,
     },

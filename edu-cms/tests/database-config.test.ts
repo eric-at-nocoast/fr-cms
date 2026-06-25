@@ -16,6 +16,22 @@ describe('database config', () => {
     expect(cfg.connection.connection.filename).toContain('.tmp/data.db');
   });
 
+  it('resolves the sqlite file at the app root, never inside the dist/ build dir', () => {
+    // Regression: a __dirname-relative path put the DB in dist/, which `strapi develop`
+    // wipes on recompile, destroying the database mid-run. Must be absolute + cwd-rooted.
+    const path = require('path');
+    const cfg = dbConfig({ env: makeEnv({}) } as any);
+    const filename: string = cfg.connection.connection.filename;
+    expect(path.isAbsolute(filename)).toBe(true);
+    expect(filename).toBe(path.join(process.cwd(), '.tmp/data.db'));
+    expect(filename.includes(`${path.sep}dist${path.sep}`)).toBe(false);
+  });
+
+  it('passes through an absolute DATABASE_FILENAME unchanged', () => {
+    const cfg = dbConfig({ env: makeEnv({ DATABASE_FILENAME: '/var/lib/edu/data.db' }) } as any);
+    expect(cfg.connection.connection.filename).toBe('/var/lib/edu/data.db');
+  });
+
   it('uses postgres with a connection string from DATABASE_URL', () => {
     const cfg = dbConfig({
       env: makeEnv({ DATABASE_CLIENT: 'postgres', DATABASE_URL: 'postgres://u:p@h:5432/db' }),

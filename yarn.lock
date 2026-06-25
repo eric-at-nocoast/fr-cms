@@ -17743,6 +17743,7 @@ __metadata:
     "@types/react-dom": "npm:19.0.2"
     "@uswds/uswds": "npm:3.13.0"
     "@vitejs/plugin-react": "npm:4.3.4"
+    focus-trap-react: "npm:12.0.3"
     jsdom: "npm:25.0.1"
     next: "npm:16.2.9"
     react: "npm:19.2.7"
@@ -20066,6 +20067,30 @@ __metadata:
   version: 1.1.0
   resolution: "fn.name@npm:1.1.0"
   checksum: 10c0/8ad62aa2d4f0b2a76d09dba36cfec61c540c13a0fd72e5d94164e430f987a7ce6a743112bbeb14877c810ef500d1f73d7f56e76d029d2e3413f20d79e3460a9a
+  languageName: node
+  linkType: hard
+
+"focus-trap-react@npm:12.0.3":
+  version: 12.0.3
+  resolution: "focus-trap-react@npm:12.0.3"
+  dependencies:
+    focus-trap: "npm:^8.2.2"
+    tabbable: "npm:^6.5.0"
+  peerDependencies:
+    "@types/react": ^18.0.0 || ^19.0.0
+    "@types/react-dom": ^18.0.0 || ^19.0.0
+    react: ^18.0.0 || ^19.0.0
+    react-dom: ^18.0.0 || ^19.0.0
+  checksum: 10c0/513b196c3f4f0fdb2404871e2ae4fd960f0102dfd4903a765a054e5621ec9c1b63f412e4988dd19675f562a76c33cc21300c1bc9d35d31250b9a1fc0ba5da946
+  languageName: node
+  linkType: hard
+
+"focus-trap@npm:^8.2.2":
+  version: 8.2.2
+  resolution: "focus-trap@npm:8.2.2"
+  dependencies:
+    tabbable: "npm:^6.5.0"
+  checksum: 10c0/8f5e15aebbf447b394f4978f46339fd8f2f746d535ff957ab7045442bf6631d3d34be8b603d4402e57721fe2e74e3ea837f57f9c8553bb5e55b20e3f2609e191
   languageName: node
   linkType: hard
 
@@ -32145,6 +32170,13 @@ __metadata:
     syncpack-set-semver-ranges: dist/bin-set-semver-ranges/index.js
     syncpack-update: dist/bin-update/index.js
   checksum: 10c0/64dfd1e9017e899f949371b3b261f9356e4e7da4ccad139e8bbdb21302a9615081e24835ee6aef65c67c66777d98f0a142f4324674a6fb25331ba01ad4fcd29c
+  languageName: node
+  linkType: hard
+
+"tabbable@npm:^6.5.0":
+  version: 6.5.0
+  resolution: "tabbable@npm:6.5.0"
+  checksum: 10c0/7d778af05a3093800265831198cad9d0024f3d65cdd4405007490f7430b42ff4e80060b4679f45281fb96ddbddc5fb895e8ea36e3ebdc811051e14acc9c7c02c
   languageName: node
   linkType: hard
 

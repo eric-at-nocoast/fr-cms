@@ -198,13 +198,7 @@ function buildBlock(
   let hasContent = false;
 
   if (component === 'blocks.card-grid') {
-    const items: { content: BlockNode[] }[] = [];
-    for (const f of rule.html ?? []) {
-      cover(f, 'mapped-block');
-      const blocks = htmlToBlocks(String(fieldData[f] ?? ''));
-      if (blocks.length) items.push({ content: blocks });
-    }
-    // Copy any scalar fields (e.g. heading) declared on the grid itself.
+    // Copy any scalar fields declared on the grid itself (e.g. heading).
     for (const [target, source] of Object.entries(rule.fields)) {
       const value = scalarValue(fieldData[source]);
       cover(source, 'mapped-block');
@@ -212,6 +206,53 @@ function buildBlock(
         block[target] = stripHtmlIfHtml(value);
         hasContent = true;
       }
+    }
+
+    if (rule.cards && rule.cards.length) {
+      // Paired cards: each CardSpec maps named source fields → one card.
+      const items: Record<string, unknown>[] = [];
+      for (const spec of rule.cards) {
+        const card: Record<string, unknown> = {};
+        if (spec.title) {
+          cover(spec.title, 'mapped-block');
+          const t = scalarValue(fieldData[spec.title]);
+          if (t !== undefined && t.trim()) card.title = stripHtmlIfHtml(t).trim();
+        }
+        if (spec.content) {
+          const joined = spec.content
+            .map((f) => {
+              cover(f, 'mapped-block');
+              return String(fieldData[f] ?? '');
+            })
+            .filter((s) => s.trim())
+            .join('\n');
+          const blocks = htmlToBlocks(joined);
+          if (blocks.length) card.content = blocks;
+        }
+        if (spec.linkUrl) {
+          cover(spec.linkUrl, 'mapped-block');
+          const raw = String(fieldData[spec.linkUrl] ?? '');
+          const url = looksLikeHtml(raw) ? firstHref(raw) : raw.trim();
+          if (url) {
+            card.linkUrl = url;
+            if (spec.linkLabel) card.linkLabel = spec.linkLabel;
+          }
+        }
+        if (Object.keys(card).length) items.push(card);
+      }
+      if (items.length) {
+        block.items = items;
+        hasContent = true;
+      }
+      return hasContent ? block : undefined;
+    }
+
+    // Legacy: one content-only card per html field.
+    const items: { content: BlockNode[] }[] = [];
+    for (const f of rule.html ?? []) {
+      cover(f, 'mapped-block');
+      const blocks = htmlToBlocks(String(fieldData[f] ?? ''));
+      if (blocks.length) items.push({ content: blocks });
     }
     if (items.length) {
       block.items = items;

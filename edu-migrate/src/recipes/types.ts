@@ -1,9 +1,27 @@
+/** A single paired card built from named Webflow source fields (used by card-grid block rules). */
+export interface CardSpec {
+  /** source field → card.title (plain text) */
+  title?: string;
+  /** source fields → card.content (RichText HTML → blocks, joined in order) */
+  content?: string[];
+  /** source field → card.linkUrl (extracts first <a href> if the field is RichText, else scalar) */
+  linkUrl?: string;
+  /** literal label for the card link */
+  linkLabel?: string;
+}
+
 export type FieldRule =
   | { kind: 'scalar'; from: string; to: string }
   | { kind: 'asset'; from: string; to: string }
   | { kind: 'topic'; from: string }
   | { kind: 'richtext'; from: string; to: string }
-  | { kind: 'block'; component: string; fields: Record<string, string>; html?: string[] }
+  | {
+      kind: 'block';
+      component: string;
+      fields: Record<string, string>;
+      html?: string[];
+      cards?: CardSpec[];
+    }
   | { kind: 'skip'; from: string }
   /**
    * Collect each listed field's non-empty plain-text value into a JSON string array at `to`.

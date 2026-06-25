@@ -1,0 +1,1619 @@
+[
+  {
+    "name": "Food Safety Certification for Specialty Crops Program (FSCSC)",
+    "slug": "food-safety-certification-for-specialty-crops-program-fscsc",
+    "description": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.farmers.gov/coronavirus/pandemic-assistance/food-safety",
+            "children": [
+              {
+                "type": "text",
+                "text": "Official Program Page"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "maxAmount": "N/A",
+    "deadline": "The application period for 2025 will be January 1, 2025, through January 31, 2026. ",
+    "programType": "cost-share",
+    "tags": [],
+    "fundUse": ["Farm Operations"],
+    "moreInfoUrl": "https://www.farmers.gov/sites/default/files/documents/fsa-fscsc-factsheet.pdf",
+    "topicSourceId": "68d45471b5a202e0164a52ed",
+    "sourceId": "68d45471b5a202e0164a5263",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Graze-Out Program",
+    "slug": "graze-out-program",
+    "description": [],
+    "maxAmount": "N/A",
+    "deadline": "Applications must be submitted by the final loan availability date for the commodity",
+    "tags": [],
+    "fundUse": ["Farm Operations"],
+    "sourceId": "68d45471b5a202e0164a5206",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Sugar Loan Program",
+    "slug": "sugar-loan-program",
+    "description": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.farmers.gov/loans",
+            "children": [
+              {
+                "type": "text",
+                "text": "Farmers.gov Loan Information"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      }
+    ],
+    "maxAmount": "N/A",
+    "deadline": "Loan applications are accepted beginning October 1 of each fiscal year. The maturity date for loans is the earlier of nine months from the start date or the end of the fiscal year.",
+    "programType": "loan",
+    "tags": [],
+    "fundUse": ["Farm Operations"],
+    "moreInfoUrl": "https://lat.fpac.usda.gov/",
+    "sourceId": "68d45471b5a202e0164a520a",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Sugar Storage Facility Loan (SSFL) Program",
+    "slug": "sugar-storage-facility-loan-ssfl-program",
+    "description": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://lat.fpac.usda.gov/",
+            "children": [
+              {
+                "type": "text",
+                "text": "FSA Loan Assistance Tool"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.farmers.gov/loans",
+            "children": [
+              {
+                "type": "text",
+                "text": "Farmers.gov Loan Information"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      }
+    ],
+    "maxAmount": "Up to $500,000 per loan",
+    "deadline": "Applications are accepted year-round.",
+    "programType": "loan",
+    "tags": [],
+    "fundUse": ["Equipment", "Infrastructure", "Farm Operations"],
+    "moreInfoUrl": "https://www.fsa.usda.gov/programs-and-services/price-support/facility-loans/sugar-storage/index",
+    "sourceId": "68d45471b5a202e0164a5205",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Farm Storage Facility Loan (FSFL) Program ",
+    "slug": "farm-storage-facility-loan-fsfl-program",
+    "description": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.fsa.usda.gov/tools/informational/fact-sheets/farm-storage-facility-loans",
+            "children": [
+              {
+                "type": "text",
+                "text": "FSFL Fact Sheet"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://lat.fpac.usda.gov/",
+            "children": [
+              {
+                "type": "text",
+                "text": "FSA Loan Assistance Tool"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.farmers.gov/loans",
+            "children": [
+              {
+                "type": "text",
+                "text": "Farmers.gov Loan Information"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "maxAmount": "$500,000 - $100,000 per loan request, based on loan category",
+    "deadline": "Applications are accepted year-round.",
+    "programType": "loan",
+    "tags": [],
+    "fundUse": ["Equipment", "Farm Operations", "Infrastructure"],
+    "moreInfoUrl": "https://www.fsa.usda.gov/programs-and-services/price-support/facility-loans/farm-storage/index",
+    "sourceId": "68d45471b5a202e0164a5208",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Organic Dairy Marketing Assistance Program (ODMAP)",
+    "slug": "organic-dairy-marketing-assistance-program-odmap",
+    "description": [],
+    "maxAmount": "Payment for up to 9 million pounds of organic milk production.",
+    "deadline": "Applications were accepted during the ODMAP enrollment period of September 30 - December 13, 2024.",
+    "programType": "cost-share",
+    "tags": [],
+    "fundUse": ["Dairy", "Marketing"],
+    "moreInfoUrl": "https://www.fsa.usda.gov/resources/programs/organic-dairy-marketing-assistance-program-odmap",
+    "sourceId": "68d45471b5a202e0164a5204",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Ownership Microloan",
+    "slug": "ownership-microloan",
+    "description": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.fsa.usda.gov/tools/informational/fact-sheets/microloans-2024pdf",
+            "children": [
+              {
+                "type": "text",
+                "text": "Microloans Fact Sheet"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://lat.fpac.usda.gov/",
+            "children": [
+              {
+                "type": "text",
+                "text": "FSA Loan Assistance Tool"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.farmers.gov/loans",
+            "children": [
+              {
+                "type": "text",
+                "text": "Farmers.gov Loan Information"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      }
+    ],
+    "maxAmount": "$50,000",
+    "deadline": "N/A",
+    "programType": "loan",
+    "tags": [],
+    "fundUse": ["Buying Land"],
+    "moreInfoUrl": "https://www.fsa.usda.gov/programs-and-services/farm-loan-programs/microloans/index",
+    "sourceId": "68d45471b5a202e0164a5201",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Operating Microloan",
+    "slug": "operating-microloan",
+    "description": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.fsa.usda.gov/tools/informational/fact-sheets/microloans-2024pdf",
+            "children": [
+              {
+                "type": "text",
+                "text": "Microloans Fact Sheet"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://lat.fpac.usda.gov/",
+            "children": [
+              {
+                "type": "text",
+                "text": "FSA Loan Assistance Tool"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.farmers.gov/loans",
+            "children": [
+              {
+                "type": "text",
+                "text": "Farmers.gov Loan Information"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      }
+    ],
+    "maxAmount": "$50,000",
+    "deadline": "N/A",
+    "programType": "loan",
+    "tags": [],
+    "fundUse": ["Farm Operations"],
+    "moreInfoUrl": "https://www.fsa.usda.gov/programs-and-services/farm-loan-programs/microloans/index",
+    "sourceId": "68d45471b5a202e0164a5238",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Indian Tribal Land Acquisition Loan Program",
+    "slug": "indian-tribal-land-acquisition-loan",
+    "description": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.farmers.gov/loans",
+            "children": [
+              {
+                "type": "text",
+                "text": "Farmers.gov Loan Information"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "maxAmount": "N/A",
+    "deadline": "N/A",
+    "programType": "loan",
+    "tags": ["Tribal Farmers"],
+    "fundUse": ["Buying Land"],
+    "moreInfoUrl": "https://www.fsa.usda.gov/programs-and-services/farm-loan-programs/native-american-loans/index",
+    "sourceId": "68d45471b5a202e0164a5200",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Marketing Assistance Loans (MAL)",
+    "slug": "mal",
+    "description": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.fsa.usda.gov/tools/informational/fact-sheets/nonrecourse-marketing-assistance-loans-loan-deficiency-payments",
+            "children": [
+              {
+                "type": "text",
+                "text": "MAL and LDP Fact Sheet"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://lat.fpac.usda.gov/",
+            "children": [
+              {
+                "type": "text",
+                "text": "FSA Loan Assistance Tool"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.farmers.gov/loans",
+            "children": [
+              {
+                "type": "text",
+                "text": "Farmers.gov Loan Information"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "maxAmount": "N/A",
+    "deadline": "Applications must be submitted by the final loan availability date for the commodity.",
+    "programType": "loan",
+    "tags": [],
+    "fundUse": ["Marketing"],
+    "moreInfoUrl": "https://www.fsa.usda.gov/programs-and-services/price-support/commodity-loans/index#",
+    "sourceId": "68d45471b5a202e0164a51da",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Reimbursable Transportation Cost Program (RTCP) for Farmers and Ranchers in Remote Regions",
+    "slug": "rtcp",
+    "description": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.fsa.usda.gov/tools/informational/fact-sheets/fsa-rtcp-factsheet-2025",
+            "children": [
+              {
+                "type": "text",
+                "text": "RTCP Fact Sheet"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "maxAmount": "N/A",
+    "deadline": "Applications are typically due by the end of the fiscal year, with specific dates provided by the local FSA office.",
+    "programType": "other",
+    "tags": [],
+    "fundUse": ["Transportation Costs"],
+    "moreInfoUrl": "https://www.fsa.usda.gov/programs-and-services/price-support/RTCP-Program/index",
+    "sourceId": "68d45471b5a202e0164a524e",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Loan Deficiency Payments (LDP)",
+    "slug": "ldp",
+    "description": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          },
+          {
+            "type": "link",
+            "url": "https://www.fsa.usda.gov/tools/informational/fact-sheets/payment-eligibility-payment-limitations-1",
+            "children": [
+              {
+                "type": "text",
+                "text": "MAL & LDP Fact Sheet"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "maxAmount": "N/A",
+    "deadline": "Applications are accepted year-round, but must be submitted by the final loan availability date for the commodity or before the beneficial interest is lost.",
+    "programType": "other",
+    "tags": [],
+    "fundUse": ["Farm Operations"],
+    "moreInfoUrl": "https://www.fsa.usda.gov/programs-and-services/price-support/loan-deficiency/index",
+    "sourceId": "68d45471b5a202e0164a520b",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Dairy Indemnity Payment Program (DIPP)",
+    "slug": "dipp",
+    "description": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.fsa.usda.gov/state-offices/Maine/news-releases/2021/dairy-indemnity-payment-program-expanded-to-assist-with-livestock-losses-due-to-contamination",
+            "children": [
+              {
+                "type": "text",
+                "text": "DIPP News Release"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "maxAmount": "N/A",
+    "deadline": "N/A",
+    "programType": "other",
+    "tags": [],
+    "fundUse": ["Dairy"],
+    "moreInfoUrl": "https://www.farmers.gov/protection-recovery",
+    "sourceId": "68d45471b5a202e0164a5207",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Youth Loans",
+    "slug": "youth-loans",
+    "description": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.fsa.usda.gov/tools/informational/fact-sheets/youth-loans-2024",
+            "children": [
+              {
+                "type": "text",
+                "text": "Youth Loans Fact Sheet"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://lat.fpac.usda.gov/",
+            "children": [
+              {
+                "type": "text",
+                "text": "FSA Loan Assistance Tool"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.farmers.gov/loans",
+            "children": [
+              {
+                "type": "text",
+                "text": "Farmers.gov Loan Information"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "maxAmount": "$10,000",
+    "deadline": "N/A",
+    "programType": "loan",
+    "tags": [],
+    "fundUse": ["Equipment", "Livestock", "Farm Operations"],
+    "moreInfoUrl": "https://www.fsa.usda.gov/programs-and-services/farm-loan-programs/youth-loans/index",
+    "sourceId": "68d45471b5a202e0164a51ed",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Farm Ownership Loans",
+    "slug": "farm-ownership-loans",
+    "description": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.fsa.usda.gov/tools/informational/fact-sheets/farm-loans-overview-2024pdf",
+            "children": [
+              {
+                "type": "text",
+                "text": "Farm Loan Fact Sheet"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://lat.fpac.usda.gov/",
+            "children": [
+              {
+                "type": "text",
+                "text": "FSA Loan Assistance Tool"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.farmers.gov/loans",
+            "children": [
+              {
+                "type": "text",
+                "text": "Farmers.gov Loan Information"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "maxAmount": "Based on loan type",
+    "deadline": "N/A",
+    "programType": "loan",
+    "tags": [],
+    "fundUse": ["Buying Land", "Infrastructure"],
+    "moreInfoUrl": "https://www.fsa.usda.gov/programs-and-services/farm-loan-programs/farm-ownership-loans/index",
+    "sourceId": "68d45471b5a202e0164a5235",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Emergency Conservation Program (ECP)",
+    "slug": "emergency-conservation",
+    "description": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.fsa.usda.gov/tools/informational/fact-sheets/emergency-conservation-program-ecp",
+            "children": [
+              {
+                "type": "text",
+                "text": "ECP Fact Sheet"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.farmers.gov/protection-recovery/disaster-tool",
+            "children": [
+              {
+                "type": "text",
+                "text": "FSA Disaster Assistance Discovery Tool"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.farmers.gov/protection-recovery",
+            "children": [
+              {
+                "type": "text",
+                "text": "Farmers.gov Protection & Recovery"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.farmers.gov/conservation",
+            "children": [
+              {
+                "type": "text",
+                "text": "Farmers.gov Conservation Information"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "maxAmount": "N/A",
+    "deadline": "Applications are accepted following a natural disaster event. Producers should apply as soon as possible after the disaster occurs to ensure timely assistance.",
+    "tags": ["Cost Share", "Disaster Assistance"],
+    "fundUse": [],
+    "moreInfoUrl": "https://www.fsa.usda.gov/programs-and-services/conservation-programs/emergency-conservation/index",
+    "sourceId": "68d45471b5a202e0164a523a",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Conservation Reserve Program (CRP)",
+    "slug": "conservation-reserve",
+    "description": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.fsa.usda.gov/tools/informational/fact-sheets/conservation-reserve-program-crp",
+            "children": [
+              {
+                "type": "text",
+                "text": "CRP Fact Sheet"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "maxAmount": "N/A",
+    "deadline": "Enrollment periods vary depending on the type of signup. General signups occur periodically, while continuous signup is available year-round for certain practices.",
+    "tags": [],
+    "fundUse": ["Forestry"],
+    "moreInfoUrl": "https://www.fsa.usda.gov/programs-and-services/conservation-programs/conservation-reserve-program/index",
+    "sourceId": "68d45471b5a202e0164a5239",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Conservation Reserve Enhancement Program (CREP)",
+    "slug": "conservation-reserve-enhancement",
+    "description": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.fsa.usda.gov/tools/informational/fact-sheets/conservation-reserve-enhancement-program-crep",
+            "children": [
+              {
+                "type": "text",
+                "text": "CREP Fact Sheet"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.farmers.gov/conservation",
+            "children": [
+              {
+                "type": "text",
+                "text": "Farmers.gov Conservation Information"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "maxAmount": "N/A",
+    "deadline": "Contact local FSA office",
+    "tags": [],
+    "fundUse": ["Sustainability"],
+    "moreInfoUrl": "https://www.fsa.usda.gov/programs-and-services/conservation-programs/conservation-reserve-enhancement/index",
+    "sourceId": "68d45471b5a202e0164a521e",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Certified Mediation Program",
+    "slug": "certififed-mediation",
+    "description": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.fsa.usda.gov/programs-and-services/certified-mediation-program/certified-mediation-states/index",
+            "children": [
+              {
+                "type": "text",
+                "text": "State-specific Mediation Directory"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.fsa.usda.gov/tools/informational/fact-sheets/certified-mediation-program",
+            "children": [
+              {
+                "type": "text",
+                "text": "Mediation Fact Sheet"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "maxAmount": "N/A",
+    "deadline": "N/A",
+    "programType": "service",
+    "tags": [],
+    "fundUse": [],
+    "moreInfoUrl": "https://www.fsa.usda.gov/programs-and-services/certified-mediation-program/index",
+    "sourceId": "68d45471b5a202e0164a51d9",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Livestock Indemnity Program",
+    "slug": "livestock-indemnity",
+    "description": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.fsa.usda.gov/Assets/USDA-FSA-Public/usdafiles/FactSheets/2024/fsa_lip_livestock_3_2024.pdf",
+            "children": [
+              {
+                "type": "text",
+                "text": "LIP Fact Sheet"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.farmraise.com/usda-fsa/disaster-programs/lip-education",
+            "children": [
+              {
+                "type": "text",
+                "text": "LIP Education"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.farmraise.com/usda-fsa/lip-decision-tool",
+            "children": [
+              {
+                "type": "text",
+                "text": "LIP Decision Tool"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.farmers.gov/protection-recovery/disaster-tool",
+            "children": [
+              {
+                "type": "text",
+                "text": "FSA Disaster Assistance Discovery Tool"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.farmers.gov/protection-recovery",
+            "children": [
+              {
+                "type": "text",
+                "text": "Farmers.gov Protection & Recovery"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      }
+    ],
+    "maxAmount": "N/A",
+    "deadline": "Notice of loss and application for payment must be submitted no later than 60 calendar days after the end of the calendar year in which the loss occurred.",
+    "programType": "disaster-assistance",
+    "tags": [],
+    "fundUse": ["Livestock"],
+    "moreInfoUrl": "https://www.fsa.usda.gov/programs-and-services/disaster-assistance-program/livestock-indemnity/index",
+    "sourceId": "68d45471b5a202e0164a524d",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Emergency Farm Loans",
+    "slug": "emergency-loan",
+    "description": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.fsa.usda.gov/Assets/USDA-FSA-Public/usdafiles/FactSheets/2019/emergency-loan-program.pdf",
+            "children": [
+              {
+                "type": "text",
+                "text": "Emergency Farm Loans Fact Sheet"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://lat.fpac.usda.gov/",
+            "children": [
+              {
+                "type": "text",
+                "text": "FSA Loan Assistance Tool"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.farmers.gov/protection-recovery/disaster-tool",
+            "children": [
+              {
+                "type": "text",
+                "text": "FSA Disaster Assistance Discovery Tool"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.farmers.gov/loans",
+            "children": [
+              {
+                "type": "text",
+                "text": "Farmers.gov Loan Information"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.farmers.gov/protection-recovery",
+            "children": [
+              {
+                "type": "text",
+                "text": "Farmers.gov Protection & Recovery"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      }
+    ],
+    "maxAmount": "$500,000",
+    "deadline": "Applications must be submitted within eight months after the disaster designation date.",
+    "programType": "disaster-assistance",
+    "tags": [],
+    "fundUse": ["Livestock", "Equipment", "Farm Operations"],
+    "moreInfoUrl": "https://www.fsa.usda.gov/programs-and-services/farm-loan-programs/emergency-farm-loans/index",
+    "sourceId": "68d45471b5a202e0164a5237",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Livestock Forage Disaster Program",
+    "slug": "livestock-forage-disaster",
+    "description": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.fsa.usda.gov/programs-and-services/disaster-assistance-program/livestock-forage/index",
+            "children": [
+              {
+                "type": "text",
+                "text": "Official Program Page & Disaster Program Maps"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.farmers.gov/protection-recovery/disaster-tool",
+            "children": [
+              {
+                "type": "text",
+                "text": "FSA Disaster Assistance Discovery Tool"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.farmers.gov/protection-recovery",
+            "children": [
+              {
+                "type": "text",
+                "text": "Farmers.gov Protection & Recovery"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "maxAmount": "$125,000",
+    "deadline": "Applications must be submitted by March 1 after the end of the calendar year in which the grazing loss occurred.",
+    "programType": "disaster-assistance",
+    "tags": [],
+    "fundUse": ["Livestock"],
+    "moreInfoUrl": "https://www.fsa.usda.gov/tools/informational/fact-sheets/livestock-forage-disaster-program-lfp",
+    "sourceId": "68d45471b5a202e0164a5236",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Emergency Assistance for Livestock, Honeybees, and Farm-Raised Fish (ELAP)",
+    "slug": "emergency-assistance",
+    "description": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.fsa.usda.gov/Assets/USDA-FSA-Public/usdafiles/FactSheets/elap-general-fact-sheet.pdf",
+            "children": [
+              {
+                "type": "text",
+                "text": "ELAP Fact Sheet"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.farmraise.com/usda-fsa/disaster-programs/elap-education",
+            "children": [
+              {
+                "type": "text",
+                "text": "ELAP Education "
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.farmraise.com/usda-fsa/disaster-programs/elap-decision-tool",
+            "children": [
+              {
+                "type": "text",
+                "text": "ELAP Decision Tool"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.farmers.gov/protection-recovery/disaster-tool",
+            "children": [
+              {
+                "type": "text",
+                "text": "FSA Disaster Assistance Discovery Tool"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.farmers.gov/protection-recovery",
+            "children": [
+              {
+                "type": "text",
+                "text": "Farmers.gov Protection & Recovery"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      }
+    ],
+    "maxAmount": "N/A",
+    "deadline": "Notice of loss and application for payment must be submitted no later than 30 calendar days after the end of the calendar year in which the loss occurred.",
+    "programType": "disaster-assistance",
+    "tags": [],
+    "fundUse": ["Livestock", "Honey Bees", "Aquaculture/Fish"],
+    "moreInfoUrl": "https://www.fsa.usda.gov/programs-and-services/disaster-assistance-program/emergency-assist-for-livestock-honey-bees-fish/index",
+    "sourceId": "68d45471b5a202e0164a521f",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Emergency Forest Restoration Program (EFRP)",
+    "slug": "emergency-forest-restoration",
+    "description": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.fsa.usda.gov/Assets/USDA-FSA-Public/usdafiles/FactSheets/emergency_forest_restoration_program-fact_sheet.pdf",
+            "children": [
+              {
+                "type": "text",
+                "text": "EFRP Fact Sheet"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.farmers.gov/conservation",
+            "children": [
+              {
+                "type": "text",
+                "text": "Farmers.gov Conservation Information"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "maxAmount": "N/A",
+    "deadline": "Applications are accepted following a natural disaster event. Forestland owners should apply as soon as possible after the disaster occurs to ensure timely assistance.",
+    "tags": ["Cost Share"],
+    "fundUse": ["Sustainability", "Forestry"],
+    "moreInfoUrl": "https://www.fsa.usda.gov/programs-and-services/disaster-assistance-program/emergency-forest-restoration/index",
+    "sourceId": "68d45471b5a202e0164a5203",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Farmable Wetlands Program",
+    "slug": "farmable-wetlands",
+    "description": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.fsa.usda.gov/Internet/FSA_File/fwp_for_nra_epas.pdf",
+            "children": [
+              {
+                "type": "text",
+                "text": "FWP Fact Sheet"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.farmers.gov/conservation",
+            "children": [
+              {
+                "type": "text",
+                "text": "Farmers.gov Conservation Information"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "maxAmount": "N/A",
+    "deadline": "Enrollment periods vary. Interested participants should contact their local FSA office for current enrollment opportunities and deadlines.",
+    "tags": [],
+    "fundUse": ["Sustainability"],
+    "moreInfoUrl": "https://www.fsa.usda.gov/resources/programs/farmable-wetlands-program",
+    "sourceId": "68d45471b5a202e0164a5202",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Dairy Margin Coverage Program",
+    "slug": "dairy-margin-coverage",
+    "description": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.fsa.usda.gov/tools/informational/fact-sheets/dairy-margin-coverage-dmc",
+            "children": [
+              {
+                "type": "text",
+                "text": "DMC Fact Sheet"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://dmc.dairymarkets.org/#/",
+            "children": [
+              {
+                "type": "text",
+                "text": "DMC Decision Tool"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "maxAmount": "N/A",
+    "deadline": "Enrollment periods are specified annually. The 2025 enrollment period for DMC is from Jan. 29 to March 31, 2025.",
+    "programType": "other",
+    "tags": [],
+    "fundUse": ["Dairy"],
+    "moreInfoUrl": "https://www.fsa.usda.gov/programs-and-services/dairy-margin-coverage-program/index",
+    "sourceId": "68d45471b5a202e0164a51d7",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Farm Labor Stabilization and Protection Pilot Grant Program",
+    "slug": "farm-labor-stabilization",
+    "description": [],
+    "maxAmount": "Based on grant type",
+    "deadline": "Applications are accepted during specified enrollment periods. Employers should contact their local FSA office for current application deadlines.",
+    "programType": "other",
+    "tags": [],
+    "fundUse": ["Farm Labor", "Farm Operations"],
+    "moreInfoUrl": "https://www.fsa.usda.gov/farmworkers/index",
+    "sourceId": "68d45471b5a202e0164a5234",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Tree Assistance Program",
+    "slug": "tree-assistance",
+    "description": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.fsa.usda.gov/Assets/USDA-FSA-Public/usdafiles/FactSheets/tree_assistance_program-tap-fact_sheet.pdf",
+            "children": [
+              {
+                "type": "text",
+                "text": "TAP Fact Sheet"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.farmers.gov/protection-recovery/disaster-tool",
+            "children": [
+              {
+                "type": "text",
+                "text": "FSA Disaster Assistance Discovery Tool"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.farmers.gov/protection-recovery",
+            "children": [
+              {
+                "type": "text",
+                "text": "Farmers.gov Protection & Recovery"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "text",
+            "text": "‍"
+          }
+        ]
+      }
+    ],
+    "maxAmount": "N/A",
+    "deadline": "Must be submitted within 90 calendar days of the disaster event or when the loss is apparent.",
+    "programType": "disaster-assistance",
+    "tags": [],
+    "fundUse": ["Forestry"],
+    "moreInfoUrl": "https://www.fsa.usda.gov/programs-and-services/disaster-assistance-program/tree-assistance-program/index",
+    "sourceId": "68d45471b5a202e0164a5233",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Farm Operating Loans",
+    "slug": "operating-loans",
+    "description": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.fsa.usda.gov/tools/informational/fact-sheets/farm-loans-overview-2024pdf",
+            "children": [
+              {
+                "type": "text",
+                "text": "Farm Loans Overview Fact Sheet"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://lat.fpac.usda.gov/",
+            "children": [
+              {
+                "type": "text",
+                "text": "FSA Loan Assistance Tool"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.farmers.gov/loans",
+            "children": [
+              {
+                "type": "text",
+                "text": "Farmers.gov Loan Information"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "maxAmount": "Based on loan type",
+    "deadline": "N/A",
+    "programType": "loan",
+    "tags": [],
+    "fundUse": ["Farm Operations"],
+    "moreInfoUrl": "https://www.fsa.usda.gov/programs-and-services/farm-loan-programs/farm-operating-loans/index",
+    "sourceId": "68d45471b5a202e0164a5220",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Noninsured Disaster Assistance Program",
+    "slug": "noninsured-disaster-assistance",
+    "description": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.fsa.usda.gov/tools/informational/fact-sheets/noninsured-crop-disaster-assistance-program-nap",
+            "children": [
+              {
+                "type": "text",
+                "text": "NAP Fact Sheet"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "maxAmount": "N/A",
+    "deadline": "Applications must be submitted by the crop-specific application closing date.",
+    "programType": "other",
+    "tags": [],
+    "fundUse": ["Farm Operations"],
+    "moreInfoUrl": "https://www.fsa.usda.gov/programs-and-services/disaster-assistance-program/noninsured-crop-disaster-assistance/index",
+    "sourceId": "68d45471b5a202e0164a5209",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Disaster Set-Aside Program",
+    "slug": "disaster-set-aside",
+    "description": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.fsa.usda.gov/tools/informational/fact-sheets/disaster-set-aside-program-2024pdf",
+            "children": [
+              {
+                "type": "text",
+                "text": "DSA Fact Sheet"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.farmers.gov/protection-recovery/disaster-tool",
+            "children": [
+              {
+                "type": "text",
+                "text": "FSA Disaster Assistance Discovery Tool"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "type": "link",
+            "url": "https://www.farmers.gov/protection-recovery",
+            "children": [
+              {
+                "type": "text",
+                "text": "Farmers.gov Protection & Recovery"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "maxAmount": "N/A",
+    "deadline": "Applications must be submitted within eight months from the date the disaster designation was declared.",
+    "programType": "disaster-assistance",
+    "tags": [],
+    "fundUse": ["Farm Operations"],
+    "moreInfoUrl": "https://www.farmers.gov/protection-recovery",
+    "sourceId": "68d45471b5a202e0164a51d8",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Fund your operations with a micro loan",
+    "slug": "farm-service-agency-micro-loans",
+    "description": "Apply for up to $50K in low-interest Farm Service Agency loans to fund operating costs or purchase land. ",
+    "maxAmount": "50000",
+    "moreInfoUrl": "https://www.beginning.farmraise.com/",
+    "sourceId": "68d45471b5a202e0164a5155",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Discover the best funding for your farm",
+    "slug": "find-farm-grants",
+    "description": "There are billions of dollars in farm funding available. Let us research the best programs for your farm and make sure you never miss a funding opportunity.",
+    "maxAmount": "1",
+    "moreInfoUrl": "https://www.farmraise.com/pricing",
+    "sourceId": "68d45471b5a202e0164a5154",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Starting a farm? Start here",
+    "slug": "how-to-start-a-farm",
+    "description": "If you’re starting a farm from scratch, you’ve come to the right place. You may be looking for funding or just trying to figure out where to begin.",
+    "maxAmount": "50000",
+    "moreInfoUrl": "https://www.beginning.farmraise.com/",
+    "sourceId": "68d45471b5a202e0164a5156",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Apply for conservation cost-share funding",
+    "slug": "environmental-quality-incentives-program",
+    "description": "Tired of  calling around to government offices, or waiting in line for application support? Our team has built a faster, simpler application to help you get started.",
+    "deadline": "2022-11-16T00:00:00.000Z",
+    "maxAmount": "450000",
+    "moreInfoUrl": "https://www.farmraise.com/pricing",
+    "sourceId": "68d45471b5a202e0164a5157",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "name": "Farm Finance",
+    "slug": "farm-finance",
+    "sourceId": "68d45471b5a202e0164a52f2",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Toolbox",
+    "slug": "toolbox",
+    "sourceId": "68d45471b5a202e0164a52f1",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Micro Farming",
+    "slug": "micro-farming",
+    "sourceId": "68d45471b5a202e0164a52f0",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "New Farmer",
+    "slug": "new-farmer",
+    "sourceId": "68d45471b5a202e0164a52ef",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Media",
+    "slug": "media",
+    "sourceId": "68d45471b5a202e0164a52ee",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "FSA Program",
+    "slug": "fsa-program",
+    "sourceId": "68d45471b5a202e0164a52ed",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "FSA Farm Loans",
+    "slug": "fsa-farm-loans",
+    "sourceId": "68d45471b5a202e0164a52ec",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Disaster Assistance",
+    "slug": "disaster-assistance",
+    "sourceId": "68d45471b5a202e0164a52eb",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Urban Agriculture",
+    "slug": "urban-agriculture",
+    "description": "Urban agriculture is transforming how food is produced, distributed, and accessed in cities across the US. Whether you're growing on a rooftop, in a community garden, or using vertical farming methods, FSA and other agencies have resources to support your journey.",
+    "icon": {
+      "fileId": "68d45471b5a202e0164a5369",
+      "file": "assets/68d45471b5a202e0164a5369.avif",
+      "alt": "",
+      "url": "https://cdn.prod.website-files.com/68d45471b5a202e0164a4a58/68d45471b5a202e0164a5369_6719055c9e3d13428dcb9b79_Untitled%20design%20-%20Presentation%20-%20Canva%202024-10-23%20at%207.16.46%20AM.avif"
+    },
+    "sourceId": "68d45471b5a202e0164a52ea",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Crop Insurance",
+    "slug": "crop-insurance",
+    "sourceId": "68d45471b5a202e0164a52e9",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "ELAP",
+    "slug": "elap",
+    "sourceId": "68d45471b5a202e0164a52e8",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "name": "Livestock Indemnity Program",
+    "slug": "livestock-indemnity-program",
+    "sourceId": "68d45471b5a202e0164a52e7",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  }
+]

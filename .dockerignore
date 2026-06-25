@@ -1,0 +1,17 @@
+**/node_modules
+**/dist
+**/build
+**/.next
+**/.cache
+**/.turbo
+**/coverage
+**/.tmp
+.git
+.nx
+**/*.log
+examples/*/.tmp
+examples/*/build
+tests/**/test-apps
+edu-web/test-results
+edu-web/.next
+**/*.tsbuildinfo

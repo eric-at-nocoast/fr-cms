@@ -7,6 +7,8 @@ export const resourceRecipes: Recipe[] = [
     target: 'resource',
     rules: [
       { kind: 'scalar', from: 'name', to: 'title' },
+      // slug: Resource has no slug field (resources are listed by category, not routed) — intentional skip
+      { kind: 'skip', from: 'slug' },
       // image-icon: no image field on Resource — skip with coverage note
       { kind: 'skip', from: 'image-icon' },
       // button-1 -> downloadUrl (label into description)

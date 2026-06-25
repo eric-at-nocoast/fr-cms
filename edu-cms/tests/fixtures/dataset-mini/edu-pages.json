@@ -12,6 +12,19 @@
       {
         "__component": "blocks.rich-text",
         "content": [{ "type": "paragraph", "children": [{ "type": "text", "text": "Hi" }] }]
+      },
+      {
+        "__component": "blocks.card-grid",
+        "items": [
+          {
+            "content": [
+              {
+                "type": "paragraph",
+                "children": [{ "type": "text", "text": "Content-only card (no title)" }]
+              }
+            ]
+          }
+        ]
       }
     ]
   }

@@ -3,7 +3,7 @@
   "info": { "displayName": "Card", "icon": "layout" },
   "options": {},
   "attributes": {
-    "title": { "type": "string", "required": true },
+    "title": { "type": "string" },
     "description": { "type": "text" },
     "image": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
     "linkLabel": { "type": "string" },

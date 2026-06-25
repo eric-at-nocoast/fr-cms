@@ -7,8 +7,8 @@ function client() {
   return strapi({ baseURL: `${url.replace(/\/$/, '')}/api` });
 }
 
-// Defaults applied to every query: published content, en-US locale.
-const DEFAULTS = { status: 'published' as const, locale: 'en-US' };
+// Defaults applied to every query: published content, en locale.
+const DEFAULTS = { status: 'published' as const, locale: 'en' };
 
 export async function getHubConfig(): Promise<HubConfig | null> {
   const res = await client()

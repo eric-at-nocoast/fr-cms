@@ -62,3 +62,19 @@ it('skips re-download if file already exists on disk', async () => {
   expect(calls).toBe(0);
   expect(a.file).toBe('assets/ghi.jpg');
 });
+
+it('skips failed asset downloads (non-2xx response)', async () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'assets-'));
+  const fetchStub = async () =>
+    ({
+      ok: false,
+      status: 404,
+      headers: { get: () => null },
+    }) as any;
+  const a = { fileId: 'failed', url: 'https://x.test/missing.jpg', alt: '', file: '' };
+  await downloadAssets([a], dir, fetchStub as any);
+  // Should not write any file
+  expect(fs.existsSync(path.join(dir, 'failed.jpg'))).toBe(false);
+  // file property should remain untouched
+  expect(a.file).toBe('');
+});

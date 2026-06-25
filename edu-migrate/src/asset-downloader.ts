@@ -74,9 +74,14 @@ export async function downloadAssets(
 
     // Fetch the asset
     const res = await fetchFn(url);
+    if (!res.ok) {
+      continue;
+    }
+
     const contentType = res.headers.get('content-type');
     const ext = urlExt || extFromContentType(contentType);
-    const filename = `${fileId}.${ext}`;
+    const sanitizedFileId = path.basename(fileId);
+    const filename = `${sanitizedFileId}.${ext}`;
     const dest = path.join(destDir, filename);
 
     const buffer = await res.arrayBuffer();

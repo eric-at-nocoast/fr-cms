@@ -8,6 +8,8 @@
       "enum": ["resource-finder", "jotform", "iframe", "custom"],
       "required": true
     },
-    "config": { "type": "json" }
+    "config": { "type": "json" },
+    "src": { "type": "string" },
+    "title": { "type": "string" }
   }
 }

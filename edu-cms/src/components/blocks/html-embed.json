@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_blocks_html_embeds",
+  "info": { "displayName": "HTML Embed", "icon": "code" },
+  "options": {},
+  "attributes": {
+    "title": { "type": "string" },
+    "src": { "type": "string" },
+    "html": { "type": "text" },
+    "embedKind": {
+      "type": "enumeration",
+      "enum": ["iframe", "google-form", "slideshow", "checklist", "svg", "custom"],
+      "default": "custom"
+    }
+  }
+}

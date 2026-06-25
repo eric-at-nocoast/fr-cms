@@ -35,7 +35,10 @@
         "blocks.card-grid",
         "blocks.steps",
         "blocks.video",
-        "blocks.promo"
+        "blocks.promo",
+        "blocks.section",
+        "blocks.image-text",
+        "blocks.html-embed"
       ]
     },
     "origin": {

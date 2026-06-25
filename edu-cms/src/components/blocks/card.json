@@ -7,6 +7,7 @@
     "description": { "type": "text" },
     "image": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
     "linkLabel": { "type": "string" },
-    "linkUrl": { "type": "string" }
+    "linkUrl": { "type": "string" },
+    "content": { "type": "blocks" }
   }
 }

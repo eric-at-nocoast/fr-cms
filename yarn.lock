@@ -17750,6 +17750,7 @@ __metadata:
     "@types/react-dom": "npm:^18"
     better-sqlite3: "npm:12.8.0"
     jest: "npm:29.7.0"
+    pg: "npm:8.20.0"
     react: "npm:^18.0.0"
     react-dom: "npm:^18.0.0"
     react-router-dom: "npm:^6.0.0"

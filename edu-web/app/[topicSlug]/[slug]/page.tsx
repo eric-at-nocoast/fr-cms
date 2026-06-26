@@ -5,6 +5,7 @@ import type { Metadata } from 'next';
 import { getEduPage, getHubConfig } from '../../../lib/strapi';
 import { BlockRenderer } from '../../../components/blocks/BlockRenderer';
 import { Breadcrumbs } from '../../../components/layout/Breadcrumbs';
+import { HeroImage } from '../../../components/layout/HeroImage';
 import { buildTrail } from '../../../lib/breadcrumbs';
 
 type Params = { topicSlug: string; slug: string };
@@ -31,6 +32,7 @@ export default async function EduPageRoute({ params }: { params: Promise<Params>
   return (
     <article>
       <Breadcrumbs trail={buildTrail(page)} />
+      <HeroImage media={page.heroImage} />
       <h1>{page.title}</h1>
       {page.summary ? <p className="usa-intro">{page.summary}</p> : null}
       <BlockRenderer blocks={page.body} showVendorPromo={config?.showVendorPromo === true} />

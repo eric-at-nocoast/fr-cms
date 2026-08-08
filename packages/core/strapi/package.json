@@ -122,7 +122,6 @@
     "@strapi/logger": "5.49.0",
     "@strapi/openapi": "5.49.0",
     "@strapi/permissions": "5.49.0",
-    "@strapi/review-workflows": "5.49.0",
     "@strapi/types": "5.49.0",
     "@strapi/typescript-utils": "5.49.0",
     "@strapi/upload": "5.49.0",

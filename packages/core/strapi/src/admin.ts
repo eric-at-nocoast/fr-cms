@@ -4,7 +4,6 @@ import contentManager from '@strapi/content-manager/strapi-admin';
 import email from '@strapi/email/strapi-admin';
 import upload from '@strapi/upload/strapi-admin';
 import i18n from '@strapi/i18n/strapi-admin';
-import contentReleases from '@strapi/content-releases/strapi-admin';
 
 const render = (mountNode: HTMLElement | null, { plugins, ...restArgs }: RenderAdminArgs) => {
   return renderAdmin(mountNode, {
@@ -14,7 +13,6 @@ const render = (mountNode: HTMLElement | null, { plugins, ...restArgs }: RenderA
       'content-type-builder': contentTypeBuilder,
       email,
       upload,
-      contentReleases,
       i18n,
       ...plugins,
     },

@@ -111,7 +111,6 @@
     "@pmmmwh/react-refresh-webpack-plugin": "0.5.17",
     "@strapi/admin": "5.49.0",
     "@strapi/content-manager": "5.49.0",
-    "@strapi/content-releases": "5.49.0",
     "@strapi/content-type-builder": "5.49.0",
     "@strapi/core": "5.49.0",
     "@strapi/data-transfer": "5.49.0",

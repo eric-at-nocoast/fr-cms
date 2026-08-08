@@ -39,7 +39,6 @@ const INTERNAL_PLUGINS = [
   '@strapi/email',
   '@strapi/upload',
   '@strapi/i18n',
-  '@strapi/content-releases',
 ];
 
 const isStrapiPlugin = (info: PluginInfo) => get('strapi.kind', info) === 'plugin';

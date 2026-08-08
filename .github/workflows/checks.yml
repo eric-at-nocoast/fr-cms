@@ -21,12 +21,6 @@ permissions:
   pull-requests: read
 
 jobs:
-  check-pr-status:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v6
-      - uses: ./.github/actions/check-pr-status
-
   security-lockfile-analysis:
     runs-on: ubuntu-latest
     steps:

@@ -24,11 +24,6 @@
   "workspaces": [
     "packages/*",
     "packages/*/*",
-    "examples/*",
-    "examples/plugins/*",
-    "examples/*/src/plugins/*",
-    ".github/actions/*",
-    "scripts/*",
     "edu-cms",
     "edu-web",
     "edu-migrate"
@@ -38,7 +33,6 @@
     "build:code": "nx run-many --target=build:code --nx-ignore-cycles",
     "build:types": "nx run-many --target=build:types --nx-ignore-cycles",
     "watch": "nx watch --all -- 'nx run-many --targets build:code,build:types --projects $NX_PROJECT_NAME'",
-    "build:size": "cd examples/getstarted && yarn build",
     "build:ts": "nx run-many --target=build:ts --nx-ignore-cycles",
     "build:watch": "nx watch --all --nx-ignore-cycles -- nx run \\$NX_PROJECT_NAME:build --nx-ignore-cycles",
     "clean": "nx run-many --target=clean --nx-ignore-cycles",
@@ -154,7 +148,6 @@
     "coffee": "5.5.1",
     "commander": "8.3.0",
     "core-js": "3.36.0",
-    "create-strapi-app": "workspace:*",
     "cross-env": "7.0.3",
     "dotenv": "16.6.1",
     "eslint": "8.57.1",

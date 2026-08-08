@@ -13305,17 +13305,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"api-tests@workspace:packages/utils/api-tests":
-  version: 0.0.0-use.local
-  resolution: "api-tests@workspace:packages/utils/api-tests"
-  dependencies:
-    dotenv: "npm:16.6.1"
-    lodash: "npm:4.18.1"
-    qs: "npm:6.15.2"
-    supertest: "npm:7.2.2"
-  languageName: unknown
-  linkType: soft
-
 "arch@npm:^3.0.0":
   version: 3.0.0
   resolution: "arch@npm:3.0.0"

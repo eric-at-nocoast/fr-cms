@@ -9,15 +9,25 @@ Target branch: `develop` (not `main`). All PRs go to `develop`.
 ## Repository Structure
 
 ```
+edu-cms/             # FarmRaise USDA/FSA education CMS (the product)
+edu-web/             # Public Next.js site
+edu-migrate/         # Webflow -> Strapi seed-dataset migrator
+edu-bundle/          # Docker Compose self-host bundle
 packages/core/       # Framework: strapi, admin, database, content-manager, types, utils…
-packages/plugins/    # Official plugins: users-permissions, i18n, graphql, documentation…
-packages/providers/  # Email + upload provider implementations
+packages/plugins/    # i18n, users-permissions
+packages/providers/  # Email (sendmail, sendgrid, nodemailer) + upload (local, aws-s3)
 packages/utils/      # Shared tooling: logger, eslint-config, tsconfig, vitest-config
-packages/cli/        # CLI tools: create-strapi-app, cloud-cli
-examples/            # Dev sandboxes only — not published, not for production fixes
+packages/cli/        # cloud-cli
 docs/                # Contributor documentation (also at contributor.strapi.io)
-tests/               # Integration, E2E, and CLI test infrastructure
+tests/               # E2E and CLI test infrastructure
 ```
+
+> **This is a permanently divergent fork.** FarmRaise owns it outright — there are no further
+> rebases onto upstream Strapi, and security fixes are managed in-house (Dependabot + tracking
+> Strapi security advisories). Unused upstream workspaces have been pruned: `examples/`, GraphQL,
+> documentation/Swagger, Sentry, color-picker, the create-strapi scaffolders, unused email/upload
+> providers, and the `api-tests` harness with its `tests/api` suite. See
+> `specs/education-cms-self-host/2026-08-07-fork-prune-workspace-inventory.md`.
 
 The following are the most important packages (not exhaustive — run `yarn workspaces list` for the full set):
 
@@ -56,7 +66,7 @@ yarn ai:status  # read-only report: linked / missing / conflict / stale
 - **Server / Admin split** — Koa.js HTTP server (`@strapi/strapi`) + React/Redux admin (`@strapi/admin`). Packages with both concerns export dual entry points: `strapi-server` (Node.js logic) and `strapi-admin` (UI components).
 - **Document Service** — The primary high-level API for content (`strapi.documents`). Replaced the legacy Entity Service. Always use this for reading/writing content — never raw DB queries unless you're working inside `@strapi/database` itself.
 - **Polymorphic (morph\*) relations** — Contributor doc: [docs/docs/docs/01-core/database/01-relations/polymorphic-relations.md](docs/docs/docs/01-core/database/01-relations/polymorphic-relations.md) (storage, DB populate, and how `getDeepPopulate` / relation traversal interact with `morphToOne` and join-based morphs).
-- **Plugin system** — Plugins register routes, controllers, services, content types, and middleware via the same `strapi-server` / `strapi-admin` dual structure. Official plugins live in `packages/plugins/`.
+- **Plugin system** — Plugins register routes, controllers, services, content types, and middleware via the same `strapi-server` / `strapi-admin` dual structure. Remaining plugins live in `packages/plugins/` (i18n, users-permissions).
 - **Content Types** — Defined using a JSON-based notation (not JSON Schema spec). Each content type has a `schema.json` file — see any `packages/core/content-manager/server/src/content-types/` for examples. The database layer auto-generates tables from them. Never write raw migrations for content type changes.
 - **EE / CE split** — Some features are Enterprise Edition only, gated at runtime. See EE toggles in the Testing section below.
 - **`@strapi/types`** — Single source of truth for shared TypeScript types. Import from here; improve these types rather than duplicating locally.
@@ -76,20 +86,28 @@ yarn ai:sync          # link .ai/skills into .agents/ .claude/ .cursor/
 
 ## Development
 
+The `examples/` sandboxes were removed with the fork prune — `edu-cms` is the dev app now.
+
 ```bash
-# Run the dev sandbox
-cd examples/getstarted
-yarn develop                  # SQLite (default)
+# CMS on :1337 (SQLite at edu-cms/.tmp/data.db)
+cd edu-cms && yarn develop
 
-# Start non-memory databases (postgres/mysql)
+# Public site on :3000 (point it at the CMS)
+cd edu-web && STRAPI_URL=http://localhost:1337 yarn dev
+
+# Postgres instead of SQLite
 docker-compose -f docker-compose.dev.yml up -d
-DB=postgres yarn develop      # PostgreSQL
-DB=mysql yarn develop         # MySQL
+cd edu-cms && DATABASE_CLIENT=postgres yarn develop
 
-# Watch all packages + run sandbox with admin watch (two terminals)
-yarn watch                                           # terminal 1, repo root
-cd examples/getstarted && yarn develop --watch-admin # terminal 2
+# Watch all framework packages + admin hot-reload (two terminals)
+yarn watch                                  # terminal 1, repo root
+cd edu-cms && yarn develop --watch-admin    # terminal 2
 ```
+
+**`yarn` is not on PATH by default** — the repo pins a vendored Yarn 4. Run `corepack enable`
+once, or invoke it directly as `node .yarn/releases/yarn-4.12.0.cjs <cmd>` (`../.yarn/...` from a
+subdirectory). Git hooks shell out to `yarn`, so without this, commits touching `packages/` fail
+their lint gate.
 
 ---
 
@@ -132,15 +150,15 @@ yarn test:front:update:ce    # update snapshots (CE)
 yarn test:ts                 # all packages + front + back
 ```
 
-### API integration tests
+### Product tests (edu-cms / edu-web)
 
-Integration tests live in `tests/api/`. Test apps are generated automatically — always regenerate with `yarn test:generate-app` rather than reusing a stale one (stale apps cause misleading failures).
+The upstream `tests/api` suite and its `api-tests` harness were removed with the fork prune.
+Product-level coverage now lives with the apps:
 
 ```bash
-yarn test:api                # SQLite
-yarn test:api --db=postgres
-yarn test:api --db=mysql
-yarn test:api -u             # update snapshots
+cd edu-cms && yarn test      # Jest, boots a real Strapi against a per-suite SQLite file
+cd edu-web && yarn test      # Vitest
+cd edu-web && yarn e2e       # Playwright (incl. axe accessibility checks)
 ```
 
 ### CLI tests
@@ -243,7 +261,6 @@ yarn prettier:check # check only
 
 ## Notes for Agents
 
-- **`examples/`** apps are sandboxes only — use them to reproduce and test fixes, never commit changes to them unless specifically asked to do so.
-- **Workspace deps** — internal `packages/` deps reference each other with pinned semver versions (e.g. `"5.42.0"`), not `workspace:*`. The `workspace:*` protocol is only used in `examples/` apps and some root devDeps.
+- **Workspace deps** — internal `packages/` deps reference each other with pinned semver versions (e.g. `"5.42.0"`), not `workspace:*`. The `workspace:*` protocol is only used by the `edu-*` workspaces and some root devDeps.
 - **Entity Service is deprecated** — always use the Document Service (`strapi.documents`) for content operations.
 - **Lifecycle phases** — `strapi.isLoaded` must be `true` before accessing services. Plugins and DB are not available until after the `load()` phase.

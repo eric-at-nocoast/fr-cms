@@ -2,10 +2,6 @@ import { createCLI } from '../index';
 import { build as nodeBuild } from '../../node/build';
 import { develop as nodeDevelop } from '../../node/develop';
 
-jest.mock('@strapi/cloud-cli', () => ({
-  buildStrapiCloudCommands: jest.fn().mockResolvedValue(undefined),
-}));
-
 jest.mock('../../node/build', () => ({
   build: jest.fn().mockResolvedValue(undefined),
 }));

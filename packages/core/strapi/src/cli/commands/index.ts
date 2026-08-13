@@ -1,5 +1,3 @@
-import { buildStrapiCloudCommands as cloudCommands } from '@strapi/cloud-cli';
-
 import { command as createAdminUser } from './admin/create-user';
 import { command as deleteAdminUser } from './admin/delete-user';
 import { command as activeAdminUser } from './admin/active-user';
@@ -66,8 +64,4 @@ export const commands: StrapiCommand[] = [
   importCommand,
   transferCommand,
   openAPICommand,
-  /**
-   * Cloud
-   */
-  cloudCommands,
 ];

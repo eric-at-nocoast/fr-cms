@@ -1,0 +1,14 @@
+/* edu-web/components/layout/HeroImage.module.css
+   Neutral phase-1 styling; #3c remaps the --edu-hero-* tokens. */
+.hero {
+  margin: 0;
+  margin-block: var(--edu-hero-margin-block);
+}
+.hero img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: var(--edu-hero-max-height);
+  object-fit: cover;
+  border-radius: var(--edu-hero-radius);
+}

@@ -1,0 +1,66 @@
+{
+  "id": "68d45471b5a202e0164a4c91",
+  "displayName": "FSA Program Updates",
+  "singularName": "FSA Program Update",
+  "slug": "fsa-program-updates",
+  "createdOn": "2025-01-22T15:12:55.494Z",
+  "lastUpdated": "2026-04-01T20:18:46.386Z",
+  "fields": [
+    {
+      "id": "b17ca6410f337f62a5825f6aa75b74f7",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Link",
+      "slug": "link-to-update",
+      "displayName": "Link to Update",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "8955c710860299385594f0ddc41e68d1",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "DateTime",
+      "slug": "date-posted",
+      "displayName": "Date Posted",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "e703068c648f56adc22d1acf7e1abe75",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "description-new",
+      "displayName": "Description (NEW)",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "79316098b296a5473a498b8cbfe841c9",
+      "isEditable": true,
+      "isRequired": true,
+      "type": "PlainText",
+      "slug": "name",
+      "displayName": "Name",
+      "helpText": null,
+      "validations": { "maxLength": 256 }
+    },
+    {
+      "id": "3f15ec5f9792678841c44501d81eb066",
+      "isEditable": true,
+      "isRequired": true,
+      "type": "PlainText",
+      "slug": "slug",
+      "displayName": "Slug",
+      "helpText": null,
+      "validations": {
+        "maxLength": 256,
+        "messages": {
+          "pattern": "Must be alphanumerical and not contain any spaces or special characters",
+          "maxLength": "Must be less than 256 characters"
+        }
+      }
+    }
+  ]
+}

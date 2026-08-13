@@ -1,0 +1,396 @@
+{
+  "id": "68d45471b5a202e0164a4d10",
+  "displayName": "Disaster Assistance Programs",
+  "singularName": "Disaster Assistance Program",
+  "slug": "disaster-assistance",
+  "createdOn": "2025-03-05T22:14:43.741Z",
+  "lastUpdated": "2026-04-01T20:18:46.674Z",
+  "fields": [
+    {
+      "id": "0cb03525ef322a22466c085f03ad5269",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Image",
+      "slug": "featured-image",
+      "displayName": "Featured Image",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "b22d1b063d519bb5fcb5d9e28bd34241",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "module-identifier",
+      "displayName": "Module Identifier",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "86731d97b612e75c3598fa77e28d74c5",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "hero-kicker",
+      "displayName": "Hero Kicker",
+      "helpText": "Title above hero/main title",
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "631c44a13666675db31ad57d086692f0",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "hero-description",
+      "displayName": "Hero Description",
+      "helpText": null,
+      "validations": { "singleLine": false }
+    },
+    {
+      "id": "8f0ba0525f7748ab0e639ec28b7eaf44",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "section-1-heading",
+      "displayName": "Section 1 Heading",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "c05ebf2dc014c228bb6922f8e0e9f040",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "section-1-text",
+      "displayName": "Section 1 Text",
+      "helpText": null,
+      "validations": { "singleLine": false }
+    },
+    {
+      "id": "4d4c6b8bc7e92bb1e6a773791bb2926e",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "section-1-button-text",
+      "displayName": "Section 1 Button text",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "736da1d9c3d84fa6611288f183ce65e9",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Link",
+      "slug": "section-1-button-url",
+      "displayName": "Section 1 Button URL",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "e5de55d1d6d686505e68b794bb80d7a3",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "section-2-title",
+      "displayName": "Section 2 Title",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "a5d609e6f3f69e750aef13efc60e4bed",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "section-3-title",
+      "displayName": "Section 3 Title",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "ae38362907383c4067a1fca46da5d5da",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "section-3-text",
+      "displayName": "Section 3 text",
+      "helpText": null,
+      "validations": { "singleLine": false }
+    },
+    {
+      "id": "410182cf03b2cea1d0bc5b532c7539b8",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "slideshow-embed-title",
+      "displayName": "Slideshow Embed <title>",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "83fa2861bec007e2d5cdd848d4e5dedf",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "slideshow-src",
+      "displayName": "Slideshow SRC",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "50d3dd5bc5c692a29dc067f0c817d8e4",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "section-4-title",
+      "displayName": "Section 4 Title",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "1af0797923362a296d6febed25674d3b",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "fact-1-title",
+      "displayName": "Fact 1 Title",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "88d80e22ebd7d377bbb4784fed9496d2",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "fact-1-text",
+      "displayName": "Fact 1 Text",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "292b167debd1f08d358f27308a7ecf1e",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "fact-2-title",
+      "displayName": "Fact 2 Title",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "9f38719c96bb76384ddf2e7039adea6a",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "fact-2-text",
+      "displayName": "Fact 2 Text",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "82faeaa6cdd11279243acf204ac2f9e5",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "fact-3-title",
+      "displayName": "Fact 3 Title",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "7ce68f996cb5881f541df6314140b9b4",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "fact-3-text",
+      "displayName": "Fact 3 Text",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "31a71cfa523e03d5cc873d58b93cd472",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "fact-4-title",
+      "displayName": "Fact 4 Title",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "996446c8e9859ded4db72bf9dc80b0d3",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "fact-4-text",
+      "displayName": "Fact 4 Text",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "0b8750c7ed2bfaf4227ecb10ada09ccc",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "section-5-title-checklist-embed",
+      "displayName": "Section 5 title (Checklist embed)",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "14497bf71b5f4e4974e639e7b4221312",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "checklist-embed-src",
+      "displayName": "Checklist Embed SRC",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "1941bb4b4a0519839a53b393b73ebbc1",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "final-section-title",
+      "displayName": "Final Section Title",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "14a712176e4d536cc313b117e9c4c876",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "final-section-button-text",
+      "displayName": "Final Section Button text",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "973bb8850fafc526d06044b7c9e23f31",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Link",
+      "slug": "final-section-button-url",
+      "displayName": "Final Section Button URL",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "f6c3bbf6f3c3203b1aa8755f9d311a8b",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "alternate-cta-title",
+      "displayName": "Alternate CTA Title",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "9292754d3124ac8b0aac2df938fff161",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "alternate-cta-text",
+      "displayName": "Alternate CTA Text",
+      "helpText": null,
+      "validations": { "singleLine": false }
+    },
+    {
+      "id": "fee32be0f82b92d9ed185de2a5613ff4",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "alternate-cta-button-text",
+      "displayName": "Alternate CTA Button Text",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "3334fe3caeb3819eb728355bdf82b91d",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Link",
+      "slug": "alternate-cta-button-url",
+      "displayName": "Alternate CTA Button URL",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "f25136ff633cfe0f6d17732713904d8e",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Reference",
+      "slug": "category",
+      "displayName": "Category",
+      "helpText": null,
+      "validations": { "collectionId": "68d45471b5a202e0164a4c31" }
+    },
+    {
+      "id": "a19c3667990b38dc2905bd873c12372a",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "tool-cta-title",
+      "displayName": "Tool CTA Title",
+      "helpText": "i.e. 'LIP Decision Tool'",
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "7f1ec67691d24ff841496d1169d163a9",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "tool-cta-text",
+      "displayName": "Tool CTA Text",
+      "helpText": null,
+      "validations": { "singleLine": false }
+    },
+    {
+      "id": "de90676a4fc60d38e2468fcdb9af76b5",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Link",
+      "slug": "tool-cta-link",
+      "displayName": "Tool CTA Link",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "9a1a3f9972b83ec5d63efc5040b8fada",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "tool-cta-link-text",
+      "displayName": "Tool CTA Link Text",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "91a6804f0f13d04a2a6ca15f7d839966",
+      "isEditable": true,
+      "isRequired": true,
+      "type": "PlainText",
+      "slug": "name",
+      "displayName": "Name",
+      "helpText": null,
+      "validations": { "maxLength": 256 }
+    },
+    {
+      "id": "8428a2fdc73b0058103f559086996881",
+      "isEditable": true,
+      "isRequired": true,
+      "type": "PlainText",
+      "slug": "slug",
+      "displayName": "Slug",
+      "helpText": null,
+      "validations": {
+        "maxLength": 256,
+        "messages": {
+          "pattern": "Must be alphanumerical and not contain any spaces or special characters",
+          "maxLength": "Must be less than 256 characters"
+        }
+      }
+    }
+  ]
+}

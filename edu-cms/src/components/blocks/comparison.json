@@ -1,0 +1,11 @@
+{
+  "collectionName": "components_blocks_comparisons",
+  "info": { "displayName": "Comparison", "icon": "grid" },
+  "options": {},
+  "attributes": {
+    "heading": { "type": "string" },
+    "columnALabel": { "type": "string" },
+    "columnBLabel": { "type": "string" },
+    "rows": { "type": "component", "repeatable": true, "component": "blocks.comparison-row" }
+  }
+}

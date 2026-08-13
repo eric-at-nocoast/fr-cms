@@ -1,0 +1,246 @@
+{
+  "id": "68d45471b5a202e0164a4cf0",
+  "displayName": "ELAPs",
+  "singularName": "ELAP",
+  "slug": "elap",
+  "createdOn": "2025-03-05T21:53:05.137Z",
+  "lastUpdated": "2026-04-01T20:18:46.584Z",
+  "fields": [
+    {
+      "id": "bd7b78ea5d1d3e7d82cc7880363242a9",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "module-identifier",
+      "displayName": "Module Identifier",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "278a3b29dbd38777d298af3eb12423b5",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Image",
+      "slug": "hero-image",
+      "displayName": "Hero Image",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "361dc79e50d3976250d7de8ff197a0db",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "hero-kicker",
+      "displayName": "Hero Kicker",
+      "helpText": "Small Title above heading",
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "5faada5968652b700e20e3e56324c974",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "hero-description",
+      "displayName": "Hero Description",
+      "helpText": null,
+      "validations": { "singleLine": false }
+    },
+    {
+      "id": "0cdd3cf00fc94816842dde27fe0b3b31",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "optional-list-section-title",
+      "displayName": "(Optional) List Section Title",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "b1313e9526a4b5152b062fd03d3d2501",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "optional-list-text",
+      "displayName": "(Optional) List Text",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "9e8b1d6a3d03d44a92d77afb4e7cc6f2",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "google-form-section-title",
+      "displayName": "iFrame Section Title",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "16ba9531b7d95c4cf09c25b6536bfaaf",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "iframe-title",
+      "displayName": "iFrame <Title>",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "22d4a654cb10ee6ab6fa06ccda574f7c",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "iframe-src",
+      "displayName": "iFrame SRC",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "41c889849a099663a837c5a2afbdd2ec",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "section-2-title",
+      "displayName": "Section 2 Title",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "c5f8ca378420881582e6c323fa16faaa",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "section-2-text",
+      "displayName": "Section 2 Text",
+      "helpText": null,
+      "validations": { "singleLine": false }
+    },
+    {
+      "id": "1eb59dff8293a0f0172876dee46d5a90",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "section-2-button-text",
+      "displayName": "Section 2 Button Text",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "a40e35db05bdebb45582d72b8e7f891c",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Link",
+      "slug": "section-2-button-url",
+      "displayName": "Section 2 Button URL",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "eb81b02c5cc21f03c0c5e0d033c07cd8",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "section-3-title",
+      "displayName": "Section 3 Title",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "243583e8832c8c02d0fdf161dc02540c",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "section-3-button-text",
+      "displayName": "Section 3 Button Text",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "564ed433bd1a79ce7aff05285b50158d",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Link",
+      "slug": "section-3-button-url",
+      "displayName": "Section 3 Button URL",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "669576e4aab6e72c2fda386b1487c2a6",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "iframe-slideshow-src",
+      "displayName": "iFrame Slideshow SRC",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "5d4220b6106e16a478c47bfcfe88d48e",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "google-form-title",
+      "displayName": "Google Form Title",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "2714e902d3fef0c0f5c14be4fdaaaa16",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "google-form-embed-src",
+      "displayName": "Google Form Embed SRC",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "274005669e4b67cd8c6866205cc09f24",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "second-google-form-title",
+      "displayName": "Second Google Form Title",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "c24a5a45b4139694661046555cee4f97",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "second-google-form-src",
+      "displayName": "Second Google Form SRC",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "6b7dc8c4a83b6fe4f4c3ce3c6ab04afe",
+      "isEditable": true,
+      "isRequired": true,
+      "type": "PlainText",
+      "slug": "name",
+      "displayName": "Name",
+      "helpText": null,
+      "validations": { "maxLength": 256 }
+    },
+    {
+      "id": "7ab47ddb59a61213cb7679ae3a09940a",
+      "isEditable": true,
+      "isRequired": true,
+      "type": "PlainText",
+      "slug": "slug",
+      "displayName": "Slug",
+      "helpText": null,
+      "validations": {
+        "maxLength": 256,
+        "messages": {
+          "pattern": "Must be alphanumerical and not contain any spaces or special characters",
+          "maxLength": "Must be less than 256 characters"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+**/node_modules
+**/dist
+**/build
+**/.next
+**/.cache
+**/.turbo
+**/coverage
+**/.tmp
+.git
+.nx
+**/*.log
+examples/*/.tmp
+examples/*/build
+tests/**/test-apps
+edu-web/test-results
+
+# Runtime media library. The compose file mounts a named volume at
+# /app/edu-cms/public/uploads, so anything baked in here is masked at runtime —
+# it is dead weight, and it would ship a developer's local content in the image.
+edu-cms/public/uploads/*
+!edu-cms/public/uploads/.gitkeep
+edu-web/.next
+**/*.tsbuildinfo
+edu-bundle/

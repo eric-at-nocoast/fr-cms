@@ -1,0 +1,11 @@
+{
+  "collectionName": "components_blocks_image_texts",
+  "info": { "displayName": "Image + Text", "icon": "picture" },
+  "options": {},
+  "attributes": {
+    "content": { "type": "blocks" },
+    "image": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "imageAlt": { "type": "string" },
+    "position": { "type": "enumeration", "enum": ["left", "right"], "default": "right" }
+  }
+}

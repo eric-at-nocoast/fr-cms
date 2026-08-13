@@ -1,0 +1,436 @@
+{
+  "id": "68d45471b5a202e0164a4cb0",
+  "displayName": "Crop Insurances",
+  "singularName": "Crop Insurance",
+  "slug": "crop-insurance",
+  "createdOn": "2025-02-24T21:57:06.999Z",
+  "lastUpdated": "2026-04-01T20:18:46.410Z",
+  "fields": [
+    {
+      "id": "bb9bbad099c29fbbdb1077535b54df1c",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "descriptive-text",
+      "displayName": "Descriptive Text",
+      "helpText": "For Hero and in feeds of cards.",
+      "validations": { "singleLine": false }
+    },
+    {
+      "id": "9b41fcfffac1c58972e148055f55be30",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Image",
+      "slug": "featured-image",
+      "displayName": "Featured Image",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "fe84e725a8435372a55d9c500a28ec97",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "module-1-headline",
+      "displayName": "Module 1 Headline",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "14665a19930839c151521cea4f21585d",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "module-1-description",
+      "displayName": "Module 1 Description",
+      "helpText": null,
+      "validations": { "singleLine": false }
+    },
+    {
+      "id": "3f03a5ac136c35389e227c4361c05535",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "callout-heading",
+      "displayName": "Callout Heading",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "e56ba5c7231d241dd0b780269fc1ce29",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "callout-text",
+      "displayName": "Callout text",
+      "helpText": null,
+      "validations": { "singleLine": false }
+    },
+    {
+      "id": "e619bd7231c35efdca6238de51146c6c",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "card-1-content",
+      "displayName": "Card 1 Content",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "6ccb7341068ce09b3cafb71baa9ca196",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "card-2-content",
+      "displayName": "Card 2 Content",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "a1f46b48ba637294bd6c742f0fd969db",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "card-3-content",
+      "displayName": "Card 3 Content",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "d3dd40026744174591eccba99ec95dfd",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "card-4-content",
+      "displayName": "Card 4 Content",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "b9247c8d5a3f7b2c340a3280727805f4",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "module-2-headline",
+      "displayName": "Module 2 Headline",
+      "helpText": "Module 2 Description ",
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "90c65ab8d8e1efb8e379faebec050a38",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "module-2-description",
+      "displayName": "Module 2 Description",
+      "helpText": null,
+      "validations": { "singleLine": false }
+    },
+    {
+      "id": "c1fd12bf21e4979a02773855291b6613",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "card-5-content",
+      "displayName": "Card 5 Content",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "1e76858ee305fc59954b7469b89889ca",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "card-6-content",
+      "displayName": "Card 6 Content",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "cb99803679152e2b4f2fd3c72beddcf9",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "card-7-content",
+      "displayName": "Card 7 Content",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "4298d7e0c1b3f2e364643face6f10291",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "card-8-content",
+      "displayName": "Card 8 Content",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "a84e8d0ae58d3727489bad20427ebe96",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "module-3-headline",
+      "displayName": "Module 3 Headline",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "1bd72d28fa0adcbd0dffec4330e07d92",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "module-3-title-kicker",
+      "displayName": "Module 3 Title Kicker",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "44a8063cdc8eeb3998bb668def64b5d0",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "module-3-description",
+      "displayName": "Module 3 Description",
+      "helpText": null,
+      "validations": { "singleLine": false }
+    },
+    {
+      "id": "9c7b95789179daf317489473976cfd4f",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Image",
+      "slug": "module-3-image",
+      "displayName": "Module 3 Image",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "4a0fad2bfd804e4e1006c7f751e4c6a6",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "module-3-callout-heading",
+      "displayName": "Module 3 Callout Heading",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "c60986495f879d4038c4c7e8f8a8485f",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "module-3-callout-text",
+      "displayName": "Module 3 Callout text",
+      "helpText": null,
+      "validations": { "singleLine": false }
+    },
+    {
+      "id": "6d7c95bd8bf38cc27510273945ae8372",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "module-4-headline",
+      "displayName": "Module 4 Headline",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "cedf485f2b6f68b417e92dca389ecca0",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "module-4-title-kicker",
+      "displayName": "Module 4 Title Kicker",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "0a50928641e7536b4fddfb1cfb00cfd3",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "module-4-description",
+      "displayName": "Module 4 Description",
+      "helpText": null,
+      "validations": { "singleLine": false }
+    },
+    {
+      "id": "0ce5f33279661b624c5a3168d12734c1",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Image",
+      "slug": "module-4-image",
+      "displayName": "Module 4 Image",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "0cf6d19a5cfef26be753d7534eb3da8f",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "module-4-callout-heading",
+      "displayName": "Module 4 Callout Heading",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "98d18753d80898ebce98612ad765c4bc",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "module-4-callout-text",
+      "displayName": "Module 4 Callout text",
+      "helpText": null,
+      "validations": { "singleLine": false }
+    },
+    {
+      "id": "98b85cc0709dffd8ef0080334473f6a2",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "module-5-headline",
+      "displayName": "Module 5 Headline",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "08821b4e6419ba4992e7c55924a5eada",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "module-5-title-kicker",
+      "displayName": "Module 5 Title Kicker",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "ed04478672cad7b443d38ddd6c6e8c40",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "module-5-description",
+      "displayName": "Module 5 Description",
+      "helpText": null,
+      "validations": { "singleLine": false }
+    },
+    {
+      "id": "ff8adfa894c69b9ea3579d4706a4ba8a",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "module-5-card",
+      "displayName": "Module 5 Card",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "95fe604e84a300c31f814220c8d2e0ef",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "module-5-card-2",
+      "displayName": "Module 5 Card 2",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "8f2d3d1f9e338f2659aaeec5fbecbdcc",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "cta-headline",
+      "displayName": "CTA Headline",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "9611b9d191b6a7506d93581b628c34ee",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "cta-description",
+      "displayName": "CTA Description",
+      "helpText": null,
+      "validations": { "singleLine": false }
+    },
+    {
+      "id": "88bdceb6cd42a224d4b3cd061968bc59",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "cta-button-text",
+      "displayName": "CTA Button Text",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "dee5bb714db1257df6e21916238ba9e8",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Link",
+      "slug": "cta-button-url",
+      "displayName": "CTA Button URL",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "97f5e6716f55e58fa163b09055bf3f54",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "additional-resources",
+      "displayName": "Additional Resources",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "d4e9db5dcf9abb542d7a9eaa2beae398",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "module-identifier",
+      "displayName": "Module Identifier",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "98ec0589bb1ab8f6945c3f7b75f96c20",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Reference",
+      "slug": "category",
+      "displayName": "Category",
+      "helpText": null,
+      "validations": { "collectionId": "68d45471b5a202e0164a4c31" }
+    },
+    {
+      "id": "b5616236eb06cff540504569bee3c046",
+      "isEditable": true,
+      "isRequired": true,
+      "type": "PlainText",
+      "slug": "name",
+      "displayName": "Name",
+      "helpText": null,
+      "validations": { "maxLength": 256 }
+    },
+    {
+      "id": "c916aa409c5b644f7a35c2f75cd62930",
+      "isEditable": true,
+      "isRequired": true,
+      "type": "PlainText",
+      "slug": "slug",
+      "displayName": "Slug",
+      "helpText": null,
+      "validations": {
+        "maxLength": 256,
+        "messages": {
+          "pattern": "Must be alphanumerical and not contain any spaces or special characters",
+          "maxLength": "Must be less than 256 characters"
+        }
+      }
+    }
+  ]
+}

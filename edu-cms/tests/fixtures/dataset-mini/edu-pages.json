@@ -1,0 +1,31 @@
+[
+  {
+    "sourceId": "page1",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0",
+    "title": "Crop Insurance 101",
+    "slug": "crop-insurance-101",
+    "kind": "article",
+    "topicSourceId": "cat1",
+    "heroImage": { "fileId": "abc", "file": "assets/abc.png", "alt": "Crops" },
+    "body": [
+      {
+        "__component": "blocks.rich-text",
+        "content": [{ "type": "paragraph", "children": [{ "type": "text", "text": "Hi" }] }]
+      },
+      {
+        "__component": "blocks.card-grid",
+        "items": [
+          {
+            "content": [
+              {
+                "type": "paragraph",
+                "children": [{ "type": "text", "text": "Content-only card (no title)" }]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,101 @@
+{
+  "id": "68d45471b5a202e0164a4ac0",
+  "displayName": "Programs",
+  "singularName": "Program",
+  "slug": "programs",
+  "createdOn": "2022-04-18T15:08:14.789Z",
+  "lastUpdated": "2026-04-01T20:18:44.900Z",
+  "fields": [
+    {
+      "id": "606a6ad48534529a0eeb792e3608b14a",
+      "isEditable": true,
+      "isRequired": true,
+      "type": "PlainText",
+      "slug": "summary",
+      "displayName": "Summary",
+      "helpText": "Short description to be used for thumbnails",
+      "validations": { "singleLine": true, "minLength": 20, "maxLength": 260 }
+    },
+    {
+      "id": "4bca3df1bf854087921d76a9d68f3627",
+      "isEditable": true,
+      "isRequired": true,
+      "type": "RichText",
+      "slug": "body",
+      "displayName": "Body",
+      "helpText": "The bulk of the content for the program",
+      "validations": null
+    },
+    {
+      "id": "042296ed666f1043cb8ddc58549be3e3",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "DateTime",
+      "slug": "deadline",
+      "displayName": "Deadline",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "ac764b307ee2bd4029adc6a546975e87",
+      "isEditable": true,
+      "isRequired": true,
+      "type": "Link",
+      "slug": "farmraise-app-link",
+      "displayName": "FarmRaise App Link",
+      "helpText": "The link to the program in the FarmRaise app where they can subsequently apply to the program",
+      "validations": null
+    },
+    {
+      "id": "1c60ac0585a354d6622018bc83939348",
+      "isEditable": true,
+      "isRequired": true,
+      "type": "Image",
+      "slug": "image",
+      "displayName": "Image",
+      "helpText": "An image to appear on the program page & thumbnail",
+      "validations": {
+        "minImageWidth": 400,
+        "minImageHeight": 300,
+        "minImageSize": 200,
+        "maxImageSize": 750
+      }
+    },
+    {
+      "id": "daec778513962237c82cb9afcaf4b78c",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Number",
+      "slug": "award-amount",
+      "displayName": "Award Amount",
+      "helpText": null,
+      "validations": { "format": "integer", "precision": 1, "allowNegative": false, "minValue": 1 }
+    },
+    {
+      "id": "5a9adc5dfff36f4825f31fce134ab9f1",
+      "isEditable": true,
+      "isRequired": true,
+      "type": "PlainText",
+      "slug": "name",
+      "displayName": "Name",
+      "helpText": null,
+      "validations": { "maxLength": 256 }
+    },
+    {
+      "id": "fb693e3826e376625c5b2b4da5143558",
+      "isEditable": true,
+      "isRequired": true,
+      "type": "PlainText",
+      "slug": "slug",
+      "displayName": "Slug",
+      "helpText": null,
+      "validations": {
+        "maxLength": 256,
+        "messages": {
+          "pattern": "Must be alphanumerical and not contain any spaces or special characters",
+          "maxLength": "Must be less than 256 characters"
+        }
+      }
+    }
+  ]
+}

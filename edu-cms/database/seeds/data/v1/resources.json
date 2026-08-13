@@ -1,0 +1,58 @@
+[
+  {
+    "title": "Insurance for Specialty Crops",
+    "downloadUrl": "https://www.rma.usda.gov/about-crop-insurance/highlighted-initiatives-plans/specialty-crops",
+    "description": "Learn More",
+    "category": "finance",
+    "sourceId": "68d45471b5a202e0164a52e0",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "title": "Agent Locator Tool",
+    "downloadUrl": "https://public-rma.fpac.usda.gov/apps/AgentLocator/#!/#%2F",
+    "description": "View Providers",
+    "category": "finance",
+    "sourceId": "68d45471b5a202e0164a52df",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "title": "Non-Insured Crop Disaster Assistance Program (NAP)",
+    "downloadUrl": "https://www.farmraise.com/usda-fsa/nap-program",
+    "description": "Learn More",
+    "category": "finance",
+    "sourceId": "68d45471b5a202e0164a52de",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "title": "Controlled Environment Program (CE)",
+    "downloadUrl": "https://www.rma.usda.gov/about-crop-insurance/highlighted-initiatives-plans/controlled-environment",
+    "description": "Learn More",
+    "googleSheetsUrl": "https://www.rma.usda.gov/about-crop-insurance/fact-sheets/controlled-environment",
+    "category": "finance",
+    "sourceId": "68d45471b5a202e0164a5298",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "title": "Microfarm Revenue Protection",
+    "downloadUrl": "https://www.rma.usda.gov/sites/default/files/2024-02/Micro-Farm-Program-Fact-Sheet.pdf",
+    "description": "Fact Sheet",
+    "category": "finance",
+    "sourceId": "68d45471b5a202e0164a5297",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "title": "Whole Farm Revenue Protection",
+    "downloadUrl": "https://www.rma.usda.gov/policy-procedure/general-policies/whole-farm-revenue-protection",
+    "description": "Learn More",
+    "googleSheetsUrl": "https://www.rma.usda.gov/sites/default/files/2024-02/Whole-Farm-Revenue-Protection-Fact-Sheet.pdf",
+    "category": "finance",
+    "sourceId": "68d45471b5a202e0164a5296",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  }
+]

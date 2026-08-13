@@ -1,0 +1,9 @@
+{
+  "collectionName": "components_blocks_accordion_items",
+  "info": { "displayName": "Accordion Item", "icon": "chevronDown" },
+  "options": {},
+  "attributes": {
+    "label": { "type": "string", "required": true },
+    "body": { "type": "blocks" }
+  }
+}

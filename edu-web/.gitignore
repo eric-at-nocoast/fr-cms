@@ -1,0 +1,8 @@
+.next/
+node_modules/
+out/
+.env
+playwright-report/
+test-results/
+*.tsbuildinfo
+e2e/__screenshots__/

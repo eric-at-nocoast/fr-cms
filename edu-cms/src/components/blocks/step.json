@@ -1,0 +1,12 @@
+{
+  "collectionName": "components_blocks_steps_items",
+  "info": { "displayName": "Step", "icon": "numberList" },
+  "options": {},
+  "attributes": {
+    "stepNumber": { "type": "integer" },
+    "title": { "type": "string", "required": true },
+    "body": { "type": "blocks" },
+    "actionLabel": { "type": "string" },
+    "actionUrl": { "type": "string" }
+  }
+}

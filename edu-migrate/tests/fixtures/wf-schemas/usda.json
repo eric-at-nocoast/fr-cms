@@ -1,0 +1,106 @@
+{
+  "id": "68d45471b5a202e0164a4aff",
+  "displayName": "FSA Loan Programs",
+  "singularName": "FSA Loan Program",
+  "slug": "usda",
+  "createdOn": "2023-11-13T12:43:37.400Z",
+  "lastUpdated": "2026-04-01T20:18:45.108Z",
+  "fields": [
+    {
+      "id": "14807a0317469bf6f8f922567d28f249",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "subtitle",
+      "displayName": "Subtitle",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "513cff7b293ae6f79c18c18f7476963a",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "video-url-hash",
+      "displayName": "Video URL Hash",
+      "helpText": "The characters at the end of the YouTube URL after the ?",
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "f878642c92d1809f718af2bef339a839",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Image",
+      "slug": "video-cover",
+      "displayName": "Video Cover",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "49a35243c63c5c4d54a1d949e9cb48ed",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "post-body-4",
+      "displayName": "Post Body",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "6fcfc65577e3b94533417d220c73ea37",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "RichText",
+      "slug": "post-body-3",
+      "displayName": "Custom HTML",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "ed94d1c00917d3606600aca1f416e4cc",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Reference",
+      "slug": "category",
+      "displayName": "Category",
+      "helpText": null,
+      "validations": { "collectionId": "68d45471b5a202e0164a4c31" }
+    },
+    {
+      "id": "ae85c92b4b330bf5c680b087f69d65e4",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "module-identifier",
+      "displayName": "Module Identifier",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "b40324013caff53604287e24e3126f68",
+      "isEditable": true,
+      "isRequired": true,
+      "type": "PlainText",
+      "slug": "name",
+      "displayName": "Name",
+      "helpText": null,
+      "validations": { "maxLength": 256 }
+    },
+    {
+      "id": "01a22042af08d3123a0b31e6470ea6e5",
+      "isEditable": true,
+      "isRequired": true,
+      "type": "PlainText",
+      "slug": "slug",
+      "displayName": "Slug",
+      "helpText": null,
+      "validations": {
+        "maxLength": 256,
+        "messages": {
+          "pattern": "Must be alphanumerical and not contain any spaces or special characters",
+          "maxLength": "Must be less than 256 characters"
+        }
+      }
+    }
+  ]
+}

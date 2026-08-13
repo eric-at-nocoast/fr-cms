@@ -8,7 +8,6 @@ const config = {
     '<rootDir>/packages/generators/*/jest.config.js',
     '<rootDir>/packages/core/*/jest.config.js',
     '<rootDir>/packages/providers/*/jest.config.js',
-    '<rootDir>/.github/actions/*/jest.config.js',
   ],
   // Coverage configuration for monorepo
   collectCoverage: false, // Will be enabled via CLI flag

@@ -1,0 +1,20 @@
+{
+  "kind": "singleType",
+  "collectionName": "hub_configs",
+  "info": {
+    "singularName": "hub-config",
+    "pluralName": "hub-configs",
+    "displayName": "Hub Config"
+  },
+  "options": { "draftAndPublish": false },
+  "pluginOptions": { "i18n": { "localized": true } },
+  "attributes": {
+    "siteName": { "type": "string", "pluginOptions": { "i18n": { "localized": true } } },
+    "logo": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "theme": { "type": "component", "repeatable": false, "component": "config.theme" },
+    "nav": { "type": "component", "repeatable": true, "component": "config.nav-item" },
+    "footer": { "type": "blocks", "pluginOptions": { "i18n": { "localized": true } } },
+    "defaultLocale": { "type": "string", "default": "en-US" },
+    "showVendorPromo": { "type": "boolean", "default": false }
+  }
+}

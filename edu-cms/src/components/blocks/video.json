@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_blocks_videos",
+  "info": { "displayName": "Video", "icon": "play" },
+  "options": {},
+  "attributes": {
+    "videoUrl": { "type": "string" },
+    "thumbnail": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "title": { "type": "string" },
+    "duration": { "type": "string" },
+    "publishDate": { "type": "date" },
+    "description": { "type": "text" }
+  }
+}

@@ -1,0 +1,3756 @@
+[
+  {
+    "title": "Crop Insurance 101",
+    "slug": "crop-insurance-101",
+    "summary": "This page offers introductory education of crop insurance, and guidance to the appropriate resources within USDA's Risk Management Agency (RMA) and Farm Service Agency (FSA).",
+    "heroImage": {
+      "fileId": "68d45471b5a202e0164a53c1",
+      "file": "assets/68d45471b5a202e0164a53c1.jpg",
+      "alt": "",
+      "url": "https://cdn.prod.website-files.com/68d45471b5a202e0164a4a58/68d45471b5a202e0164a53c1_675e4432f796b5690df91ab7_crops.jpg"
+    },
+    "topicSourceId": "68d45471b5a202e0164a52e9",
+    "body": [
+      {
+        "__component": "blocks.section",
+        "heading": "Federal Crop Insurance",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Federal crop insurance is administered by the USDA's Risk Management Agency (RMA) in partnership with private insurance companies. It is the most widely used form of crop insurance in the United States."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.callout-cta",
+        "heading": "Widespread Availability",
+        "text": "Federal crop insurance is available for a wide variety of crops and regions."
+      },
+      {
+        "__component": "blocks.card-grid",
+        "items": [
+          {
+            "content": [
+              {
+                "type": "list",
+                "format": "unordered",
+                "children": [
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Federal crop insurance is subsidized by the federal government to make it more affordable for farmers."
+                      }
+                    ]
+                  },
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Premium subsidies can cover a significant portion of the cost, depending on the plan."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "content": [
+              {
+                "type": "list",
+                "format": "unordered",
+                "children": [
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Federal crop insurance covers a range of risks, including weather-related losses, disease, and revenue losses due to market fluctuations."
+                      },
+                      {
+                        "type": "text",
+                        "text": "\n"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Specific programs also exist for specialty and organic crops."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "content": [
+              {
+                "type": "list",
+                "format": "unordered",
+                "children": [
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Federal crop insurance covers a range of risks, including weather-related losses, disease, and revenue losses due to market fluctuations."
+                      },
+                      {
+                        "type": "text",
+                        "text": "\n"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Specific programs also exist for specialty and organic crops."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "content": [
+              {
+                "type": "list",
+                "format": "unordered",
+                "children": [
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Farmers must comply with USDA regulations, including conservation requirements."
+                      },
+                      {
+                        "type": "text",
+                        "text": "\n"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Coverage options may be limited for some specialty or emerging crops."
+                      },
+                      {
+                        "type": "text",
+                        "text": "\n"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Farmers must comply with the terms and conditions of the policy that they purchase to be eligible for an indemnity payment, which includes following good farming practices."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.section",
+        "heading": "Private Crop Insurance",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Private crop insurance is offered by independent insurance companies and does not involve federal subsidies. These policies are typically customized to meet specific needs."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.card-grid",
+        "items": [
+          {
+            "content": [
+              {
+                "type": "list",
+                "format": "unordered",
+                "children": [
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Policies are developed and sold by private companies without government involvement or subsidies."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "content": [
+              {
+                "type": "list",
+                "format": "unordered",
+                "children": [
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Private insurance offers more flexible and tailored options, addressing specific risks not covered by federal policies."
+                      },
+                      {
+                        "type": "text",
+                        "text": "\n"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Examples include hail insurance or coverage for greenhouse operations."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "content": [
+              {
+                "type": "list",
+                "format": "unordered",
+                "children": [
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Many farmers use private insurance as a supplement to federal crop insurance, filling coverage gaps."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "content": [
+              {
+                "type": "list",
+                "format": "unordered",
+                "children": [
+                  {
+                    "type": "list-item",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Terms, conditions, and pricing vary significantly between providers, allowing for greater flexibility."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.section",
+        "kicker": "Revenue Protection Basics",
+        "heading": "Whole-Farm Revenue Protection (WFRP)",
+        "image": {
+          "fileId": "68d45471b5a202e0164a53c2",
+          "file": "assets/68d45471b5a202e0164a53c2.jpg",
+          "alt": "",
+          "url": "https://cdn.prod.website-files.com/68d45471b5a202e0164a4a58/68d45471b5a202e0164a53c2_67619cb8102501f1065f6d50_farm.jpg"
+        },
+        "calloutHeading": "This insurance plan is tailored for any farm with up to $17 million in insured revenue.",
+        "calloutText": "This includes farms with specialty or organic commodities (both crops and livestock) or those marketing to local, regional, farm-identity preserved, specialty, or direct markets.",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Whole-Farm Revenue Protection (WFRP) provides a risk management safety net for all commodities on the farm under one insurance policy."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.section",
+        "kicker": "Revenue Protection Basics",
+        "heading": "Micro Farm Program",
+        "image": {
+          "fileId": "68d45471b5a202e0164a53c3",
+          "file": "assets/68d45471b5a202e0164a53c3.jpg",
+          "alt": "",
+          "url": "https://cdn.prod.website-files.com/68d45471b5a202e0164a4a58/68d45471b5a202e0164a53c3_67619d565800e4edee049da7_image%20421.jpg"
+        },
+        "calloutHeading": "This insurance plan is tailored for any farm with up to $350,000 in approved revenue",
+        "calloutText": "farms with specialty or organic commodities (both crops and livestock), or those marketing to local, regional, farm-identity preserved, specialty, or direct markets.",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "The Micro Farm program provides a risk management safety net for all commodities on your farm under one single insurance policy."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.section",
+        "kicker": "key differences",
+        "heading": "Key Differences Between WFRP and Micro Farm",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Familiarize yourself with the differences below."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.card-grid",
+        "items": [
+          {
+            "content": [
+              {
+                "type": "heading",
+                "level": 3,
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "Revenue Limits"
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "WFRP covers farms with up to $17 million in insured revenue, while the Micro Farm program is designed for farms with up to $350,000 in approved revenue."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "content": [
+              {
+                "type": "heading",
+                "level": 3,
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "Complexity"
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "WFRP may require more detailed record-keeping and reporting, whereas the Micro Farm program offers a more streamlined application process suitable for smaller operations."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.callout-cta",
+        "heading": "How to Purchase Crop Insurance",
+        "text": "Use the Agent Locator Tool offered by USDA's Risk Management Agency if you're ready to purchase crop insurance or would like to learn more from an agent in your area.",
+        "buttonLabel": "Find an Agent",
+        "buttonUrl": "https://public-rma.fpac.usda.gov/apps/AgentLocator/#!/#%2F"
+      },
+      {
+        "__component": "blocks.rich-text",
+        "content": [
+          {
+            "type": "list",
+            "format": "unordered",
+            "children": [
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://www.rma.usda.gov/policy-procedure/general-policies/whole-farm-revenue-protection",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Whole Farm Revenue Protection Program Page"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://www.rma.usda.gov/sites/default/files/2024-02/Whole-Farm-Revenue-Protection-Fact-Sheet.pdf",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Whole Farm Revenue Protection Fact Sheet"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://www.rma.usda.gov/sites/default/files/2024-02/Micro-Farm-Program-Fact-Sheet.pdf",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Micro Farm Revenue Protection Fact Sheet"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://www.rma.usda.gov/about-crop-insurance/highlighted-initiatives-plans/controlled-environment",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Controlled Environment Program Page"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://www.rma.usda.gov/about-crop-insurance/fact-sheets/controlled-environment",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "‍"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://www.rma.usda.gov/about-crop-insurance/fact-sheets/controlled-environment",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Controlled Environment Fact Sheet"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://www.farmraise.com/usda-fsa/nap-program",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "‍"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://www.farmraise.com/usda-fsa/nap-program",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Non-Insured Crop Disaster Assistance Program (NAP)"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://www.rma.usda.gov/sites/default/files/2024-05/Whole-Farm-Micro-Farm-Agent-List-PDF.pdf",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "‍"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://www.rma.usda.gov/sites/default/files/2024-05/Whole-Farm-Micro-Farm-Agent-List-PDF.pdf",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Crop Insurance Provider Lookup"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://www.rma.usda.gov/about-crop-insurance/highlighted-initiatives-plans/specialty-crops/2024-expansions-specialty-crops",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "‍"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://www.rma.usda.gov/about-crop-insurance/highlighted-initiatives-plans/specialty-crops/2024-expansions-specialty-crops",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Specialty Crop Insurance"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "kind": "article",
+    "sourceId": "68d45471b5a202e0164a5305",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "title": "Record Keeping Toolbox",
+    "slug": "record-keeping-toolbox",
+    "summary": "Not only is record-keeping an important aspect of good farm management, but it is also a requirement for many FSA programs.",
+    "heroImage": {
+      "fileId": "68d45471b5a202e0164a53d4",
+      "file": "assets/68d45471b5a202e0164a53d4.jpg",
+      "alt": "",
+      "url": "https://cdn.prod.website-files.com/68d45471b5a202e0164a4a58/68d45471b5a202e0164a53d4_pay.jpg"
+    },
+    "topicSlug": "farm-finance",
+    "body": [],
+    "kind": "article",
+    "sourceId": "68d45471b5a202e0164a5306",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "title": "Intro to FSA",
+    "slug": "intro-to-fsa",
+    "summary": "Discover how Farm Service Agency (FSA) programs can support your farming goals. From getting started to maximizing benefits, this guide provides the tools and knowledge you need to thrive.",
+    "heroImage": {
+      "fileId": "68d45471b5a202e0164a53d1",
+      "file": "assets/68d45471b5a202e0164a53d1.png",
+      "alt": "",
+      "url": "https://cdn.prod.website-files.com/68d45471b5a202e0164a4a58/68d45471b5a202e0164a53d1_intro.png"
+    },
+    "topicSlug": "new-farmer",
+    "body": [],
+    "kind": "landing",
+    "sourceId": "68d45471b5a202e0164a5317",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "title": "ELAP 101",
+    "slug": "elap-101",
+    "heroImage": {
+      "fileId": "68d45471b5a202e0164a53cb",
+      "file": "assets/68d45471b5a202e0164a53cb.jpg",
+      "alt": "",
+      "url": "https://cdn.prod.website-files.com/68d45471b5a202e0164a4a58/68d45471b5a202e0164a53cb_cattle%20(1).jpg"
+    },
+    "topicSourceId": "68d45471b5a202e0164a52eb",
+    "body": [
+      {
+        "__component": "blocks.section",
+        "kicker": "Livestock, Honey Bees, and Farm-raised Fish",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Want to learn about Emergency Assistance for Livestock, Honey Bees, and Farm-raised Fish and how to apply? You've come to the right place!"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.section",
+        "heading": "Program Update:",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "USDA to Begin Accepting Applications for Expanded Emergency Livestock Assistance Program to Help Dairy Producers Offset Milk Loss Due to H5N1"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.callout-cta",
+        "heading": "View Fact Sheet",
+        "buttonUrl": "https://www.fsa.usda.gov/Assets/USDA-FSA-Public/usdafiles/FactSheets/2024/fsa_elap_h5n1_factsheet_2024.pdf"
+      },
+      {
+        "__component": "blocks.section",
+        "heading": "What ELAP assistance type would you like to learn about?"
+      },
+      {
+        "__component": "blocks.section",
+        "heading": "ELAP Record Keeping & Supporting Documentation",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "The best way to set yourself up for success in utilizing FSA programs is to use the appropriate record-keeping practices early and often! Additionally, making sure you know what type of documentation can be used to support your losses will ensure a seamless application process to ELAP. Check out the slides below to learn more:"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.html-embed",
+        "title": "ELAP Slideshow",
+        "src": "https:&#x2F;&#x2F;www.canva.com&#x2F;design&#x2F;DAGB3S3_NWI&#x2F;ZWeuD90OKQdyCE-gpUgd0Q&#x2F;view?embed"
+      },
+      {
+        "__component": "blocks.section",
+        "heading": "ELAP Fast Facts"
+      },
+      {
+        "__component": "blocks.card-grid",
+        "items": [
+          {
+            "title": "What is ELAP?",
+            "content": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "Emergency Assistance for Livestock, Honey Bees, and Farm-raised Fish (ELAP) provides financial assistance to eligible producers of livestock, honeybees, and farm-raised fish who suffer losses due to adverse weather or other eligible adverse conditions."
+                  },
+                  {
+                    "type": "text",
+                    "text": "\n"
+                  },
+                  {
+                    "type": "text",
+                    "text": "\n"
+                  },
+                  {
+                    "type": "text",
+                    "text": "The program covers losses not covered by other disaster assistance programs, including losses due to disease, adverse weather, and feed or water shortages."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "What type of assistance is available?",
+            "content": [
+              {
+                "type": "heading",
+                "level": 5,
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "Livestock Assistance:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " ",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "‍"
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "Covers losses on eligible grazing land, purchased or produced feed losses, additional feed purchased above normal, and increased feed delivery cost in conjunction with purchased, produced, or additional feed purchased above normal."
+                  }
+                ]
+              },
+              {
+                "type": "heading",
+                "level": 5,
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "‍"
+                  },
+                  {
+                    "type": "text",
+                    "text": "\n"
+                  },
+                  {
+                    "type": "text",
+                    "text": "‍",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": "Honeybee Assistance:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " "
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "Provides assistance for losses of honey bee colonies, losses of hives, and purchased, produced, or additional feed purchased above normal losses due to eligible loss conditions"
+                  }
+                ]
+              },
+              {
+                "type": "heading",
+                "level": 5,
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "‍"
+                  },
+                  {
+                    "type": "text",
+                    "text": "Farm-Raised Fish Assistance:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " "
+                  }
+                ]
+              },
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "Covers death losses and purchased and produced feed losses for farm-raised fish due to eligible loss conditions."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Who is eligible for ELAP?",
+            "content": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "If you are a commercial producer of agriculture and share in the risk of livestock, farm-raised fish, or honey bees, you may be eligible for ELAP assistance."
+                  },
+                  {
+                    "type": "text",
+                    "text": "\n"
+                  },
+                  {
+                    "type": "text",
+                    "text": "\n"
+                  },
+                  {
+                    "type": "text",
+                    "text": "You can refer to the eligibility tools on the "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Livestock"
+                  },
+                  {
+                    "type": "text",
+                    "text": ", "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Honey Bee"
+                  },
+                  {
+                    "type": "text",
+                    "text": ", and "
+                  },
+                  {
+                    "type": "text",
+                    "text": "Farm-raised Fish"
+                  },
+                  {
+                    "type": "text",
+                    "text": " pages to help determine your eligibility."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "How do I apply for ELAP?",
+            "content": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "Producers must submit a complete ELAP application and required supporting documentation to their local USDA Farm Service Agency (FSA) office."
+                  },
+                  {
+                    "type": "text",
+                    "text": "\n"
+                  },
+                  {
+                    "type": "text",
+                    "text": "\n"
+                  },
+                  {
+                    "type": "text",
+                    "text": "Applications must be submitted by January 30th of the program year following the loss."
+                  },
+                  {
+                    "type": "text",
+                    "text": "\n"
+                  },
+                  {
+                    "type": "text",
+                    "text": "\n"
+                  },
+                  {
+                    "type": "text",
+                    "text": "Producers should contact their local FSA office for assistance with the application process and to inquire about eligibility requirements."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.html-embed",
+        "title": "ELAP Preparation Checklist"
+      },
+      {
+        "__component": "blocks.callout-cta",
+        "heading": "Check out FSA's ELAP Fact Sheet to learn more:",
+        "buttonLabel": "View Fact Sheet",
+        "buttonUrl": "https://www.fsa.usda.gov/Assets/USDA-FSA-Public/usdafiles/FactSheets/elap-general-fact-sheet.pdf"
+      },
+      {
+        "__component": "blocks.callout-cta",
+        "heading": "ELAP Decision Tool",
+        "text": "Use this tool to prepare for an application to Emergency Assistance for Livestock, Honey Bees, & Farm-raised Fish program (ELAP).",
+        "buttonLabel": "Try it now",
+        "buttonUrl": "https://www.farmraise.com/usda-fsa/disaster-programs/elap-decision-tool?"
+      }
+    ],
+    "kind": "article",
+    "sourceId": "68d45471b5a202e0164a5316",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "title": "LIP 101",
+    "slug": "lip-101",
+    "heroImage": {
+      "fileId": "68d45471b5a202e0164a53d0",
+      "file": "assets/68d45471b5a202e0164a53d0.jpg",
+      "alt": "",
+      "url": "https://cdn.prod.website-files.com/68d45471b5a202e0164a4a58/68d45471b5a202e0164a53d0_cattle-lip-pg.jpg"
+    },
+    "topicSourceId": "68d45471b5a202e0164a52eb",
+    "body": [
+      {
+        "__component": "blocks.section",
+        "kicker": "Livestock Indemnity Program",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Want to learn about the Livestock Indemnity Program and how to apply? You've come to the right place!"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.section",
+        "heading": "LIP Record-keeping & Supporting Documentation",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "The best way to set yourself up for success in utilizing FSA programs is to use the appropriate record-keeping practices early and often! Additionally, making sure you know what type of documentation can be used to support your losses will ensure a seamless application process to LIP. Check out the slides below to learn more:"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.html-embed",
+        "title": "lip_eligibility",
+        "src": "https:&#x2F;&#x2F;www.canva.com&#x2F;design&#x2F;DAGB3tRsz5s&#x2F;z7y__rbBuQOSAG3qgFur1Q&#x2F;view?embed"
+      },
+      {
+        "__component": "blocks.callout-cta",
+        "heading": "Check out FSA's Livestock Indemnity Program (LIP) Fact Sheet to learn more:",
+        "buttonLabel": "View Fact Sheet",
+        "buttonUrl": "https://www.fsa.usda.gov/tools/informational/fact-sheets/livestock-indemnity-program-lip"
+      },
+      {
+        "__component": "blocks.callout-cta",
+        "heading": "Ready to take the next step?",
+        "text": "Follow the link below to use our LIP Decision Tool to help you gather all of the necessary information and documentation to ensure a quick and easy LIP application experience!",
+        "buttonLabel": "LIP Tool",
+        "buttonUrl": "https://www.farmraise.com/usda-fsa/lip-decision-tool"
+      },
+      {
+        "__component": "blocks.callout-cta",
+        "heading": "LIP Decision Tool",
+        "text": "Use this tool to help prepare for an application to the Livestock Indemnity Program (LIP).",
+        "buttonLabel": "Try it now",
+        "buttonUrl": "https://www.farmraise.com/usda-fsa/lip-decision-tool?"
+      }
+    ],
+    "kind": "article",
+    "sourceId": "68d45471b5a202e0164a5315",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "title": "ELAP Farm-raised Fish",
+    "slug": "elap-farm-raised-fish",
+    "heroImage": {
+      "fileId": "68d45471b5a202e0164a53cc",
+      "file": "assets/68d45471b5a202e0164a53cc.jpg",
+      "alt": "",
+      "url": "https://cdn.prod.website-files.com/68d45471b5a202e0164a4a58/68d45471b5a202e0164a53cc_elap-3.jpg"
+    },
+    "topicSlug": "elap",
+    "body": [
+      {
+        "__component": "blocks.section",
+        "kicker": "Farm-raised Fish Assistance",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Here you can learn about ELAP's Farm-raised Fish assistance and how to apply!"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.section",
+        "heading": "Farm-raised Fish Record-Keeping"
+      },
+      {
+        "__component": "blocks.html-embed",
+        "label": "farm-raised_fish_slideshow"
+      },
+      {
+        "__component": "blocks.section",
+        "heading": "Did you know...",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "The most important thing you can do to prepare for an efficient ELAP application experience is to establish a relationship with your local USDA Service Center and work with them to align on appropriate record-keeping practices."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.callout-cta",
+        "buttonLabel": "Find my USDA Service Center",
+        "buttonUrl": "https://www.farmers.gov/working-with-us/service-center-locator"
+      },
+      {
+        "__component": "blocks.section",
+        "heading": "Check out FSA's ELAP Farm-raised Fish Assistance Fact Sheet to learn more:"
+      },
+      {
+        "__component": "blocks.callout-cta",
+        "buttonLabel": "View Fact Sheet",
+        "buttonUrl": "https://www.fsa.usda.gov/tools/informational/fact-sheets/elap-farm-raised-fish-factsheet-0"
+      },
+      {
+        "__component": "blocks.html-embed",
+        "src": "https://www.canva.com/design/DAGChQEBIZU/VKH9YC8IOERj08DvrvNg_A/view?embed"
+      },
+      {
+        "__component": "blocks.html-embed",
+        "title": "Use this tool to help determine if your losses may be eligible:",
+        "src": "https://docs.google.com/forms/d/e/1FAIpQLSfYMlVOHD-TuxSAn_awPt8vcSv9Ov3MkyKZwFj07c6YRpHLpQ/viewform?embedded=true"
+      }
+    ],
+    "kind": "article",
+    "sourceId": "68d45471b5a202e0164a5314",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "title": "ELAP Honey Bees",
+    "slug": "elap-honey-bees",
+    "heroImage": {
+      "fileId": "68d45471b5a202e0164a53ca",
+      "file": "assets/68d45471b5a202e0164a53ca.jpg",
+      "alt": "",
+      "url": "https://cdn.prod.website-files.com/68d45471b5a202e0164a4a58/68d45471b5a202e0164a53ca_bees%20(1).jpg"
+    },
+    "topicSlug": "elap",
+    "body": [
+      {
+        "__component": "blocks.section",
+        "kicker": "Honey Bee assistance",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Here you can learn about ELAP's Honey Bee assistance and how to apply!"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.section",
+        "heading": "Honey Bee Record Keeping"
+      },
+      {
+        "__component": "blocks.html-embed",
+        "title": "Use this tool to help determine if your loss may be eligible:",
+        "label": "honey_bee_eligibility",
+        "src": "https://docs.google.com/forms/d/e/1FAIpQLSeR89sUJbNLXHt3epff4sDARdDPc4CaXtG8x6a1tqDXi26FFA/viewform?embedded=true"
+      },
+      {
+        "__component": "blocks.section",
+        "heading": "Did you know...",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "The most important thing you can do to prepare for an efficient ELAP application experience is to establish a relationship with your local USDA Service Center and work with them to align on appropriate record-keeping practices."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.callout-cta",
+        "buttonLabel": "Find my USDA Service Center",
+        "buttonUrl": "https://www.farmers.gov/working-with-us/service-center-locator"
+      },
+      {
+        "__component": "blocks.section",
+        "heading": "Check out FSA's ELAP Honey Bee Assistance Fact Sheet to learn more:"
+      },
+      {
+        "__component": "blocks.callout-cta",
+        "buttonLabel": "View Fact Sheet",
+        "buttonUrl": "https://www.fsa.usda.gov/tools/informational/fact-sheets/emergency-assistance-livestock-honeybees-farm-raised-fish-program-3"
+      },
+      {
+        "__component": "blocks.html-embed",
+        "src": "https://www.canva.com/design/DAGB8K8HglI/nR2K-seIkZkUN20TInhlUQ/view?embed"
+      },
+      {
+        "__component": "blocks.html-embed",
+        "title": "Honey Bee Good Management Checklist",
+        "src": "https://farmraise.jotform.com/jsform/241056102089954"
+      }
+    ],
+    "kind": "article",
+    "sourceId": "68d45471b5a202e0164a5313",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "title": "ELAP Livestock",
+    "slug": "elap-livestock",
+    "heroImage": {
+      "fileId": "68d45471b5a202e0164a53cb",
+      "file": "assets/68d45471b5a202e0164a53cb.jpg",
+      "alt": "",
+      "url": "https://cdn.prod.website-files.com/68d45471b5a202e0164a4a58/68d45471b5a202e0164a53cb_cattle%20(1).jpg"
+    },
+    "topicSlug": "elap",
+    "body": [
+      {
+        "__component": "blocks.section",
+        "kicker": "Livestock assistance",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Here you can learn about ELAP Livestock assistance and how to apply!"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.section",
+        "heading": "What type of livestock losses are covered under ELAP?",
+        "body": [
+          {
+            "type": "list",
+            "format": "unordered",
+            "children": [
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "Grazing losses",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " that are not due to drought or wildfires on federally managed lands"
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "Livestock "
+                  },
+                  {
+                    "type": "text",
+                    "text": "feed losses",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " caused by eligible loss condition that result in purchased or mechanically harvested feed being destroyed, additional feed purchased above normal, and additional cost of feed delivery"
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "Losses resulting from the additional cost of "
+                  },
+                  {
+                    "type": "text",
+                    "text": "transporting water",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " to livestock due to an eligible drought"
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "Losses resulting from above normal costs of "
+                  },
+                  {
+                    "type": "text",
+                    "text": "hauling feed",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " to livestock due to an eligible drought"
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "Losses resulting from above normal costs of "
+                  },
+                  {
+                    "type": "text",
+                    "text": "hauling livestock",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " to forage or other feeding location and back due to an eligible drought"
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "Losses resulting from the additional cost associated with gathering livestock for "
+                  },
+                  {
+                    "type": "text",
+                    "text": "treatment and inspection related to cattle tick fever",
+                    "bold": true
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.html-embed",
+        "title": "Use this tool to help determine if your losses may be eligible",
+        "label": "ELAP_eligibility",
+        "src": "https://docs.google.com/forms/d/e/1FAIpQLSeKzfFT4BLfHuTEM33XjVAsMdTrFYscM24d5GZYRwlcaGfwjw/viewform?embedded=true"
+      },
+      {
+        "__component": "blocks.section",
+        "heading": "Did you know...",
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "The most important thing you can do to prepare for an efficient ELAP application experience is to establish a relationship with your local USDA Service Center and work with them to align on appropriate record-keeping practices."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.callout-cta",
+        "buttonLabel": "Find my USDA Service Center",
+        "buttonUrl": "https://www.farmers.gov/working-with-us/service-center-locator"
+      },
+      {
+        "__component": "blocks.section",
+        "heading": "Check out FSA's ELAP Livestock Assistance Fact Sheet to learn more:"
+      },
+      {
+        "__component": "blocks.callout-cta",
+        "buttonLabel": "View Fact Sheet",
+        "buttonUrl": "https://www.fsa.usda.gov/tools/informational/fact-sheets/emergency-assistance-livestock-honeybees-farm-raised-fish-program-2"
+      }
+    ],
+    "kind": "article",
+    "sourceId": "68d45471b5a202e0164a530b",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "title": "USDA Urban Farming Resources",
+    "slug": "usda-urban-farming-resources",
+    "summary": "The USDA offers a variety of resources designed to support urban farmers in every stage of their journey. From grants to technical assistance, these programs can help you get started, expand your farm, and adopt sustainable practices. In this section, you’ll find an overview of the most relevant USDA resources, along with tips on how to access the support you need.",
+    "heroImage": {
+      "fileId": "68d45471b5a202e0164a53bb",
+      "file": "assets/68d45471b5a202e0164a53bb.png",
+      "alt": "",
+      "url": "https://cdn.prod.website-files.com/68d45471b5a202e0164a4a58/68d45471b5a202e0164a53bb_Screenshot%202025-02-06%20at%202.44.43%E2%80%AFPM.png"
+    },
+    "topicSourceId": "68d45471b5a202e0164a52ea",
+    "body": [
+      {
+        "__component": "blocks.section",
+        "heading": "USDA Urban Service Centers",
+        "subheading": "Urban Service Centers locations."
+      },
+      {
+        "__component": "blocks.section",
+        "heading": "USDA Programs & Assistance"
+      },
+      {
+        "__component": "blocks.card-grid",
+        "items": [
+          {
+            "title": "NRCS Assistance",
+            "content": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "USDA's Natural Resources Conservation Service offers technical and financial assistance with conservation practices for urban famers."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Urban Agriculture Innovation and Production Grants",
+            "content": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "The USDA’s Urban Agriculture grants fund projects that improve food access, education, and support for urban farms."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "The People's Garden Initiative",
+            "content": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "The People’s Garden community connects gardens across the country that produce local food, practice sustainability, and bring people together."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.rich-text",
+        "content": [
+          {
+            "type": "heading",
+            "level": 1,
+            "children": [
+              {
+                "type": "text",
+                "text": "FSA Programs & Resources"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Here are a few FSA programs that may be relevant to you as an urban producer:"
+              }
+            ]
+          },
+          {
+            "type": "list",
+            "format": "unordered",
+            "children": [
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://www.fsa.usda.gov/tools/informational/fact-sheets/noninsured-crop-disaster-assistance-program-nap",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Noninsured Crop Disaster Assistance Program (NAP)"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://www.fsa.usda.gov/tools/informational/fact-sheets/emergency-assistance-livestock-honeybees-farm-raised-fish-program",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Emergency Assistance for Livestock, Honey Bees, and Farm-raised Fish (ELAP)"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://www.fsa.usda.gov/tools/informational/fact-sheets/farm-storage-facility-loans",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Farm Storage Facility Loan Program"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "\n"
+              },
+              {
+                "type": "text",
+                "text": "Farmers.gov has tons of helpful information for urban farmers as well.  Check out their page below!"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "link",
+                "url": "https://www.farmers.gov/your-business/urban-growers",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "View Info"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.section",
+        "heading": "Specialty Crop Acreage ReportingMany FSA and USDA programs require producers to file crop acreage reports that document crop growth and intended use on your farm or ranch. Since not all crops are created equal, FSA has created an easy way for producers of specialty crops to fill out these reports! Check out the full guidance below:"
+      },
+      {
+        "__component": "blocks.callout-cta",
+        "buttonLabel": "Learn More",
+        "buttonUrl": "https://cdn.prod.website-files.com/62571614c21145ddc6d61d5a/671c26332a978b4903a16952_FSA%20Crop%20Acreage%20Reporting.pdf"
+      },
+      {
+        "__component": "blocks.section",
+        "image": {
+          "fileId": "68d45471b5a202e0164a53c8",
+          "file": "assets/68d45471b5a202e0164a53c8.avif",
+          "alt": "",
+          "url": "https://cdn.prod.website-files.com/68d45471b5a202e0164a4a58/68d45471b5a202e0164a53c8_map.avif"
+        },
+        "body": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "The USDA currently has 17 Urban Service Center locations across the United States. The Urban Service Centers are staffed by FSA and Natural Resources Conservation Service (NRCS) employees and offer farm loan, conservation, disaster assistance and risk management programs. Click below for the locations and contact information for each Urban Service Center location. Some of these Urban Service Centers may not be fully functional.  Please contact your local office to learn more. "
+              },
+              {
+                "type": "text",
+                "text": "\n"
+              },
+              {
+                "type": "text",
+                "text": "\n"
+              },
+              {
+                "type": "text",
+                "text": "If you don't have an Urban Service Center in your area, that's okay! Your "
+              },
+              {
+                "type": "text",
+                "text": "local USDA Service Center"
+              },
+              {
+                "type": "text",
+                "text": " is always there to answer any questions you may have."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "link",
+                "url": "https://www.farmers.gov/your-business/urban-growers/urban-service-centers/locations",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "View More Information"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "‍"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.card-grid",
+        "items": [
+          {
+            "title": "USDA Innovative Production at a Glance",
+            "linkUrl": "https://www.farmers.gov/sites/default/files/documents/farmers-innovative-prod-at-a-glance.pdf",
+            "linkLabel": "Learn more"
+          },
+          {
+            "title": "USDA Urban Agriculture Programs at a Glance",
+            "linkUrl": "https://www.fsa.usda.gov/sites/default/files/documents/USDA-Urban-Agriculture-Programs-at-a-Glance.pdf",
+            "linkLabel": "Learn more"
+          },
+          {
+            "title": "Support for Urban Agriculture",
+            "linkUrl": "https://www.usda.gov/sites/default/files/documents/fsa-support-urban-ag-factsheet.pdf",
+            "linkLabel": "Learn more"
+          }
+        ]
+      },
+      {
+        "__component": "blocks.html-embed",
+        "src": "https://farmraise.jotform.com/jsform/242986719334065"
+      }
+    ],
+    "kind": "article",
+    "sourceId": "68d45471b5a202e0164a52f5",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "title": "Navigating City Regulations",
+    "slug": "navigating-city-regulations",
+    "summary": "Starting an urban farm requires more than just finding the right space—you’ll also need to understand and comply with local city regulations. Urban farming can be subject to various zoning laws, permits, and health standards, depending on your city and the type of farming you plan to do. Knowing how to navigate these regulations will ensure that your farm operates legally and can thrive within your community.",
+    "heroImage": {
+      "fileId": "68d45471b5a202e0164a538d",
+      "file": "assets/68d45471b5a202e0164a538d.jpg",
+      "alt": "",
+      "url": "https://cdn.prod.website-files.com/68d45471b5a202e0164a4a58/68d45471b5a202e0164a538d_671c2a8d0486a663fb062a01_Untitled%20design%20-%20Presentation%20-%20Canva%202024-10-25%20at%204.32.19%20PM.jpg"
+    },
+    "topicSourceId": "68d45471b5a202e0164a52ea",
+    "body": [
+      {
+        "__component": "blocks.rich-text",
+        "content": [
+          {
+            "type": "heading",
+            "level": 2,
+            "children": [
+              {
+                "type": "text",
+                "text": "Understanding Zoning Laws"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Zoning laws dictate how land in different areas of a city can be used, and they play a critical role in determining whether you can establish an urban farm in a given location. Some areas may be zoned for residential, commercial, or industrial use, and each comes with its own restrictions on agricultural activities."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.section",
+        "heading": "Understanding Zoning Laws",
+        "subheading": "Zoning laws dictate how land in different areas of a city can be used, and they play a critical role in determining whether you can establish an urban farm in a given location. Some areas may be zoned for residential, commercial, or industrial use, and each comes with its own restrictions on agricultural activities."
+      },
+      {
+        "__component": "blocks.image-text",
+        "image": {
+          "fileId": "68d45471b5a202e0164a53c4",
+          "file": "assets/68d45471b5a202e0164a53c4.avif",
+          "alt": "",
+          "url": "https://cdn.prod.website-files.com/68d45471b5a202e0164a4a58/68d45471b5a202e0164a53c4_671a63b8ed95a0f18ebaa166_Untitled%20design%20-%20Presentation%20-%20Canva%202024-10-24%20at%208.11.37%20AM.avif"
+        },
+        "content": [
+          {
+            "type": "heading",
+            "level": 2,
+            "children": [
+              {
+                "type": "text",
+                "text": "Residential zoning",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "If you're planning to farm in a residential area, there may be limits on the types of farming activities allowed. For example, certain cities may restrict raising livestock or limit the size of structures (like greenhouses or sheds). However, growing vegetables or fruits is usually permitted, especially if it’s for personal use or small-scale commercial purposes like selling at a local farmers market."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.image-text",
+        "image": {
+          "fileId": "68d45471b5a202e0164a53c5",
+          "file": "assets/68d45471b5a202e0164a53c5.avif",
+          "alt": "",
+          "url": "https://cdn.prod.website-files.com/68d45471b5a202e0164a4a58/68d45471b5a202e0164a53c5_671a64256b4dead84f474b6d_Untitled%20design%20-%20Presentation%20-%20Canva%202024-10-24%20at%208.13.29%20AM.avif"
+        },
+        "content": [
+          {
+            "type": "heading",
+            "level": 2,
+            "children": [
+              {
+                "type": "text",
+                "text": "Commercial and Industrial Zoning:",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "In commercial or industrial zones, larger-scale farming operations or those involving sales on-site may be more permissible. These areas often allow for greater flexibility in terms of farm size and activities but may require additional permits or inspections. For example, operating a hydroponic farm in a warehouse might be easier to set up in an industrial zone."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.image-text",
+        "image": {
+          "fileId": "68d45471b5a202e0164a53c6",
+          "file": "assets/68d45471b5a202e0164a53c6.avif",
+          "alt": "",
+          "url": "https://cdn.prod.website-files.com/68d45471b5a202e0164a4a58/68d45471b5a202e0164a53c6_crops.avif"
+        },
+        "content": [
+          {
+            "type": "heading",
+            "level": 3,
+            "children": [
+              {
+                "type": "text",
+                "text": "Urban Agriculture Zones",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Some cities have specific zoning categories for urban agriculture, where farming activities are explicitly encouraged and supported. If your city has adopted these measures, it may come with benefits like streamlined permitting, tax incentives, or access to public land for farming."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.section",
+        "heading": "Local Regulations",
+        "subheading": "Steps to check your local regulations."
+      },
+      {
+        "__component": "blocks.card-grid",
+        "items": [
+          {
+            "title": "Research Your City’s Zoning Codes",
+            "content": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "Begin by visiting your city’s planning department website or contacting local officials to determine how your desired farming location is zoned. You’ll want to look for any specific provisions related to urban agriculture or farming activities in general. Some cities have online zoning lookup tools where you can enter an address and receive detailed zoning information, including whether agricultural activities are permitted."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Understanding Permits and Licenses",
+            "content": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "Depending on your location and the scale of your farm, you may need various permits to operate legally. This could include: ‍Building Permits: If you plan to construct or modify any structures (like greenhouses or storage sheds) on your farm. ‍Water and Irrigation Permits: Some cities require permits for installing irrigation systems or collecting rainwater. ‍Sales Permits or Vendor Licenses: If you plan to sell your produce directly to consumers through farmers markets or farm stands, you may need a vendor or sales permit."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Stay Compliant with Health and Safety Regulations",
+            "content": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "For urban farms that intend to sell produce, especially to local markets or restaurants, food safety regulations must be adhered to. Depending on your city or state, you might need to comply with: ‍Food Handling Permits: Required for processing, packaging, or selling food items. ‍Health Inspections: Urban farms growing food for sale may be subject to inspections by local health departments to ensure sanitary practices. ‍Composting Regulations: If you plan to compost on-site, check if there are restrictions on the amount or type of organic material that can be composted in an urban setting."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.section",
+        "heading": "Permit Application Checklist",
+        "subheading": "Use this checklist to help ensure that your urban farm is fully compliant with local regulations. This guide outlines the common permits you may need depending on your farming activities and the city in which you operate."
+      },
+      {
+        "__component": "blocks.image-text",
+        "image": {
+          "fileId": "68d45471b5a202e0164a53c7",
+          "file": "assets/68d45471b5a202e0164a53c7.jpg",
+          "alt": "",
+          "url": "https://cdn.prod.website-files.com/68d45471b5a202e0164a4a58/68d45471b5a202e0164a53c7_permits.jpg"
+        },
+        "content": [
+          {
+            "type": "heading",
+            "level": 2,
+            "children": [
+              {
+                "type": "text",
+                "text": "Notes:"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Always check with your local city planning office or government website for the most up-to-date permit requirements."
+              },
+              {
+                "type": "text",
+                "text": "Permit requirements vary greatly by location",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": ", so be sure to research your specific city or municipality."
+              },
+              {
+                "type": "text",
+                "text": "Keep copies of all approved permits and relevant documentation for future reference and inspections."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.rich-text",
+        "content": [
+          {
+            "type": "heading",
+            "level": 2,
+            "children": [
+              {
+                "type": "text",
+                "text": "Navigating Urban Agriculture Incentive Zones"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "If your city is particularly supportive of urban agriculture, you might be able to take advantage of special incentives designed to encourage farming within city limits. These zones can offer:"
+              }
+            ]
+          },
+          {
+            "type": "list",
+            "format": "ordered",
+            "children": [
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "‍"
+                  },
+                  {
+                    "type": "text",
+                    "text": "Tax Incentives:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " "
+                  },
+                  {
+                    "type": "text",
+                    "text": "\n"
+                  },
+                  {
+                    "type": "text",
+                    "text": "Some cities offer tax breaks to individuals or businesses that convert vacant lots into urban farms. This can lower your operating costs and help make urban farming more financially viable."
+                  },
+                  {
+                    "type": "text",
+                    "text": "\n"
+                  },
+                  {
+                    "type": "text",
+                    "text": "‍"
+                  },
+                  {
+                    "type": "text",
+                    "text": "‍",
+                    "bold": true
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "Access to Public Land:",
+                    "bold": true
+                  },
+                  {
+                    "type": "text",
+                    "text": " "
+                  },
+                  {
+                    "type": "text",
+                    "text": "\n"
+                  },
+                  {
+                    "type": "text",
+                    "text": "Urban agriculture incentive zones may also provide urban farmers with access to city-owned land for farming purposes, often at a reduced rental cost. These programs can be a great way to start farming without needing to purchase land."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.html-embed",
+        "src": "https://farmraise.jotform.com/jsform/242975177225969"
+      }
+    ],
+    "kind": "article",
+    "sourceId": "68d45471b5a202e0164a52f4",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "title": "Choosing Your Farming Space & Crops",
+    "slug": "choosing-your-farming-space-crops",
+    "summary": "Choosing the right crops for your urban farm is essential for making the most of your available space. This section will guide you through selecting crops that thrive in your environment and offer high yields, while also helping you optimize your space for maximum productivity.",
+    "heroImage": {
+      "fileId": "68d45471b5a202e0164a537c",
+      "file": "assets/68d45471b5a202e0164a537c.avif",
+      "alt": "",
+      "url": "https://cdn.prod.website-files.com/68d45471b5a202e0164a4a58/68d45471b5a202e0164a537c_671a609dd17971d73a73f475_Untitled%20design%20-%20Presentation%20-%20Canva%202024-10-24%20at%207.58.26%20AM.avif"
+    },
+    "topicSourceId": "68d45471b5a202e0164a52ea",
+    "body": [
+      {
+        "__component": "blocks.section",
+        "heading": "Commonly Used Spaces",
+        "subheading": "Rooftops and vacant lots are prime spaces for urban farming, allowing city dwellers to creatively transform underused areas into productive gardens. These sites not only offer fresh produce close to home but also help revitalize neighborhoods by making the most of available urban land."
+      },
+      {
+        "__component": "blocks.image-text",
+        "image": {
+          "fileId": "68d45471b5a202e0164a5369",
+          "file": "assets/68d45471b5a202e0164a5369.avif",
+          "alt": "",
+          "url": "https://cdn.prod.website-files.com/68d45471b5a202e0164a4a58/68d45471b5a202e0164a5369_6719055c9e3d13428dcb9b79_Untitled%20design%20-%20Presentation%20-%20Canva%202024-10-23%20at%207.16.46%20AM.avif"
+        },
+        "content": [
+          {
+            "type": "heading",
+            "level": 3,
+            "children": [
+              {
+                "type": "text",
+                "text": "Rooftop Farming"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Rooftops are an excellent choice for urban farms, particularly in densely populated cities where ground space is limited. These elevated spaces can support container gardening, raised beds, and small greenhouses, allowing you to grow fresh produce without requiring traditional farmland."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "When considering rooftop farming, it's essential to assess the structural integrity of the roof to ensure it can bear the load of soil, water, and plants. Additionally, take into account sunlight exposure and wind patterns, as rooftops are often more exposed to the elements."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "‍"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.image-text",
+        "image": {
+          "fileId": "68d45471b5a202e0164a53a2",
+          "file": "assets/68d45471b5a202e0164a53a2.avif",
+          "alt": "",
+          "url": "https://cdn.prod.website-files.com/68d45471b5a202e0164a4a58/68d45471b5a202e0164a53a2_671904e99ab4e7538521fca1_Untitled%20design%20-%20Presentation%20-%20Canva%202024-10-23%20at%207.14.51%20AM.avif"
+        },
+        "content": [
+          {
+            "type": "heading",
+            "level": 3,
+            "children": [
+              {
+                "type": "text",
+                "text": "Vacant Lots"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Urban areas often have unused or underutilized lots that can be converted into productive farms. These spaces are ideal for growing a wide variety of crops, especially if the soil quality is suitable."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Before starting, it's crucial to conduct soil tests to check for contaminants like lead or other pollutants, which are common in urban environments. If the soil isn't safe, raised beds or container gardening can be a viable alternative."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Working with local governments or private owners to gain access to these lots can also help secure affordable land for your urban farming project."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "‍"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.image-text",
+        "image": {
+          "fileId": "68d45471b5a202e0164a53b4",
+          "file": "assets/68d45471b5a202e0164a53b4.avif",
+          "alt": "",
+          "url": "https://cdn.prod.website-files.com/68d45471b5a202e0164a4a58/68d45471b5a202e0164a53b4_671905232633350596e06b38_Untitled%20design%20-%20Presentation%20-%20Canva%202024-10-23%20at%207.15.50%20AM.avif"
+        },
+        "content": [
+          {
+            "type": "heading",
+            "level": 3,
+            "children": [
+              {
+                "type": "text",
+                "text": "Indoor & Vertical Farming",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Indoor farming offers year-round growing opportunities, especially when paired with technologies like hydroponics or aquaponics."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "By utilizing artificial lighting and climate control, you can cultivate crops in unconventional spaces such as warehouses, basements, or even unused office spaces."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Vertical farming, in particular, allows you to maximize the use of limited square footage by growing plants in stacked layers. This method is highly efficient in terms of water and space, making it ideal for urban farmers looking to scale production in a small footprint."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "‍"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.section",
+        "heading": "Considerations for Farming Space",
+        "subheading": "When choosing a farming space, factors like sunlight exposure, water availability, and soil quality play a crucial role in determining your crops’ success. Equally important is designing the layout efficiently to optimize plant growth, airflow, and resource use."
+      },
+      {
+        "__component": "blocks.card-grid",
+        "items": [
+          {
+            "title": "Sunlight and Water Access",
+            "content": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "Ensure your chosen space receives adequate sunlight for the crops you intend to grow. Rooftops and outdoor lots generally have good exposure, but indoor farms will need to rely on artificial lighting systems. Water access is also crucial. If you're farming outdoors, ensure that your water source is reliable and close by."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Soil Quality and Safety",
+            "content": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "For outdoor spaces, soil quality is a significant factor. Urban soils can be contaminated by industrial activity or previous land use, so testing for heavy metals and other pollutants is vital. If the soil is unsuitable, consider using raised beds or containers with clean, imported soil to avoid potential health risks."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Space Layout and Design",
+            "content": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "Efficiently using your space is essential to maximize productivity. In rooftop and vacant lot setups, plan for pathways, irrigation systems, and composting areas. In vertical and indoor farming, ensure that your layout allows for proper airflow, access to plants for maintenance, and efficient use of lighting and water resources."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.section",
+        "heading": "Space Evaluation Checklist",
+        "subheading": "Use this checklist to carefully evaluate your space for urban farming, from measuring dimensions to identifying any potential obstacles. By completing each step, you’ll gain a clear picture of how to optimize your site for a successful and productive harvest."
+      },
+      {
+        "__component": "blocks.image-text",
+        "image": {
+          "fileId": "68d45471b5a202e0164a53b6",
+          "file": "assets/68d45471b5a202e0164a53b6.avif",
+          "alt": "",
+          "url": "https://cdn.prod.website-files.com/68d45471b5a202e0164a4a58/68d45471b5a202e0164a53b6_671a59d4230b9b336a18ae6b_Untitled%20design%20-%20Presentation%20-%20Canva%202024-10-24%20at%207.29.23%20AM.avif"
+        },
+        "content": [
+          {
+            "type": "heading",
+            "level": 3,
+            "children": [
+              {
+                "type": "text",
+                "text": "Choosing Your Crops"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "When choosing crops for your urban farm, it’s essential to consider factors like space limitations, local climate, and community demand. By selecting crops that are well-suited to your environment and goals, you can maximize your yield and ensure the success of your farm, whether you're growing for personal use or market sales."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.image-text",
+        "image": {
+          "fileId": "68d45471b5a202e0164a53b7",
+          "file": "assets/68d45471b5a202e0164a53b7.avif",
+          "alt": "",
+          "url": "https://cdn.prod.website-files.com/68d45471b5a202e0164a4a58/68d45471b5a202e0164a53b7_671a5d112a14f1b7ea9716eb_Untitled%20design%20-%20Presentation%20-%20Canva%202024-10-24%20at%207.43.14%20AM.avif"
+        },
+        "content": [
+          {
+            "type": "heading",
+            "level": 3,
+            "children": [
+              {
+                "type": "text",
+                "text": "Leafy Greens",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Leafy greens are an excellent choice for urban farms because they grow well in small containers, making them perfect for limited spaces like rooftops, balconies, or even vertical gardens. Spinach, kale, and arugula are fast-growing crops that can be harvested multiple times throughout the growing season, providing a continuous supply of fresh greens."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "These plants thrive in cooler temperatures, so they’re well-suited for early spring and fall planting. Additionally, they have shallow root systems, which means they don’t require deep soil, making them ideal for raised beds and other space-conserving setups. Plus, leafy greens are a popular staple in many diets, ensuring there’s always a market for them in urban settings."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.image-text",
+        "image": {
+          "fileId": "68d45471b5a202e0164a53b8",
+          "file": "assets/68d45471b5a202e0164a53b8.avif",
+          "alt": "",
+          "url": "https://cdn.prod.website-files.com/68d45471b5a202e0164a4a58/68d45471b5a202e0164a53b8_671a5d5454bf964665d4abdc_Untitled%20design%20-%20Presentation%20-%20Canva%202024-10-24%20at%207.44.22%20AM.avif"
+        },
+        "content": [
+          {
+            "type": "heading",
+            "level": 3,
+            "children": [
+              {
+                "type": "text",
+                "text": "Herbs",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Herbs like basil, parsley, and cilantro are a high-demand option for urban farmers because they offer great returns even in limited space. These herbs grow well in containers, window boxes, and small garden plots, making them ideal for urban environments."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "With minimal water and maintenance needs, herbs are relatively easy to grow, making them perfect for beginners. Basil is a favorite for home cooks, while parsley and cilantro are key ingredients in many cuisines, meaning there’s always demand from local restaurants and markets. Urban farmers can also stagger their planting to provide a steady supply of fresh herbs throughout the year, boosting both the farm’s productivity and potential profit."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.image-text",
+        "image": {
+          "fileId": "68d45471b5a202e0164a53b9",
+          "file": "assets/68d45471b5a202e0164a53b9.avif",
+          "alt": "",
+          "url": "https://cdn.prod.website-files.com/68d45471b5a202e0164a4a58/68d45471b5a202e0164a53b9_671a5d987c2a663e148fa68e_Untitled%20design%20-%20Presentation%20-%20Canva%202024-10-24%20at%207.45.31%20AM.avif"
+        },
+        "content": [
+          {
+            "type": "heading",
+            "level": 3,
+            "children": [
+              {
+                "type": "text",
+                "text": "Fruit-Bearing Vegetables",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Tomatoes and peppers are two of the most popular fruit-bearing vegetables for urban farms, offering high yields even in compact spaces. With proper support systems like trellises or stakes, tomatoes can grow vertically, maximizing the use of limited space."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Peppers, both hot and sweet varieties, thrive in small garden beds or large containers, making them versatile for any urban farming setup. These vegetables are also relatively hardy and can adapt to various growing conditions, including container gardens and greenhouses."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Because tomatoes and peppers are commonly used in a wide range of recipes and cuisines, they have a consistent demand in local markets and households, making them a profitable option for urban farmers."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.rich-text",
+        "content": [
+          {
+            "type": "heading",
+            "level": 3,
+            "children": [
+              {
+                "type": "text",
+                "text": "Factors to Consider When Choosing Crops"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Space Constraints:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Crops like leafy greens, herbs, and small vegetables (lettuce, spinach, basil) are ideal for small or vertical spaces."
+              },
+              {
+                "type": "text",
+                "text": "Growing Conditions:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " Consider crops that thrive in urban climates. If space is indoors, look into crops that grow well in controlled environments, like microgreens or hydroponic plants."
+              },
+              {
+                "type": "text",
+                "text": "Market Demand:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " If the farm is commercial, assess local demand (from restaurants, markets, or community members). Highlight how understanding your market can drive your choice of crops."
+              },
+              {
+                "type": "text",
+                "text": "Ease of Maintenance:",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " For beginners, suggest crops that are relatively easy to grow and maintain, such as radishes, peppers, tomatoes, or herbs like mint and basil."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "‍"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.section",
+        "heading": "Climate & SeasonalityUnderstanding your local climate is essential for selecting the right crops for your urban farm. The USDA Plant Hardiness Zone Map helps you determine which plants will thrive in your region by showing the average annual minimum winter temperature for different areas. This tool is a valuable resource for ensuring your crop choices are well-suited to your environment, leading to healthier plants and better yields!You can also reach out to your local Extension Office to learn more about which crops will thrive in your area.‍"
+      },
+      {
+        "__component": "blocks.callout-cta",
+        "buttonLabel": "Go to Map",
+        "buttonUrl": "https://planthardiness.ars.usda.gov/"
+      },
+      {
+        "__component": "blocks.html-embed",
+        "src": "https://farmraise.jotform.com/jsform/242963924175061"
+      }
+    ],
+    "kind": "article",
+    "sourceId": "68d45471b5a202e0164a52f3",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "title": "Farm Service Agency Loan Types",
+    "slug": "loan-farm-service-agency-loan-types",
+    "topicSlug": "fsa-farm-loans",
+    "body": [
+      {
+        "__component": "blocks.video",
+        "videoUrl": "https://biteable.com/watch/4046050/6fc6bad5b45afe1ebf080dfe831fecdc"
+      }
+    ],
+    "kind": "article",
+    "sourceId": "68d45471b5a202e0164a51cc",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "title": "Farm Service Agency Direct Loan Process",
+    "slug": "fsa-direct-loan-process",
+    "topicSlug": "fsa-farm-loans",
+    "body": [
+      {
+        "__component": "blocks.video",
+        "videoUrl": "https://biteable.com/watch/4045172/34dc8ee71899fef7654a3d490a505ece"
+      }
+    ],
+    "kind": "article",
+    "sourceId": "68d45471b5a202e0164a51ba",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "title": "Et Et",
+    "slug": "et-et",
+    "topicSlug": "fsa-farm-loans",
+    "body": [
+      {
+        "__component": "blocks.video",
+        "videoUrl": "https://vimeo.com/37058542"
+      },
+      {
+        "__component": "blocks.rich-text",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Ducimus inventore fuga atque nesciunt consequuntur ea et. Repellendus alias occaecati alias rerum ipsum molestias. Animi est null"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "kind": "article",
+    "sourceId": "68d45471b5a202e0164a516a",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "title": "Non Aut",
+    "slug": "non-aut",
+    "topicSlug": "fsa-farm-loans",
+    "body": [
+      {
+        "__component": "blocks.video",
+        "videoUrl": "https://vimeo.com/68481134"
+      },
+      {
+        "__component": "blocks.rich-text",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Ex temporibus voluptatum sapiente consequatur vel maiores. Rerum sit illo autem magni quia quam ipsum. Consequatur architecto qui sunt. "
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "kind": "article",
+    "sourceId": "68d45471b5a202e0164a51cb",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "title": "At Rerum Labore",
+    "slug": "at-rerum-labore",
+    "topicSlug": "fsa-farm-loans",
+    "body": [
+      {
+        "__component": "blocks.video",
+        "videoUrl": "https://vimeo.com/68481134"
+      },
+      {
+        "__component": "blocks.rich-text",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Ut aperiam repellat nihil illum quae qui. Consequuntur vero voluptatum. Voluptates vitae facere qui aut debitis eligendi commodi enim. "
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "kind": "article",
+    "sourceId": "68d45471b5a202e0164a517d",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "title": "ELAP & LIP Education ",
+    "slug": "elap-lip-education",
+    "topicSlug": "fsa-farm-loans",
+    "body": [
+      {
+        "__component": "blocks.rich-text",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Here you can learn about ELAP & LIP"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "kind": "article",
+    "sourceId": "68d45471b5a202e0164a51d1",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "title": "Livestock Indemnity Program (LIP) Application Assistance Tool",
+    "slug": "livestock-indemnity-program-lip-application-assistance-tool",
+    "summary": "Using this tool will ensure you have an easy, efficient Livestock Indemnity Program application experience!",
+    "topicSlug": "fsa-farm-loans",
+    "body": [
+      {
+        "__component": "blocks.rich-text",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Thank you for your interest in the Livestock Indemnity Program (LIP). Filling out this form before scheduling a meeting with your local USDA service center will help ensure that you have all of the necessary documentation to apply for the program."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Upon completion, your responses will be emailed to you so that you can easily forward them to your local USDA service center.  A local LIP administrator will then be able to review your submission and let you know if any additional documentation will be required in preparation for your meeting to submit your formal application to LIP."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "‍"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "kind": "article",
+    "sourceId": "68d45471b5a202e0164a51d4",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "title": "How To Create a Balance Sheet Part 3: Liabilities",
+    "slug": "how-to-create-a-balance-sheet-part-3-liabilities",
+    "summary": " This video provides a step-by-step guide on completing the farm liabilities section of the USDA Farm Service Agency Form FSA 2001 for direct loan assistance, covering how to list and calculate farm and personal liabilities, including accounts payable, notes payable, intermediate and long-term debts, and credit card debts, emphasizing the importance of accurate record-keeping and financial management for a successful loan application.",
+    "topicSlug": "fsa-farm-loans",
+    "body": [
+      {
+        "__component": "blocks.video",
+        "videoUrl": "D06mz2HTqpw"
+      },
+      {
+        "__component": "blocks.rich-text",
+        "content": [
+          {
+            "type": "list",
+            "format": "unordered",
+            "children": [
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://lat.fpac.usda.gov/",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Loan Assistance Tool"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://www.farmers.gov/working-with-us/USDA-service-centers",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "USDA Service Center Locator"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://ola-fsa.fpac.usda.gov/ola-web/home",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Online Loan Application"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://www.farmers.gov/loans",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Farmers.gov – Loans"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://try.farmraise.com/fsa-hub-free-trial/",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "FarmRaise Premium Free Trial"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://intercom.help/farmraise-help/en/articles/9211011-fsa-educational-hub-help-center",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "‍"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "kind": "article",
+    "sourceId": "68d45471b5a202e0164a51d0",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "title": "How To Create a Balance Sheet Part 2: Assets",
+    "slug": "how-to-create-a-balance-sheet-part-2-assets",
+    "summary": "This video is a detailed walkthrough on how to complete the balance sheet section (Part H) of the USDA Farm Service Agency Form FSA 2001 for direct loan assistance, including how to accurately list and value farm assets, such as cash, accounts receivable, crop inventory, growing crops, market livestock, prepaid expenses, machinery, and real estate, emphasizing the importance of accurate recordkeeping and valuation for a successful loan application.",
+    "topicSlug": "fsa-farm-loans",
+    "body": [
+      {
+        "__component": "blocks.video",
+        "videoUrl": "cKYvDehigM4"
+      },
+      {
+        "__component": "blocks.rich-text",
+        "content": [
+          {
+            "type": "list",
+            "format": "unordered",
+            "children": [
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://lat.fpac.usda.gov/",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Loan Assistance Tool"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://www.farmers.gov/working-with-us/USDA-service-centers",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "USDA Service Center Locator"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://ola-fsa.fpac.usda.gov/ola-web/home",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Online Loan Application"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://www.fmcsa.dot.gov/sites/fmcsa.dot.gov/files/docs/regulations/hours-service/elds/396526/agricultural-reference-guide_0.pdf",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Federal Motor Carrier Safety Administration guidelines"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://www.farmers.gov/loans",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Farmers.gov – Loans"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://try.farmraise.com/fsa-hub-free-trial/",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "FarmRaise Premium Free Trial"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://intercom.help/farmraise-help/en/articles/9211011-fsa-educational-hub-help-center",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "‍"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "kind": "article",
+    "sourceId": "68d45471b5a202e0164a51ce",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "title": "How To Create a Balance Sheet Part 1: Introduction",
+    "slug": "how-to-create-a-balance-sheet-part-1-introduction",
+    "summary": "This video is a guide for farmers on preparing a balance sheet for FSA loan applications, explaining this document's importance, key terms, and where to find necessary information. It also provides advice on valuing assets like livestock or crops, the frequency of updates, and handling situations where liabilities exceed assets, emphasizing accuracy and transparency in the application process.",
+    "topicSlug": "fsa-farm-loans",
+    "body": [
+      {
+        "__component": "blocks.video",
+        "videoUrl": "8kRFXfh2nFg"
+      },
+      {
+        "__component": "blocks.rich-text",
+        "content": [
+          {
+            "type": "list",
+            "format": "unordered",
+            "children": [
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://lat.fpac.usda.gov/",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Loan Assistance Tool"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://www.farmers.gov/working-with-us/USDA-service-centers",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "USDA Service Center Locator"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://ola-fsa.fpac.usda.gov/ola-web/home",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Online Loan Application"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://www.farmers.gov/loans",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Farmers.gov – Loans"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://try.farmraise.com/fsa-hub-free-trial/",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "FarmRaise Premium Free Trial"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://intercom.help/farmraise-help/en/articles/9211011-fsa-educational-hub-help-center",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "‍"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "kind": "article",
+    "sourceId": "68d45471b5a202e0164a51d5",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "title": "Preparing for the FSA Online Loan Application",
+    "slug": "preparing-for-the-fsa-online-loan-application",
+    "summary": "Discover the ease of securing agricultural credit with the USDA Farm Service Agency's online Direct Loan application, streamlining your journey with paperless submissions, electronic signatures, and comprehensive support for crafting your farm's financial plan.",
+    "topicSlug": "fsa-farm-loans",
+    "body": [
+      {
+        "__component": "blocks.video",
+        "videoUrl": "2cOsp4jqktU"
+      },
+      {
+        "__component": "blocks.rich-text",
+        "content": [
+          {
+            "type": "list",
+            "format": "unordered",
+            "children": [
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://lat.fpac.usda.gov/",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Loan Assistance Tool"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://www.farmers.gov/working-with-us/USDA-service-centers",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "USDA Service Center Locator"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://ola-fsa.fpac.usda.gov/ola-web/home",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Online Loan Application"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://www.farmers.gov/loans",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Farmers.gov – Loans"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://intercom.help/farmraise-help/en/articles/9211011-fsa-educational-hub-help-center",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "‍"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "kind": "article",
+    "sourceId": "68d45471b5a202e0164a51cd",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "title": "How to Sign Up for a Farmers.gov Account",
+    "slug": "how-to-sign-up-for-a-farmer-gov-account",
+    "summary": "This video introduces the USDA Farm Service Agency's online application for Direct Loans, designed to streamline processes, improve customer service, and expand credit access, featuring a paperless, interactive guided application with electronic signature and document attachment capabilities, initially available for individual producers with plans to expand access in the future.",
+    "topicSlug": "fsa-farm-loans",
+    "body": [
+      {
+        "__component": "blocks.video",
+        "videoUrl": "G4Nkt0KxcP0"
+      },
+      {
+        "__component": "blocks.rich-text",
+        "content": [
+          {
+            "type": "list",
+            "format": "unordered",
+            "children": [
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://lat.fpac.usda.gov/",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Loan Assistance Tool"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://www.farmers.gov/working-with-us/USDA-service-centers",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "USDA Service Center Locator"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://ola-fsa.fpac.usda.gov/ola-web/home",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Online Loan Application"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://www.farmers.gov/account",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Farmers.gov – sign up for an account"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://www.farmers.gov/loans",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Farmers.gov – Loans"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://www.eauth.usda.gov/eauth/b/usda/faq",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Public Customer FAQs"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://intercom.help/farmraise-help/en/articles/9211011-fsa-educational-hub-help-center",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "‍"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "kind": "article",
+    "sourceId": "68d45471b5a202e0164a51d6",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "title": "How to Apply for a Guaranteed Loan",
+    "slug": "how-to-apply-for-a-guaranteed-loan",
+    "summary": "This video explains the FSA Guaranteed Loan process, through which commercial lenders provide loans with a guarantee against loss by the FSA up to 95%, outlining steps from initial lender consultation to FSA review and approval, including the handling of fees, servicing expectations, and recourse in case of non-approval.",
+    "topicSlug": "fsa-farm-loans",
+    "body": [
+      {
+        "__component": "blocks.video",
+        "videoUrl": "87vyvPvSl2E"
+      },
+      {
+        "__component": "blocks.rich-text",
+        "content": [
+          {
+            "type": "list",
+            "format": "unordered",
+            "children": [
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://lat.fpac.usda.gov/",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Loan Assistance Tool"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://www.farmers.gov/working-with-us/USDA-service-centers",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "USDA Service Center Locator"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://www.fsa.usda.gov/programs-and-services/farm-loan-programs/guaranteed-farm-loans/index",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "More information about FSA guaranteed loans"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://www.farmers.gov/loans",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Farmers.gov – Loans"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://intercom.help/farmraise-help/en/articles/9211011-fsa-educational-hub-help-center",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "‍"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "kind": "article",
+    "sourceId": "68d45471b5a202e0164a51d2",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "title": "How to Apply for a Direct Loan",
+    "slug": "how-to-apply-for-a-direct-loan",
+    "summary": "This video provides a comprehensive guide on how to apply for FSA Direct Loans, detailing the steps from determining eligibility to receiving loan approval, and emphasizes the support available through the Farm Service Agency to help farmers start, expand, or sustain their agricultural operations.",
+    "topicSlug": "fsa-farm-loans",
+    "body": [
+      {
+        "__component": "blocks.video",
+        "videoUrl": "SnrYbcc-mT4"
+      },
+      {
+        "__component": "blocks.rich-text",
+        "content": [
+          {
+            "type": "list",
+            "format": "unordered",
+            "children": [
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://lat.fpac.usda.gov/",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Loan Assistance Tool"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://www.farmers.gov/working-with-us/USDA-service-centers",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "USDA Service Center Locator"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://ola-fsa.fpac.usda.gov/ola-web/home",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Online Loan Application"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://www.farmers.gov/loans",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Farmers.gov – Loans"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "link",
+                    "url": "https://intercom.help/farmraise-help/en/articles/9211011-fsa-educational-hub-help-center",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "‍"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "kind": "article",
+    "sourceId": "68d45471b5a202e0164a51cf",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "title": "What are Farm Service Agency Loans and How Do I Apply?",
+    "slug": "what-are-farm-service-agency-loans-and-how-do-i-apply",
+    "summary": "This video provides an overview of the Farm Service Agency's loan programs, covering various loan types like Farm Ownership, Operating, and Microloans tailored for different farming needs.",
+    "topicSlug": "fsa-farm-loans",
+    "body": [
+      {
+        "__component": "blocks.video",
+        "videoUrl": "t-9dO4GmUIw"
+      },
+      {
+        "__component": "blocks.rich-text",
+        "content": [
+          {
+            "type": "list",
+            "format": "unordered",
+            "children": [
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://lat.fpac.usda.gov/",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Loan Assistance Tool"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://www.farmers.gov/working-with-us/USDA-service-centers",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "USDA Service Center Locator"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://ola-fsa.fpac.usda.gov/ola-web/home",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Online Loan Application"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://www.farmers.gov/loans",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Farmers.gov – Loans"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "kind": "article",
+    "sourceId": "68d45471b5a202e0164a51d3",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "title": "ELAP Decision Tool",
+    "slug": "elap-decision-tool",
+    "summary": "Emergency Assistance for Livestock, Honey Bees, and Farm-raised Fish (ELAP) Decision Tool",
+    "heroImage": {
+      "fileId": "68d45471b5a202e0164a53c9",
+      "file": "assets/68d45471b5a202e0164a53c9.jpg",
+      "alt": "",
+      "url": "https://cdn.prod.website-files.com/68d45471b5a202e0164a4a58/68d45471b5a202e0164a53c9_beesfarm%20(1).jpg"
+    },
+    "topicSlug": "toolbox",
+    "body": [
+      {
+        "__component": "blocks.rich-text",
+        "content": [
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Thank you for your interest in the Emergency Assistance for Livestock, Honey Bees, and Farm-raised Fish (ELAP) program. Before you make an appointment with your local USDA service center, use this tool to help you gather the information and documentation needed to apply for the program."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Scroll down, and answer the questions below. It should take you no more than 5 minutes! Your responses and uploaded documentation will be emailed to you so that you can easily forward them to your local USDA service center. You can look up your local USDA service center and their contact information "
+              },
+              {
+                "type": "link",
+                "url": "https://www.farmers.gov/working-with-us/service-center-locator",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "here"
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "A Farm Service Agency representative will then be able to review your submission and let you know if any additional documentation or information will be required in preparation for your in-person meeting to submit your formal application to ELAP."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "This tool is not an official application to ELAP.",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": " It is intended to help you gather the information and documentation to make your ELAP application process easier and more efficient."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "‍"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.html-embed",
+        "src": "https://farmraise.jotform.com/jsform/241226070190950"
+      },
+      {
+        "__component": "blocks.rich-text",
+        "content": [
+          {
+            "type": "list",
+            "format": "unordered",
+            "children": [
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://www.fsa.usda.gov/programs-and-services/disaster-assistance-program/emergency-assist-for-livestock-honey-bees-fish/index",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Emergency Assistance for Livestock, Honey Bees, and Farm-raised Fish – Farm Service Agency"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://www.farmers.gov/protection-recovery/disaster-tool",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Disaster Assistance Discovery Tool – Farmers.gov"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "‍"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "kind": "article",
+    "sourceId": "68d45471b5a202e0164a530a",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  },
+  {
+    "title": "Livestock Indemnity Program Decision Tool",
+    "slug": "livestock-indemnity-program-decision-tool",
+    "summary": "Thank you for your interest in the Livestock Indemnity Program (LIP). Before you make an appointment with your local USDA service center, use this tool to help you gather the information and documentation needed to apply for the program.",
+    "heroImage": {
+      "fileId": "676599366075b39eb089400a",
+      "file": "assets/676599366075b39eb089400a.jpg",
+      "alt": "",
+      "url": "https://cdn.prod.website-files.com/62571614c211458502d61d72/676599366075b39eb089400a_snowing.jpg"
+    },
+    "topicSlug": "toolbox",
+    "body": [
+      {
+        "__component": "blocks.rich-text",
+        "content": [
+          {
+            "type": "heading",
+            "level": 3,
+            "children": [
+              {
+                "type": "text",
+                "text": "Get Started"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "Scroll down, and answer the questions below. It should take you no more than 5 minutes! Your responses and uploaded documentation will be emailed to you so that you can easily forward them to your local USDA service center. You can look up your local USDA service center and their contact information "
+              },
+              {
+                "type": "link",
+                "url": "https://www.farmers.gov/working-with-us/service-center-locator",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "here"
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "A Farm Service Agency representative will then be able to review your submission and let you know if any additional documentation or information will be required in preparation for your in-person meeting to submit your formal application to LIP."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "This tool is not an official application to LIP. ",
+                "bold": true
+              },
+              {
+                "type": "text",
+                "text": "It is intended to help you gather the information and documentation to make your LIP application process easier and more efficient."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "‍"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "__component": "blocks.html-embed",
+        "src": "https://farmraise.jotform.com/jsform/240673899336976"
+      },
+      {
+        "__component": "blocks.rich-text",
+        "content": [
+          {
+            "type": "list",
+            "format": "unordered",
+            "children": [
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://www.fsa.usda.gov/programs-and-services/disaster-assistance-program/livestock-indemnity/index",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Livestock Indemnity Program – Farm Service Agency"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list-item",
+                "children": [
+                  {
+                    "type": "link",
+                    "url": "https://www.farmers.gov/protection-recovery/disaster-tool",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Disaster Assistance Discovery Tool – Farmers.gov"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "children": [
+              {
+                "type": "text",
+                "text": "‍"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "kind": "article",
+    "sourceId": "68d45471b5a202e0164a52f6",
+    "origin": "farmraise",
+    "sourceVersion": "1.0.0"
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "id": "68d45471b5a202e0164a4ae2",
+  "displayName": "USDA 101s",
+  "singularName": "USDA 101",
+  "slug": "usda-101",
+  "createdOn": "2023-11-07T20:12:35.756Z",
+  "lastUpdated": "2026-04-01T20:18:45.006Z",
+  "fields": [
+    {
+      "id": "e7792fab18f9133f3b78d89e3084df79",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "VideoLink",
+      "slug": "video",
+      "displayName": "Video",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "01d0209c379eb6eca402eafdeade785b",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "plain-text",
+      "displayName": "Plain text",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "27470f8b14b614c6e8348a5e5a97c4b8",
+      "isEditable": true,
+      "isRequired": true,
+      "type": "PlainText",
+      "slug": "name",
+      "displayName": "Name",
+      "helpText": null,
+      "validations": { "maxLength": 256 }
+    },
+    {
+      "id": "1737437ca3f4570cd00203a331a09778",
+      "isEditable": true,
+      "isRequired": true,
+      "type": "PlainText",
+      "slug": "slug",
+      "displayName": "Slug",
+      "helpText": null,
+      "validations": {
+        "maxLength": 256,
+        "messages": {
+          "pattern": "Must be alphanumerical and not contain any spaces or special characters",
+          "maxLength": "Must be less than 256 characters"
+        }
+      }
+    }
+  ]
+}

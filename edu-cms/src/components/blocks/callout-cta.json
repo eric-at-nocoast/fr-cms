@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_blocks_callout_ctas",
+  "info": { "displayName": "Callout CTA", "icon": "cursor" },
+  "options": {},
+  "attributes": {
+    "heading": { "type": "string" },
+    "text": { "type": "text" },
+    "buttonLabel": { "type": "string" },
+    "buttonUrl": { "type": "string" },
+    "style": {
+      "type": "enumeration",
+      "enum": ["primary", "secondary", "subtle"],
+      "default": "primary"
+    }
+  }
+}

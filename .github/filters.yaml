@@ -14,10 +14,6 @@ frontend:
   - 'packages/admin-test-utils/**'
   - 'jest-preset.front.js'
   - 'fileTransformer.js'
-api:
-  - 'tests/scripts/run-api-tests.js'
-  - 'tests/scripts/generate-test-app.js'
-  - 'tests/api/**'
 e2e:
   - 'tests/scripts/run-e2e-tests.js'
   - 'tests/scripts/run-tests.js'

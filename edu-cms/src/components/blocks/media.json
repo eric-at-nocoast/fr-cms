@@ -1,0 +1,9 @@
+{
+  "collectionName": "components_blocks_medias",
+  "info": { "displayName": "Media", "icon": "picture" },
+  "options": {},
+  "attributes": {
+    "media": { "type": "media", "multiple": false, "allowedTypes": ["images", "videos", "files"] },
+    "caption": { "type": "string" }
+  }
+}

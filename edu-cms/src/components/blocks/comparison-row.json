@@ -1,0 +1,10 @@
+{
+  "collectionName": "components_blocks_comparison_rows",
+  "info": { "displayName": "Comparison Row", "icon": "grid" },
+  "options": {},
+  "attributes": {
+    "label": { "type": "string", "required": true },
+    "valueA": { "type": "text" },
+    "valueB": { "type": "text" }
+  }
+}

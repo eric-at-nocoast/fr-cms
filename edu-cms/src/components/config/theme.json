@@ -1,0 +1,10 @@
+{
+  "collectionName": "components_config_themes",
+  "info": { "displayName": "Theme", "icon": "paint" },
+  "options": {},
+  "attributes": {
+    "primaryColor": { "type": "string" },
+    "secondaryColor": { "type": "string" },
+    "fontFamily": { "type": "string" }
+  }
+}

@@ -1,7 +1,7 @@
 import * as React from 'react';
 
-import { Box, Button, Flex, Grid, Link, Typography } from '@strapi/design-system';
-import { Check, ExternalLink } from '@strapi/icons';
+import { Box, Button, Flex, Grid, Typography } from '@strapi/design-system';
+import { Check } from '@strapi/icons';
 import { useIntl } from 'react-intl';
 import { useSelector } from 'react-redux';
 
@@ -34,12 +34,7 @@ const ApplicationInfoPage = () => {
   const { settings } = useSelector(selectAdminPermissions);
 
   const communityEdition = useAppInfo('ApplicationInfoPage', (state) => state.communityEdition);
-  const latestStrapiReleaseTag = useAppInfo(
-    'ApplicationInfoPage',
-    (state) => state.latestStrapiReleaseTag
-  );
   const nodeVersion = useAppInfo('ApplicationInfoPage', (state) => state.nodeVersion);
-  const shouldUpdateStrapi = useAppInfo('ApplicationInfoPage', (state) => state.shouldUpdateStrapi);
   const strapiVersion = useAppInfo('ApplicationInfoPage', (state) => state.strapiVersion);
 
   const AdminSeatInfo = useEnterprise(
@@ -171,6 +166,15 @@ const ApplicationInfoPage = () => {
                   })}
                 </Typography>
 
+                {/*
+                  FARMRAISE FORK PATCH — see specs/education-cms-self-host/2026-08-07-admin-rebrand-design.md
+                  Two outbound links were removed below: "Upgrade your admin panel"
+                  (github.com/strapi/strapi releases) and "See all pricing plans"
+                  (strapi.io/pricing-self-hosted). Neither is gated by a config flag —
+                  flags.promoteEE only hides the purchase entries in the settings menu — so
+                  removing them required editing this file. If a rebase conflicts here, keep the
+                  deletions. This is the only patched file outside edu-cms/.
+                */}
                 <Grid.Root gap={5} tag="dl">
                   <Grid.Item col={6} xs={12} direction="column" alignItems="start">
                     <Typography variant="sigma" textColor="neutral600" tag="dt">
@@ -181,18 +185,6 @@ const ApplicationInfoPage = () => {
                     </Typography>
                     <Flex gap={3} direction="column" alignItems="start" tag="dd">
                       <Typography>v{strapiVersion}</Typography>
-                      {shouldUpdateStrapi && (
-                        <Link
-                          href={`https://github.com/strapi/strapi/releases/tag/${latestStrapiReleaseTag}`}
-                          endIcon={<ExternalLink />}
-                          target="_blank"
-                        >
-                          {formatMessage({
-                            id: 'Settings.application.link-upgrade',
-                            defaultMessage: 'Upgrade your admin panel',
-                          })}
-                        </Link>
-                      )}
                     </Flex>
                   </Grid.Item>
                   <Grid.Item col={6} xs={12} direction="column" alignItems="start">
@@ -213,16 +205,6 @@ const ApplicationInfoPage = () => {
                           { communityEdition }
                         )}
                       </Typography>
-                      <Link
-                        href="https://strapi.io/pricing-self-hosted"
-                        endIcon={<ExternalLink />}
-                        target="_blank"
-                      >
-                        {formatMessage({
-                          id: 'Settings.application.link-pricing',
-                          defaultMessage: 'See all pricing plans',
-                        })}
-                      </Link>
                     </Flex>
                   </Grid.Item>
 

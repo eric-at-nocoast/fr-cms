@@ -1,0 +1,10 @@
+{
+  "collectionName": "components_config_nav_items",
+  "info": { "displayName": "Nav Item", "icon": "bulletList" },
+  "options": {},
+  "attributes": {
+    "label": { "type": "string", "required": true },
+    "url": { "type": "string" },
+    "topic": { "type": "relation", "relation": "oneToOne", "target": "api::topic.topic" }
+  }
+}

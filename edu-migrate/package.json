@@ -1,0 +1,24 @@
+{
+  "name": "edu-migrate",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Webflow -> Strapi seed-dataset migrator for the FarmRaise education CMS",
+  "scripts": {
+    "migrate": "ts-node src/cli.ts",
+    "test": "jest"
+  },
+  "dependencies": {
+    "cheerio": "1.2.0"
+  },
+  "devDependencies": {
+    "@types/jest": "29.5.12",
+    "@types/node": "^22",
+    "jest": "29.7.0",
+    "ts-jest": "29.1.2",
+    "ts-node": "10.9.2",
+    "typescript": "5.4.5"
+  },
+  "engines": {
+    "node": ">=22.0.0 <=26.x.x"
+  }
+}

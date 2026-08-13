@@ -1,0 +1,66 @@
+{
+  "id": "68d45471b5a202e0164a4d2d",
+  "displayName": "Getting Starteds",
+  "singularName": "Getting Started",
+  "slug": "getting-started",
+  "createdOn": "2025-03-06T21:56:20.388Z",
+  "lastUpdated": "2026-04-01T20:18:46.727Z",
+  "fields": [
+    {
+      "id": "57bea512d7ec4b2222c7fd19434feb6c",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "module-identifier",
+      "displayName": "Module Identifier",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "181a7531dc37dd226d845c0ca6268856",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Image",
+      "slug": "featured-image",
+      "displayName": "Featured Image",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "2e93db6580092adc94359148a3338360",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "description",
+      "displayName": "Description",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "3bdde1b9b8c16809e352af3770b6b130",
+      "isEditable": true,
+      "isRequired": true,
+      "type": "PlainText",
+      "slug": "name",
+      "displayName": "Name",
+      "helpText": null,
+      "validations": { "maxLength": 256 }
+    },
+    {
+      "id": "294a81af8aeecbfe1f6162f97d894b42",
+      "isEditable": true,
+      "isRequired": true,
+      "type": "PlainText",
+      "slug": "slug",
+      "displayName": "Slug",
+      "helpText": null,
+      "validations": {
+        "maxLength": 256,
+        "messages": {
+          "pattern": "Must be alphanumerical and not contain any spaces or special characters",
+          "maxLength": "Must be less than 256 characters"
+        }
+      }
+    }
+  ]
+}

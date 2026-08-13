@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_blocks_sections",
+  "info": { "displayName": "Section", "icon": "layer" },
+  "options": {},
+  "attributes": {
+    "kicker": { "type": "string" },
+    "heading": { "type": "string" },
+    "body": { "type": "blocks" },
+    "image": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "imageAlt": { "type": "string" },
+    "imagePosition": {
+      "type": "enumeration",
+      "enum": ["none", "left", "right", "top"],
+      "default": "none"
+    },
+    "calloutHeading": { "type": "string" },
+    "calloutText": { "type": "text" }
+  }
+}

@@ -1,0 +1,13 @@
+.tmp/
+.cache/
+build/
+dist/
+node_modules/
+.env
+.strapi-updater.json
+.strapi/
+types/
+
+# Runtime uploads — keep the directory, never the media
+public/uploads/*
+!public/uploads/.gitkeep

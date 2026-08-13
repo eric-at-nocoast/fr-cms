@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_blocks_embeds",
+  "info": { "displayName": "Embed", "icon": "code" },
+  "options": {},
+  "attributes": {
+    "embedType": {
+      "type": "enumeration",
+      "enum": ["resource-finder", "jotform", "iframe", "custom"],
+      "required": true
+    },
+    "config": { "type": "json" },
+    "src": { "type": "string" },
+    "title": { "type": "string" }
+  }
+}

@@ -2,10 +2,6 @@ import { createCLI } from '../../../index';
 import { getInquirer } from '../../../utils/get-inquirer';
 import transferAction from '../action';
 
-jest.mock('@strapi/cloud-cli', () => ({
-  buildStrapiCloudCommands: jest.fn().mockResolvedValue(undefined),
-}));
-
 jest.mock('../action', () => ({
   __esModule: true,
   default: jest.fn().mockResolvedValue(undefined),

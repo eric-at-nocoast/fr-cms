@@ -1,0 +1,96 @@
+{
+  "id": "68d45471b5a202e0164a4bef",
+  "displayName": "Personalized Resources",
+  "singularName": "Personalized Resource",
+  "slug": "personalized-resources",
+  "createdOn": "2024-12-17T16:13:41.895Z",
+  "lastUpdated": "2026-04-01T20:18:45.932Z",
+  "fields": [
+    {
+      "id": "cc176962f2b27a0106c609846d8743ea",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Image",
+      "slug": "image-icon",
+      "displayName": "Image/Icon",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "25ea30baa2524bb27fe10a95cbddb33a",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Link",
+      "slug": "button-1-link",
+      "displayName": "Button 1 Link",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "7bc55e41e92391ce5ec1acf6fbf31dc5",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "button-1-text",
+      "displayName": "Button 1 Text",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "33e9445e04d08e7a7914e03793bde471",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Link",
+      "slug": "button-2-link",
+      "displayName": "Button 2 Link",
+      "helpText": null,
+      "validations": null
+    },
+    {
+      "id": "cf61595ad58d7ce00595a20104015cb7",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "PlainText",
+      "slug": "button-2-text",
+      "displayName": "Button 2 Text",
+      "helpText": null,
+      "validations": { "singleLine": true }
+    },
+    {
+      "id": "a4b177415caa7e8f4f86d3392c1c96c3",
+      "isEditable": true,
+      "isRequired": false,
+      "type": "Reference",
+      "slug": "category",
+      "displayName": "Category",
+      "helpText": null,
+      "validations": { "collectionId": "68d45471b5a202e0164a4c10" }
+    },
+    {
+      "id": "6033913b989e2e007f82d7a5a0abf038",
+      "isEditable": true,
+      "isRequired": true,
+      "type": "PlainText",
+      "slug": "name",
+      "displayName": "Name",
+      "helpText": null,
+      "validations": { "maxLength": 256 }
+    },
+    {
+      "id": "d95e29d808a81ae2d1705a55f114db61",
+      "isEditable": true,
+      "isRequired": true,
+      "type": "PlainText",
+      "slug": "slug",
+      "displayName": "Slug",
+      "helpText": null,
+      "validations": {
+        "maxLength": 256,
+        "messages": {
+          "pattern": "Must be alphanumerical and not contain any spaces or special characters",
+          "maxLength": "Must be less than 256 characters"
+        }
+      }
+    }
+  ]
+}

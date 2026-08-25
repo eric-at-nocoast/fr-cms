@@ -26,8 +26,7 @@ tests/               # E2E and CLI test infrastructure
 > rebases onto upstream Strapi, and security fixes are managed in-house (Dependabot + tracking
 > Strapi security advisories). Unused upstream workspaces have been pruned: `examples/`, GraphQL,
 > documentation/Swagger, Sentry, color-picker, the create-strapi scaffolders, unused email/upload
-> providers, and the `api-tests` harness with its `tests/api` suite. See
-> `specs/education-cms-self-host/2026-08-07-fork-prune-workspace-inventory.md`.
+> providers, and the `api-tests` harness with its `tests/api` suite.
 
 The following are the most important packages (not exhaustive — run `yarn workspaces list` for the full set):
 
@@ -67,7 +66,7 @@ yarn ai:status  # read-only report: linked / missing / conflict / stale
 - **Document Service** — The primary high-level API for content (`strapi.documents`). Replaced the legacy Entity Service. Always use this for reading/writing content — never raw DB queries unless you're working inside `@strapi/database` itself.
 - **Polymorphic (morph\*) relations** — Contributor doc: [docs/docs/docs/01-core/database/01-relations/polymorphic-relations.md](docs/docs/docs/01-core/database/01-relations/polymorphic-relations.md) (storage, DB populate, and how `getDeepPopulate` / relation traversal interact with `morphToOne` and join-based morphs).
 - **Plugin system** — Plugins register routes, controllers, services, content types, and middleware via the same `strapi-server` / `strapi-admin` dual structure. Remaining plugins live in `packages/plugins/` (i18n, users-permissions).
-- **Content Types** — Defined using a JSON-based notation (not JSON Schema spec). Each content type has a `schema.json` file — see any `packages/core/content-manager/server/src/content-types/` for examples. The database layer auto-generates tables from them. Never write raw migrations for content type changes.
+- **Content Types** — Defined using a JSON-based notation (not JSON Schema spec). Each content type has a `schema.json` file — see any `packages/core/content-manager/server/src/content-types/` for examples. The database layer auto-generates tables from them. Never write raw migrations for content type changes. The product's own content model — the seven `fr-cms` types, the 20 components, the `origin`/`sourceId`/`sourceVersion` provenance convention, and the public API surface — is documented in [fr-cms/CONTENT-MODEL.md](fr-cms/CONTENT-MODEL.md).
 - **EE / CE split** — Some features are Enterprise Edition only, gated at runtime. See EE toggles in the Testing section below.
 - **`@strapi/types`** — Single source of truth for shared TypeScript types. Import from here; improve these types rather than duplicating locally.
 

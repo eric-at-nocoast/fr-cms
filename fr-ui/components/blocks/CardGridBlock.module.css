@@ -1,0 +1,4 @@
+/* fr-ui/components/blocks/CardGridBlock.module.css */
+.content > * {
+  margin-block: var(--edu-card-content-gap);
+}

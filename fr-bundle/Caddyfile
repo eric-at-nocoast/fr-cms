@@ -1,0 +1,13 @@
+{
+    auto_https off
+}
+
+:80 {
+    @cms path /admin* /content-manager* /content-type-builder* /content-releases* /content-manager/* /i18n* /upload* /users-permissions* /email* /api/* /uploads/* /_health
+    handle @cms {
+        reverse_proxy fr-cms:1337
+    }
+    handle {
+        reverse_proxy fr-ui:3000
+    }
+}

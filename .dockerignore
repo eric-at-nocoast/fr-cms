@@ -12,13 +12,13 @@
 examples/*/.tmp
 examples/*/build
 tests/**/test-apps
-edu-web/test-results
+fr-ui/test-results
 
 # Runtime media library. The compose file mounts a named volume at
-# /app/edu-cms/public/uploads, so anything baked in here is masked at runtime —
+# /app/fr-cms/public/uploads, so anything baked in here is masked at runtime —
 # it is dead weight, and it would ship a developer's local content in the image.
-edu-cms/public/uploads/*
-!edu-cms/public/uploads/.gitkeep
-edu-web/.next
+fr-cms/public/uploads/*
+!fr-cms/public/uploads/.gitkeep
+fr-ui/.next
 **/*.tsbuildinfo
-edu-bundle/
+fr-bundle/

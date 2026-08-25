@@ -24,9 +24,9 @@
   "workspaces": [
     "packages/*",
     "packages/*/*",
-    "edu-cms",
-    "edu-web",
-    "edu-migrate"
+    "fr-cms",
+    "fr-ui",
+    "fr-migrate"
   ],
   "scripts": {
     "build": "nx run-many --targets build:code,build:types --nx-ignore-cycles",

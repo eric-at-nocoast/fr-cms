@@ -9,10 +9,10 @@ Target branch: `develop` (not `main`). All PRs go to `develop`.
 ## Repository Structure
 
 ```
-edu-cms/             # FarmRaise USDA/FSA education CMS (the product)
-edu-web/             # Public Next.js site
-edu-migrate/         # Webflow -> Strapi seed-dataset migrator
-edu-bundle/          # Docker Compose self-host bundle
+fr-cms/             # FarmRaise USDA/FSA education CMS (the product)
+fr-ui/             # Public Next.js site
+fr-migrate/         # Webflow -> Strapi seed-dataset migrator
+fr-bundle/          # Docker Compose self-host bundle
 packages/core/       # Framework: strapi, admin, database, content-manager, types, utils…
 packages/plugins/    # i18n, users-permissions
 packages/providers/  # Email (sendmail, sendgrid, nodemailer) + upload (local, aws-s3)
@@ -86,22 +86,22 @@ yarn ai:sync          # link .ai/skills into .agents/ .claude/ .cursor/
 
 ## Development
 
-The `examples/` sandboxes were removed with the fork prune — `edu-cms` is the dev app now.
+The `examples/` sandboxes were removed with the fork prune — `fr-cms` is the dev app now.
 
 ```bash
-# CMS on :1337 (SQLite at edu-cms/.tmp/data.db)
-cd edu-cms && yarn develop
+# CMS on :1337 (SQLite at fr-cms/.tmp/data.db)
+cd fr-cms && yarn develop
 
 # Public site on :3000 (point it at the CMS)
-cd edu-web && STRAPI_URL=http://localhost:1337 yarn dev
+cd fr-ui && STRAPI_URL=http://localhost:1337 yarn dev
 
 # Postgres instead of SQLite
 docker-compose -f docker-compose.dev.yml up -d
-cd edu-cms && DATABASE_CLIENT=postgres yarn develop
+cd fr-cms && DATABASE_CLIENT=postgres yarn develop
 
 # Watch all framework packages + admin hot-reload (two terminals)
 yarn watch                                  # terminal 1, repo root
-cd edu-cms && yarn develop --watch-admin    # terminal 2
+cd fr-cms && yarn develop --watch-admin    # terminal 2
 ```
 
 **`yarn` is not on PATH by default** — the repo pins a vendored Yarn 4. Run `corepack enable`
@@ -150,15 +150,15 @@ yarn test:front:update:ce    # update snapshots (CE)
 yarn test:ts                 # all packages + front + back
 ```
 
-### Product tests (edu-cms / edu-web)
+### Product tests (fr-cms / fr-ui)
 
 The upstream `tests/api` suite and its `api-tests` harness were removed with the fork prune.
 Product-level coverage now lives with the apps:
 
 ```bash
-cd edu-cms && yarn test      # Jest, boots a real Strapi against a per-suite SQLite file
-cd edu-web && yarn test      # Vitest
-cd edu-web && yarn e2e       # Playwright (incl. axe accessibility checks)
+cd fr-cms && yarn test      # Jest, boots a real Strapi against a per-suite SQLite file
+cd fr-ui && yarn test      # Vitest
+cd fr-ui && yarn e2e       # Playwright (incl. axe accessibility checks)
 ```
 
 ### CLI tests

@@ -173,7 +173,7 @@ const ApplicationInfoPage = () => {
                   (strapi.io/pricing-self-hosted). Neither is gated by a config flag —
                   flags.promoteEE only hides the purchase entries in the settings menu — so
                   removing them required editing this file. If a rebase conflicts here, keep the
-                  deletions. This is the only patched file outside edu-cms/.
+                  deletions. This is the only patched file outside fr-cms/.
                 */}
                 <Grid.Root gap={5} tag="dl">
                   <Grid.Item col={6} xs={12} direction="column" alignItems="start">

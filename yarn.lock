@@ -16313,71 +16313,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"edu-cms@workspace:edu-cms":
-  version: 0.0.0-use.local
-  resolution: "edu-cms@workspace:edu-cms"
-  dependencies:
-    "@strapi/i18n": "workspace:*"
-    "@strapi/plugin-users-permissions": "workspace:*"
-    "@strapi/provider-upload-aws-s3": "workspace:*"
-    "@strapi/strapi": "workspace:*"
-    "@strapi/types": "workspace:*"
-    "@types/jest": "npm:29.5.12"
-    "@types/react": "npm:^18"
-    "@types/react-dom": "npm:^18"
-    better-sqlite3: "npm:12.8.0"
-    jest: "npm:29.7.0"
-    pg: "npm:8.20.0"
-    react: "npm:^18.0.0"
-    react-dom: "npm:^18.0.0"
-    react-router-dom: "npm:^6.0.0"
-    styled-components: "npm:^6.0.0"
-    ts-jest: "npm:29.1.2"
-    typescript: "npm:5.4.5"
-  languageName: unknown
-  linkType: soft
-
-"edu-migrate@workspace:edu-migrate":
-  version: 0.0.0-use.local
-  resolution: "edu-migrate@workspace:edu-migrate"
-  dependencies:
-    "@types/jest": "npm:29.5.12"
-    "@types/node": "npm:^22"
-    cheerio: "npm:1.2.0"
-    jest: "npm:29.7.0"
-    ts-jest: "npm:29.1.2"
-    ts-node: "npm:10.9.2"
-    typescript: "npm:5.4.5"
-  languageName: unknown
-  linkType: soft
-
-"edu-web@workspace:edu-web":
-  version: 0.0.0-use.local
-  resolution: "edu-web@workspace:edu-web"
-  dependencies:
-    "@axe-core/playwright": "npm:4.10.1"
-    "@playwright/test": "npm:1.49.1"
-    "@strapi/blocks-react-renderer": "npm:1.0.2"
-    "@strapi/client": "npm:1.6.2"
-    "@testing-library/jest-dom": "npm:6.4.6"
-    "@testing-library/react": "npm:16.1.0"
-    "@trussworks/react-uswds": "npm:11.1.0"
-    "@types/node": "npm:22.10.2"
-    "@types/react": "npm:19.0.2"
-    "@types/react-dom": "npm:19.0.2"
-    "@uswds/uswds": "npm:3.13.0"
-    "@vitejs/plugin-react": "npm:4.3.4"
-    focus-trap-react: "npm:12.0.3"
-    jsdom: "npm:25.0.1"
-    next: "npm:16.2.9"
-    react: "npm:19.2.7"
-    react-dom: "npm:19.2.7"
-    sass: "npm:1.83.0"
-    typescript: "npm:5.4.5"
-    vitest: "npm:2.1.8"
-  languageName: unknown
-  linkType: soft
-
 "ee-first@npm:1.1.1":
   version: 1.1.1
   resolution: "ee-first@npm:1.1.1"
@@ -18740,6 +18675,71 @@ __metadata:
   checksum: 10c0/9b67c3fac86acdbc9ae47ba1ddd5f2f81526fa4c8226863ede5600a3f7c7416ef451f6f1e240a3cc32d0fd79fcfe6beb08fd0da454f360032bde70bf80afbb33
   languageName: node
   linkType: hard
+
+"fr-cms@workspace:fr-cms":
+  version: 0.0.0-use.local
+  resolution: "fr-cms@workspace:fr-cms"
+  dependencies:
+    "@strapi/i18n": "workspace:*"
+    "@strapi/plugin-users-permissions": "workspace:*"
+    "@strapi/provider-upload-aws-s3": "workspace:*"
+    "@strapi/strapi": "workspace:*"
+    "@strapi/types": "workspace:*"
+    "@types/jest": "npm:29.5.12"
+    "@types/react": "npm:^18"
+    "@types/react-dom": "npm:^18"
+    better-sqlite3: "npm:12.8.0"
+    jest: "npm:29.7.0"
+    pg: "npm:8.20.0"
+    react: "npm:^18.0.0"
+    react-dom: "npm:^18.0.0"
+    react-router-dom: "npm:^6.0.0"
+    styled-components: "npm:^6.0.0"
+    ts-jest: "npm:29.1.2"
+    typescript: "npm:5.4.5"
+  languageName: unknown
+  linkType: soft
+
+"fr-migrate@workspace:fr-migrate":
+  version: 0.0.0-use.local
+  resolution: "fr-migrate@workspace:fr-migrate"
+  dependencies:
+    "@types/jest": "npm:29.5.12"
+    "@types/node": "npm:^22"
+    cheerio: "npm:1.2.0"
+    jest: "npm:29.7.0"
+    ts-jest: "npm:29.1.2"
+    ts-node: "npm:10.9.2"
+    typescript: "npm:5.4.5"
+  languageName: unknown
+  linkType: soft
+
+"fr-ui@workspace:fr-ui":
+  version: 0.0.0-use.local
+  resolution: "fr-ui@workspace:fr-ui"
+  dependencies:
+    "@axe-core/playwright": "npm:4.10.1"
+    "@playwright/test": "npm:1.49.1"
+    "@strapi/blocks-react-renderer": "npm:1.0.2"
+    "@strapi/client": "npm:1.6.2"
+    "@testing-library/jest-dom": "npm:6.4.6"
+    "@testing-library/react": "npm:16.1.0"
+    "@trussworks/react-uswds": "npm:11.1.0"
+    "@types/node": "npm:22.10.2"
+    "@types/react": "npm:19.0.2"
+    "@types/react-dom": "npm:19.0.2"
+    "@uswds/uswds": "npm:3.13.0"
+    "@vitejs/plugin-react": "npm:4.3.4"
+    focus-trap-react: "npm:12.0.3"
+    jsdom: "npm:25.0.1"
+    next: "npm:16.2.9"
+    react: "npm:19.2.7"
+    react-dom: "npm:19.2.7"
+    sass: "npm:1.83.0"
+    typescript: "npm:5.4.5"
+    vitest: "npm:2.1.8"
+  languageName: unknown
+  linkType: soft
 
 "fractional-indexing@npm:3.2.0":
   version: 3.2.0

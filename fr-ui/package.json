@@ -1,0 +1,41 @@
+{
+  "name": "fr-ui",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "NEXT_TELEMETRY_DISABLED=1 next dev",
+    "build": "NEXT_TELEMETRY_DISABLED=1 next build --webpack",
+    "start": "NEXT_TELEMETRY_DISABLED=1 next start",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "e2e": "playwright test",
+    "postinstall": "node -e \"const fs=require('fs');const src=require('path').resolve(__dirname,'node_modules/@uswds/uswds/dist');if(!fs.existsSync(src)){const alt=require('path').resolve(__dirname,'../node_modules/@uswds/uswds/dist');if(fs.existsSync(alt)){fs.cpSync(alt+'/img','public/uswds/img',{recursive:true});fs.cpSync(alt+'/fonts','public/uswds/fonts',{recursive:true})}}else{fs.cpSync(src+'/img','public/uswds/img',{recursive:true});fs.cpSync(src+'/fonts','public/uswds/fonts',{recursive:true})};\""
+  },
+  "dependencies": {
+    "@strapi/blocks-react-renderer": "1.0.2",
+    "@strapi/client": "1.6.2",
+    "@trussworks/react-uswds": "11.1.0",
+    "@uswds/uswds": "3.13.0",
+    "focus-trap-react": "12.0.3",
+    "next": "16.2.9",
+    "react": "19.2.7",
+    "react-dom": "19.2.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.10.1",
+    "@playwright/test": "1.49.1",
+    "@testing-library/jest-dom": "6.4.6",
+    "@testing-library/react": "16.1.0",
+    "@types/node": "22.10.2",
+    "@types/react": "19.0.2",
+    "@types/react-dom": "19.0.2",
+    "@vitejs/plugin-react": "4.3.4",
+    "jsdom": "25.0.1",
+    "sass": "1.83.0",
+    "typescript": "5.4.5",
+    "vitest": "2.1.8"
+  },
+  "engines": {
+    "node": ">=22.0.0 <=26.x.x"
+  }
+}
